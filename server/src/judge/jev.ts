@@ -7,9 +7,11 @@ import {
 // returns a choice and a calibrated confidence, not prose. That is a better fit for
 // "which of five relations is this answer" than a chat completion.
 //
-// The request envelope below follows the published shape (state + choice questions).
-// If TypeSafe changes it, classify() returns null and grading falls back to rules —
-// it never marks a learner wrong because of a shape mismatch.
+// Body shape is from the published OpenAPI document at GET /openapi.json:
+//   { model, state, questions: { <id>: { type: 'choice', criteria: { <name>: <when it applies> } } } }
+// The answer comes back as { answers: { <id>: { choice, confidence, probabilities } } }.
+// Any shape mismatch returns null and grading falls back to rules - it never marks a
+// learner wrong because of a bad response.
 
 export interface JevOptions {
   apiKey: string;
@@ -17,12 +19,15 @@ export interface JevOptions {
   model?: string;
   timeoutMs?: number;
   fetchImpl?: typeof fetch;
+  /** Called when a call fails, so a wrong URL or key is visible instead of silent. */
+  onError?: (info: { status?: number; detail?: string }) => void;
 }
 
-const DEFAULT_URL = 'https://api.typesafe.ai/api/v1/systemone';
+const DEFAULT_URL = 'https://api.typesafe.ai/v1/systemone';
 const DEFAULT_MODEL = 'jev-latest';
 
-const DESCRIBE: Record<string, string> = {
+/** Doubles as the choice names and as the description of when each one applies. */
+const CRITERIA: Record<(typeof JUDGE_RELATIONS)[number], string> = {
   same: 'the target word itself, or its accepted alternative spelling',
   inflection: 'an inflected form of the target word (plural, past tense, comparative...)',
   synonym: 'a different word that genuinely means the same thing in this sense',
@@ -40,23 +45,19 @@ export function jevJudge(opts: JevOptions): Judge {
     async classify(input: JudgeInput): Promise<JudgeVerdict | null> {
       const body = {
         model,
-        input: {
-          state: {
-            target: input.target,
-            part_of_speech: input.pos,
-            chinese_gloss: input.gloss,
-            exercise: input.exercise,
-            learner_answer: input.answer,
-            relations: JUDGE_RELATIONS.map((id) => ({ id, meaning: DESCRIBE[id] })),
+        state: {
+          target: input.target,
+          part_of_speech: input.pos,
+          chinese_gloss: input.gloss,
+          exercise: input.exercise,
+          learner_answer: input.answer,
+        },
+        questions: {
+          relation: {
+            type: 'choice',
+            instructions: 'What is the relation between the learner answer and the target word?',
+            criteria: CRITERIA,
           },
-          questions: [
-            {
-              id: 'relation',
-              type: 'choice',
-              prompt: 'What is the relation between the learner answer and the target word?',
-              choices: [...JUDGE_RELATIONS],
-            },
-          ],
         },
       };
 
@@ -71,14 +72,21 @@ export function jevJudge(opts: JevOptions): Judge {
           body: JSON.stringify(body),
           signal: AbortSignal.timeout(opts.timeoutMs ?? JUDGE_TIMEOUT_MS),
         });
-        if (!res.ok) return null;
+        if (!res.ok) {
+          opts.onError?.({ status: res.status, detail: await res.text().catch(() => '') });
+          return null;
+        }
         json = await res.json();
-      } catch {
+      } catch (error) {
+        opts.onError?.({ detail: String(error) });
         return null;
       }
 
       const found = findRelation(json);
-      if (!found) return null;
+      if (!found) {
+        opts.onError?.({ detail: 'unrecognised response body' });
+        return null;
+      }
       const confidence = found.confidence ?? 0.8;
       if (confidence < MIN_CONFIDENCE) return null;
       return { relation: found.relation, confidence, source: 'jev' };

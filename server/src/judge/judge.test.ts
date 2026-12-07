@@ -22,6 +22,7 @@ function fakeFetch(body: unknown, init: { status?: number; capture?: (b: Request
       ok: (init.status ?? 200) < 400,
       status: init.status ?? 200,
       json: async () => body,
+      text: async () => JSON.stringify(body),
     } as Response;
   }) as unknown as typeof fetch;
   return { fn, calls };
@@ -53,16 +54,46 @@ describe('findRelation', () => {
 });
 
 describe('jevJudge', () => {
-  it('sends a state and a choice question, and reads the verdict', async () => {
-    const { fn, calls } = fakeFetch({ answers: { relation: { choice: 'synonym', confidence: 0.9 } } });
+  it('sends a flat state plus a named choice question, and reads the verdict', async () => {
+    const { fn, calls } = fakeFetch({
+      model: 'jev-1.14.0',
+      answers: { relation: { type: 'choice', choice: 'synonym', confidence: 0.9, probabilities: { synonym: 0.9, wrong: 0.1 } } },
+    });
     const verdict = await jevJudge({ apiKey: 'k', fetchImpl: fn }).classify(input);
     expect(verdict).toEqual({ relation: 'synonym', confidence: 0.9, source: 'jev' });
 
     const sent = JSON.parse(String(calls[0]!.init?.body));
-    expect(sent.input.state.target).toBe('abandon');
-    expect(sent.input.state.learner_answer).toBe('give up');
-    expect(sent.input.questions[0].type).toBe('choice');
-    expect(sent.input.questions[0].choices).toContain('synonym');
+    expect(sent.model).toBe('jev-latest');
+    expect(sent.state.target).toBe('abandon');
+    expect(sent.state.learner_answer).toBe('give up');
+    expect(sent.input).toBeUndefined();
+
+    const question = sent.questions.relation;
+    expect(question.type).toBe('choice');
+    expect(Array.isArray(question.criteria)).toBe(false);
+    expect(Object.keys(question.criteria).sort()).toEqual(
+      ['different_sense', 'inflection', 'same', 'synonym', 'wrong'],
+    );
+    expect(typeof question.criteria.synonym).toBe('string');
+  });
+
+  it('posts to the documented endpoint and allows an override', async () => {
+    const first = fakeFetch({ choice: 'same' });
+    await jevJudge({ apiKey: 'k', fetchImpl: first.fn }).classify(input);
+    expect(first.calls[0]!.url).toBe('https://api.typesafe.ai/v1/systemone');
+
+    const second = fakeFetch({ choice: 'same' });
+    await jevJudge({ apiKey: 'k', baseUrl: 'https://example.test/x', fetchImpl: second.fn }).classify(input);
+    expect(second.calls[0]!.url).toBe('https://example.test/x');
+  });
+
+  it('reports a failed call instead of failing silently', async () => {
+    const seen: Array<{ status?: number; detail?: string }> = [];
+    const { fn } = fakeFetch({ detail: 'unauthorised' }, { status: 401 });
+    const verdict = await jevJudge({ apiKey: 'k', fetchImpl: fn, onError: (i) => seen.push(i) }).classify(input);
+    expect(verdict).toBeNull();
+    expect(seen[0]?.status).toBe(401);
+    expect(seen[0]?.detail).toContain('unauthorised');
   });
 
   it('sends the API key as a bearer token', async () => {

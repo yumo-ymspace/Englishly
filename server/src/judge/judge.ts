@@ -98,10 +98,22 @@ export function judgeFromEnv(env: JudgeEnv = process.env): Judge | null {
     (env.JEV_API_KEY ? 'jev' : env.LLM_API_KEY ? 'llm' : 'off');
 
   if (provider === 'jev' && env.JEV_API_KEY) {
+    // A wrong URL or key would otherwise look identical to "the model was unsure":
+    // every call returns null and answers land in the review queue. Say it once.
+    let reported = false;
+    const report = (info: { status?: number; detail?: string }) => {
+      if (reported) return;
+      reported = true;
+      console.warn(
+        `[judge] jev call failed${info.status ? ` (HTTP ${info.status})` : ''}: ` +
+          `${(info.detail ?? '').slice(0, 200)} - check JEV_BASE_URL and JEV_API_KEY`,
+      );
+    };
     return cachedJudge(jevJudge({
       apiKey: env.JEV_API_KEY,
       baseUrl: env.JEV_BASE_URL,
       model: env.JEV_MODEL,
+      onError: report,
     }));
   }
   if ((provider === 'llm' || provider === 'grok' || provider === 'groq') && env.LLM_API_KEY) {
