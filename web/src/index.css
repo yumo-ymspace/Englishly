@@ -583,6 +583,9 @@ td a { font-weight: 500; }
   animation: spin 0.65s linear infinite;
 }
 
+/* Shown next to the counter while an answer is still being saved. */
+.saving-dot { margin-left: 0.4rem; vertical-align: -1px; }
+
 .loading-bar {
   height: 3px;
   border-radius: var(--radius);

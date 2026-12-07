@@ -59,10 +59,10 @@ export function firstMeaning(meaningZh: string): string {
   return meaningZh.split('\n')[0] ?? meaningZh
 }
 
-export function shuffle<T>(items: T[]): T[] {
+export function shuffle<T>(items: T[], rand: () => number = Math.random): T[] {
   const a = [...items]
   for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
+    const j = Math.floor(rand() * (i + 1))
     const current = a[i]!
     const swap = a[j]!
     a[i] = swap

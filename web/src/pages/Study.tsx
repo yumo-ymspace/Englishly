@@ -6,14 +6,17 @@ import {
 import { Spinner, StudySkeleton } from '../components/Loading'
 import { canSpeak, speak } from '../lib/speech'
 import { retryIndex } from '../lib/scheduling'
+import { mergeOutcome } from '../lib/outcome'
+import { buildRound } from '../lib/queue'
+import { forcedIndex, pickQuestionType } from '../lib/question'
 import { buildCloze, firstMeaning, shuffle, splitList } from '../lib/text'
-
-const ROUND_SIZE = 40
 
 interface Item {
   key: number
   word: QueueWord
   missed: boolean
+  /** The set's guaranteed production question. */
+  forceTyped: boolean
 }
 
 interface Option {
@@ -37,17 +40,18 @@ function buildOptions(word: QueueWord, pool: PoolWord[]): Option[] {
 }
 
 function buildQuestion(item: Item, pool: PoolWord[]): Question {
-  const { word, missed } = item
+  const { word, missed, forceTyped } = item
   const cloze = word.exampleEn
     ? buildCloze(word.exampleEn, [word.headword, ...splitList(word.altForms), ...splitList(word.inflections)])
     : null
-  let type: QuestionType = 'mcq'
-  if (word.state !== 'new' && !missed) {
-    const choices: QuestionType[] = ['mcq', 'typing', 'synonym']
-    if (cloze) choices.push('cloze')
-    if (canSpeak()) choices.push('listen')
-    type = choices[Math.floor(Math.random() * choices.length)] ?? 'mcq'
-  }
+  const type = pickQuestionType({
+    isNew: word.state === 'new',
+    missed,
+    forceTyped,
+    hasCloze: cloze !== null,
+    hasSpeech: canSpeak(),
+    roll: Math.random(),
+  })
   const options = type === 'mcq' || type === 'listen' ? buildOptions(word, pool) : []
   return { type, options, cloze: type === 'cloze' ? cloze : null }
 }
@@ -63,6 +67,8 @@ function elapsedMs(startedAt: number): number {
 }
 
 interface Outcome {
+  /** The item this verdict belongs to; a reply for any other item is ignored. */
+  key: number
   correct: boolean
   credited: boolean
   requeue: boolean
@@ -88,15 +94,22 @@ export default function Study(): ReactElement {
   const [round, setRound] = useState(0)
   const startedAt = useRef(0)
   const keyCounter = useRef(0)
+  // Guards against a double Enter or double click consuming two questions at once.
+  const advancedFor = useRef<number | null>(null)
 
   useEffect(() => {
     let cancelled = false
     api<Queue>('/queue')
       .then((q) => {
         if (cancelled) return
-        const all = [...q.due, ...q.new].slice(0, ROUND_SIZE)
+        // Reviews fill a normal round; the day's new words are added on top so a
+        // backlog can never crowd them out.
+        const all = buildRound(q.due, q.new)
+        // One item per set is always a production question, so a set of new words
+        // is never all multiple choice.
+        const forced = forcedIndex(all)
         setPool(q.pool)
-        setItems(all.map((word) => ({ key: keyCounter.current++, word, missed: false })))
+        setItems(all.map((word, i) => ({ key: keyCounter.current++, word, missed: false, forceTyped: i === forced })))
         setTotal(all.length)
         setDoneCount(0)
         setAttempts({ right: 0, wrong: 0 })
@@ -120,17 +133,20 @@ export default function Study(): ReactElement {
   }, [current, question])
 
   const next = useCallback(() => {
+    if (!outcome || advancedFor.current === outcome.key) return
+    advancedFor.current = outcome.key
     setItems((prev) => {
-      if (!prev || !outcome || prev.length === 0) return prev
+      if (!prev || prev.length === 0) return prev
       const [head, ...rest] = prev
-      if (!head) return prev
+      // Only the item this outcome was given for may be consumed.
+      if (!head || head.key !== outcome.key) return prev
       // Anything that has not settled comes back later in the same round.
       if (!outcome.requeue) return rest
-      const retry: Item = { key: keyCounter.current++, word: head.word, missed: true }
+      const retry: Item = { key: keyCounter.current++, word: head.word, missed: true, forceTyped: false }
       const at = retryIndex(rest)
       return [...rest.slice(0, at), retry, ...rest.slice(at)]
     })
-    if (outcome?.requeue === false) setDoneCount((n) => n + 1)
+    if (!outcome.requeue) setDoneCount((n) => n + 1)
     setOutcome(null)
     setTyped('')
     setHintUsed(false)
@@ -151,32 +167,47 @@ export default function Study(): ReactElement {
     setRound((r) => r + 1)
   }
 
-  function applyResult(r: ReviewResult): void {
-    setOutcome((o) => ({
+  function verdictOf(r: ReviewResult, key: number): Outcome {
+    return {
+      key,
       correct: r.correct,
       credited: r.credited,
       requeue: r.requeue,
       relation: r.relation,
       note: r.note,
-      chosenId: o?.chosenId,
+      learnt: r.becameLearnt,
+    }
+  }
+
+  /** Multiple choice: the shown verdict is corrected in place by the server's. */
+  function applyResult(r: ReviewResult, key: number, word: QueueWord): void {
+    // A reply may only touch the question it answers - see lib/outcome.ts.
+    setOutcome((o) => mergeOutcome(o, key, {
+      correct: r.correct,
+      credited: r.credited,
+      requeue: r.requeue,
+      relation: r.relation,
+      note: r.note,
       learnt: r.becameLearnt,
     }))
-    if (r.becameLearnt && current) setLearntNow((l) => [...l, current.word.headword])
+    if (r.becameLearnt) setLearntNow((l) => [...l, word.headword])
   }
 
   async function recordChoice(correct: boolean, chosenId?: number): Promise<void> {
     if (!current || !question || outcome) return
+    const key = current.key
+    const word = current.word
     const responseMs = elapsedMs(startedAt.current)
     setError('')
-    setOutcome({ correct, credited: correct, requeue: !correct, relation: correct ? 'same' : 'wrong', note: null, chosenId, learnt: false })
+    setOutcome({ key, correct, credited: correct, requeue: !correct, relation: correct ? 'same' : 'wrong', note: null, chosenId, learnt: false })
     setAttempts((a) => ({ right: a.right + (correct ? 1 : 0), wrong: a.wrong + (correct ? 0 : 1) }))
     setSaving((n) => n + 1)
     try {
       const r = await api<ReviewResult>('/review', {
         method: 'POST',
-        body: { wordId: current.word.id, questionType: question.type, correct, responseMs },
+        body: { wordId: word.id, questionType: question.type, correct, responseMs },
       })
-      applyResult(r)
+      applyResult(r, key, word)
     } catch {
       setError('无法保存刚才的答案，请检查服务器连接。')
     } finally {
@@ -187,6 +218,8 @@ export default function Study(): ReactElement {
   async function submitTyped(e: FormEvent): Promise<void> {
     e.preventDefault()
     if (!current || outcome || grading || !typed.trim()) return
+    const key = current.key
+    const word = current.word
     const responseMs = elapsedMs(startedAt.current)
     setError('')
     setGrading(true)
@@ -195,7 +228,7 @@ export default function Study(): ReactElement {
       const r = await api<ReviewResult>('/review', {
         method: 'POST',
         body: {
-          wordId: current.word.id,
+          wordId: word.id,
           questionType: question?.type ?? 'typing',
           answer: typed,
           hintUsed,
@@ -203,10 +236,14 @@ export default function Study(): ReactElement {
         },
       })
       if (r.unverified) {
-        setOutcome({ correct: false, credited: false, requeue: true, relation: 'unverified', note: r.note, learnt: false })
+        setOutcome({ ...verdictOf(r, key), correct: false, credited: false, requeue: true, relation: 'unverified', learnt: false })
       } else {
         setAttempts((a) => ({ right: a.right + (r.correct ? 1 : 0), wrong: a.wrong + (r.correct ? 0 : 1) }))
-        applyResult(r)
+        // A typed answer holds no verdict until the server gives one, so this reply
+        // creates the panel rather than correcting one. It cannot be stale: the next
+        // button only appears once an outcome exists, so the question cannot have moved.
+        setOutcome(verdictOf(r, key))
+        if (r.becameLearnt) setLearntNow((l) => [...l, word.headword])
       }
     } catch {
       setError('无法验证刚才的答案，请检查服务器连接。')
@@ -261,7 +298,10 @@ export default function Study(): ReactElement {
   return (
     <div>
       <div className="row spread" style={{ marginBottom: '0.5rem' }}>
-        <span className="muted small">{doneCount} / {total}</span>
+        <span className="muted small">
+          {doneCount} / {total}
+          {saving > 0 && <span className="saving-dot"><Spinner size={11} label="保存中…" /></span>}
+        </span>
         <Link to="/" className="small">结束学习</Link>
       </div>
       <div className="progress"><div style={{ transform: `scaleX(${total ? doneCount / total : 0})` }} /></div>
