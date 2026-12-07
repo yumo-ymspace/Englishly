@@ -200,7 +200,7 @@ export default function Study(): ReactElement {
         <span className="muted small">{doneCount} / {total}</span>
         <Link to="/" className="small">结束学习</Link>
       </div>
-      <div className="progress"><div style={{ width: `${total ? (doneCount / total) * 100 : 0}%` }} /></div>
+      <div className="progress"><div style={{ transform: `scaleX(${total ? doneCount / total : 0})` }} /></div>
 
       <div className="card question">
         {question.type === 'mcq' && (

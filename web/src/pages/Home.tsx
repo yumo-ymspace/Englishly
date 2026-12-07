@@ -22,6 +22,7 @@ export default function Home(): ReactElement {
 
   const total = queue.dueCount + queue.newCount
   const noProgress = summary.started === 0
+  const forecastMax = Math.max(1, ...(forecast?.days ?? []).map((d) => d.due))
 
   return (
     <div>
@@ -59,10 +60,13 @@ export default function Home(): ReactElement {
       {forecast && (
         <div className="card">
           <h2>未来 7 天</h2>
-          <div className="row" style={{ gap: '1.25rem' }}>
+          <div className="forecast">
             {forecast.days.map((d) => (
-              <div key={d.day} style={{ textAlign: 'center' }}>
-                <div style={{ fontWeight: 700 }}>{d.due}</div>
+              <div className="forecast-day" key={d.day}>
+                <div className="forecast-value">{d.due}</div>
+                <div className="forecast-bar">
+                  <span style={{ height: `${Math.max(6, (d.due / forecastMax) * 100)}%` }} />
+                </div>
                 <div className="muted small">{d.day.slice(5)}</div>
               </div>
             ))}

@@ -20,7 +20,7 @@ function Shell(): ReactElement {
   return (
     <div className="app">
       <nav className="nav">
-        <span className="brand">Englishly</span>
+        <span className="brand"><span className="brand-mark" aria-hidden="true">E</span>Englishly</span>
         <NavLink to="/" end>首页</NavLink>
         <NavLink to="/words">单词</NavLink>
         <NavLink to="/stats">统计</NavLink>

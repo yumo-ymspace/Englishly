@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ReactElement } from 'react'
+import { useEffect, useMemo, useState, type CSSProperties, type ReactElement } from 'react'
 import { Link } from 'react-router-dom'
 import { Bar, BarChart, CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import {
@@ -17,6 +17,16 @@ function dayList(n: number): string[] {
   const fmt = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' })
   return Array.from({ length: n }, (_, i) => fmt.format(new Date(Date.now() - (n - 1 - i) * 86_400_000)))
 }
+
+const TOOLTIP_STYLE: CSSProperties = {
+  borderRadius: 10,
+  border: '1px solid #e7e9ef',
+  boxShadow: '0 4px 16px rgba(16, 24, 40, 0.08)',
+  fontSize: 12,
+  padding: '6px 10px',
+}
+const TOOLTIP_LABEL: CSSProperties = { color: '#667085', marginBottom: 2 }
+const TOOLTIP_ITEM: CSSProperties = { color: '#101828' }
 
 export default function Stats(): ReactElement {
   const [summary, setSummary] = useState<Summary | null>(null)
@@ -40,7 +50,7 @@ export default function Stats(): ReactElement {
 
   const heat = useMemo(() => {
     const map = new Map(daily.map((d) => [d.day, d.reviews]))
-    return dayList(84).map((day) => ({ day, n: map.get(day) ?? 0 }))
+    return dayList(182).map((day) => ({ day, n: map.get(day) ?? 0 }))
   }, [daily])
 
   const last30 = useMemo(() => {
@@ -63,7 +73,7 @@ export default function Stats(): ReactElement {
   return (
     <div>
       <h1>统计</h1>
-      <div className="grid" style={{ marginBottom: '1rem' }}>
+      <div className="grid grid-6" style={{ marginBottom: '1rem' }}>
         <div className="stat"><div className="value">{summary.learnt}<span className="muted small"> / {summary.totalWords}</span></div><div className="label">已学单词</div></div>
         <div className="stat"><div className="value">{summary.avgAttemptsToLearn == null ? '–' : summary.avgAttemptsToLearn.toFixed(1)}</div><div className="label">平均学会尝试次数</div></div>
         <div className="stat"><div className="value">{summary.retention == null ? '–' : `${Math.round(summary.retention * 100)}%`}</div><div className="label">记忆保持率</div></div>
@@ -73,9 +83,17 @@ export default function Stats(): ReactElement {
       </div>
 
       <div className="card">
-        <h2>学习活动（最近 12 周）</h2>
+        <h2>学习活动（最近 26 周）</h2>
         <div className="heatmap" aria-label="复习活动热力图">
           {heat.map((h) => <i key={h.day} className={h.n === 0 ? '' : h.n < 20 ? 'l1' : h.n < 50 ? 'l2' : 'l3'} title={`${h.day}：${h.n} 次复习`} />)}
+        </div>
+        <div className="heatmap-legend" aria-hidden="true">
+          <span>少</span>
+          <i />
+          <i className="l1" />
+          <i className="l2" />
+          <i className="l3" />
+          <span>多</span>
         </div>
       </div>
 
@@ -87,9 +105,9 @@ export default function Stats(): ReactElement {
               <CartesianGrid strokeDasharray="3 3" vertical={false} />
               <XAxis dataKey="day" fontSize={11} interval={4} />
               <YAxis fontSize={11} allowDecimals={false} />
-              <Tooltip />
-              <Bar dataKey="reviews" fill="#7ea3f7" name="复习" />
-              <Bar dataKey="newLearnt" fill="#16a34a" name="新学" />
+              <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={TOOLTIP_LABEL} itemStyle={TOOLTIP_ITEM} />
+              <Bar dataKey="reviews" fill="#7ea3f7" name="复习" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="newLearnt" fill="#12a150" name="新学" radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -104,7 +122,7 @@ export default function Stats(): ReactElement {
               <XAxis dataKey="day" fontSize={11} interval={4} />
               <YAxis yAxisId="a" fontSize={11} domain={[0, 100]} unit="%" />
               <YAxis yAxisId="m" fontSize={11} orientation="right" unit="分" />
-              <Tooltip />
+              <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={TOOLTIP_LABEL} itemStyle={TOOLTIP_ITEM} />
               <Line yAxisId="a" dataKey="accuracy" stroke="#2f6fed" name="正确率" connectNulls dot={false} />
               <Line yAxisId="m" dataKey="minutes" stroke="#b45309" name="分钟" dot={false} />
             </LineChart>
@@ -119,8 +137,8 @@ export default function Stats(): ReactElement {
             <BarChart data={forecast.map((f) => ({ day: f.day.slice(5), due: f.due }))}>
               <XAxis dataKey="day" fontSize={11} />
               <YAxis fontSize={11} allowDecimals={false} />
-              <Tooltip />
-              <Bar dataKey="due" fill="#2f6fed" name="待复习" />
+              <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={TOOLTIP_LABEL} itemStyle={TOOLTIP_ITEM} />
+              <Bar dataKey="due" fill="#2f6fed" name="待复习" radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>

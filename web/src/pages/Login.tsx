@@ -36,7 +36,7 @@ export default function Login(): ReactElement {
 
   return (
     <div className="login">
-      <h1>Englishly</h1>
+      <h1><span className="brand-mark" aria-hidden="true">E</span>Englishly</h1>
       <p className="muted">每天一小节，轻松掌握高中英语词汇。</p>
       <form className="card" onSubmit={submit}>
         <div className="field">

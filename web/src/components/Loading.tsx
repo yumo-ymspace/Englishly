@@ -55,7 +55,7 @@ export function LoadingBar({ label = '加载中' }: { label?: string }): ReactEl
 export function BootScreen(): ReactElement {
   return (
     <div className="boot-screen" role="status" aria-live="polite">
-      <span className="brand boot-brand">Englishly</span>
+      <span className="brand boot-brand"><span className="brand-mark" aria-hidden="true">E</span>Englishly</span>
       <Spinner size={22} />
       <span className="muted small">正在加载登录状态…</span>
     </div>

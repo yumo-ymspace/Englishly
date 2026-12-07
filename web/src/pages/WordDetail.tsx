@@ -37,7 +37,7 @@ function WordDetailView({ id }: { id: string | undefined }): ReactElement {
         {word.exampleEn && <p>{word.exampleEn}<br /><span className="muted">{word.exampleZh}</span></p>}
       </div>
 
-      <div className="grid" style={{ marginBottom: '1rem' }}>
+      <div className="grid grid-6" style={{ marginBottom: '1rem' }}>
         <div className="stat"><div className="value">{p ? stateLabel(p.state) : '新词'}</div><div className="label">状态</div></div>
         <div className="stat"><div className="value">{p?.dueAt && p.state !== 'new' ? new Date(p.dueAt).toLocaleDateString('zh-CN') : '–'}</div><div className="label">下次复习</div></div>
         <div className="stat"><div className="value">{p?.attemptsToLearn ?? '–'}</div><div className="label">学会所需尝试</div></div>
