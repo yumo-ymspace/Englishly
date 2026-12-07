@@ -195,6 +195,35 @@ export function WordDetailSkeleton(): ReactElement {
   )
 }
 
+export function ReviewSkeleton(): ReactElement {
+  return (
+    <div role="status" aria-live="polite" aria-label="正在加载审核队列">
+      <Skeleton width={120} height="1.7rem" className="skeleton-gap" />
+      <Skeleton width={320} height="0.9rem" className="skeleton-gap" />
+      <div className="row skeleton-gap" style={{ gap: '1.25rem' }}>
+        {[0, 1, 2, 3].map((i) => (
+          <Skeleton key={i} width={90} height="0.9rem" />
+        ))}
+      </div>
+      {[0, 1, 2].map((i) => (
+        <div className="card" key={i}>
+          <div className="row spread skeleton-gap-sm">
+            <Skeleton width={150} height="1.1rem" />
+            <Skeleton width={90} height="1.1rem" radius={99} />
+          </div>
+          <Skeleton width="45%" height="1rem" className="skeleton-gap-sm" />
+          <Skeleton width="60%" height="0.85rem" className="skeleton-gap-sm" />
+          <div className="row" style={{ gap: 6 }}>
+            {[0, 1, 2, 3].map((j) => (
+              <Skeleton key={j} width={84} height={30} radius={8} />
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}
+
 export function PlacementSkeleton(): ReactElement {
   return (
     <div role="status" aria-live="polite" aria-label="正在加载测试单词">

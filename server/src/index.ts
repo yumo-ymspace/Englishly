@@ -5,6 +5,7 @@ import fastifyStatic from '@fastify/static';
 import Fastify from 'fastify';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { adminRoutes } from './routes/admin.js';
 import { authRoutes } from './routes/auth.js';
 import { studyRoutes } from './routes/study.js';
 import { statsRoutes } from './routes/stats.js';
@@ -22,6 +23,7 @@ export async function buildApp(options: { serveWeb?: boolean } = {}) {
       await api.register(studyRoutes);
       await api.register(wordRoutes);
       await api.register(statsRoutes);
+      await api.register(adminRoutes);
     },
     { prefix: '/api' },
   );

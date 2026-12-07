@@ -56,7 +56,7 @@ a:hover { color: var(--accent-hover); }
 p { margin: 0 0 0.75rem; }
 p:last-child { margin-bottom: 0; }
 
-:where(button, a, input, .option, .tab, .placement-list label):focus-visible {
+:where(button, a, input, select, .option, .tab, .placement-list label):focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
@@ -230,7 +230,7 @@ button.link {
 }
 button.link:hover:not(:disabled) { color: var(--accent-hover); text-decoration: underline; }
 
-input[type='text'], input[type='password'], input[type='number'], input[type='search'] {
+input[type='text'], input[type='password'], input[type='number'], input[type='search'], select {
   font: inherit;
   font-size: 0.95rem;
   padding: 0.5rem 0.7rem;
@@ -243,12 +243,13 @@ input[type='text'], input[type='password'], input[type='number'], input[type='se
   transition: border-color var(--dur-ui) ease, box-shadow var(--dur-ui) ease;
 }
 input:hover { border-color: var(--line-strong); }
-input:focus {
+input:focus, select:focus {
   outline: none;
   border-color: var(--accent);
   box-shadow: 0 0 0 3px var(--accent-soft);
 }
 input::placeholder { color: #98a2b3; }
+input[type='range'] { width: 100%; accent-color: var(--accent); }
 
 label { display: block; font-size: 0.85rem; font-weight: 500; color: var(--text-soft); margin-bottom: 0.3rem; }
 .field { margin-bottom: 0.9rem; }
@@ -334,6 +335,36 @@ label { display: block; font-size: 0.85rem; font-weight: 500; color: var(--text-
 .typing input { flex: 1; min-width: 0; text-align: center; font-weight: 500; }
 .typing button { flex: none; }
 
+.audio-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 1rem auto 0;
+  padding: 0.35rem 0.85rem;
+  min-height: 34px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  border-radius: 99px;
+  border: 1px dashed var(--line-strong);
+  background: var(--card);
+  color: var(--text-soft);
+  box-shadow: none;
+}
+.audio-hint:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.audio-hint.used,
+.audio-hint.used:hover:not(:disabled) {
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--warn) 35%, transparent);
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+.hint-note {
+  margin: 0.5rem auto 0;
+  max-width: 32rem;
+  font-size: 0.84rem;
+  color: var(--warn);
+}
+
 .feedback {
   border-radius: var(--radius-sm);
   padding: 1rem 1.1rem;
@@ -345,6 +376,12 @@ label { display: block; font-size: 0.85rem; font-weight: 500; color: var(--text-
 }
 .feedback.good { background: var(--good-soft); border-color: color-mix(in srgb, var(--good) 30%, transparent); border-left-color: var(--good); }
 .feedback.bad { background: var(--bad-soft); border-color: color-mix(in srgb, var(--bad) 30%, transparent); border-left-color: var(--bad); }
+/* A judge that could not answer is not a wrong answer, so it must not look like one. */
+.feedback.neutral {
+  background: #f7f8fa;
+  border-color: var(--line-strong);
+  border-left-color: var(--muted);
+}
 .feedback .headword { font-size: 1.3rem; font-weight: 700; letter-spacing: -0.01em; }
 .feedback .meaning { margin-top: 0.15rem; }
 
@@ -470,8 +507,7 @@ td a { font-weight: 500; }
   background: linear-gradient(180deg, #7ea3f7, var(--accent));
 }
 
-.placement-list { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
-.placement-list label {
+.placement-list { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }.placement-list label {
   display: flex;
   gap: 0.6rem;
   align-items: flex-start;
@@ -488,6 +524,28 @@ td a { font-weight: 500; }
 .placement-list label:hover { border-color: var(--line-strong); background: #fbfcff; }
 .placement-list label:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
 .placement-list input { margin-top: 0.25rem; accent-color: var(--accent); }
+
+/* Review panel ------------------------------------------------------------ */
+
+.counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+  margin-bottom: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.counts b {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  margin-left: 0.25rem;
+}
+
+.judge-call { padding: 1rem 1.15rem; }
+.judge-word { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; }
+.judge-answer { margin: 0.5rem 0 0.15rem; font-size: 0.95rem; }
+.judge-answer strong { font-size: 1.05rem; }
+.judge-call .tabs { margin-bottom: 0.5rem; }
 
 /* Loading states ---------------------------------------------------------- */
 

@@ -1,7 +1,13 @@
-import { useState, type FormEvent, type ReactElement } from 'react'
+import { useEffect, useState, type FormEvent, type ReactElement } from 'react'
 import { api, ApiError, type UserResponse } from '../api'
 import { useAuth } from '../auth-context'
 import { Spinner } from '../components/Loading'
+import {
+  canSpeak, loadVoices, pickVoice, rankVoices, readSettings, speak, writeSettings,
+  MAX_RATE, MIN_RATE, type SpeechSettings,
+} from '../lib/speech'
+
+const PREVIEW_WORD = 'abandon'
 
 export default function Settings(): ReactElement {
   const { user, setUser, logout } = useAuth()
@@ -12,6 +18,27 @@ export default function Settings(): ReactElement {
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
   const [signingOut, setSigningOut] = useState(false)
+  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([])
+  const [speech, setSpeech] = useState<SpeechSettings>(() => readSettings())
+
+  useEffect(() => {
+    if (!canSpeak()) return
+    let cancelled = false
+    void loadVoices().then((list) => {
+      if (!cancelled) setVoices(rankVoices(list, readSettings().voiceURI))
+    })
+    return () => { cancelled = true }
+  }, [])
+
+  function updateSpeech(next: SpeechSettings): void {
+    setSpeech(next)
+    writeSettings(next)
+  }
+
+  function preview(): void {
+    writeSettings(speech)
+    speak(PREVIEW_WORD)
+  }
 
   async function save(e: FormEvent): Promise<void> {
     e.preventDefault()
@@ -75,6 +102,48 @@ export default function Settings(): ReactElement {
           </button>
         </div>
       </form>
+
+      {canSpeak() && (
+        <div className="card stack" style={{ maxWidth: 420 }}>
+          <h2>发音</h2>
+          <div className="field">
+            <label htmlFor="voice">朗读声音</label>
+            <select
+              id="voice"
+              value={speech.voiceURI ?? ''}
+              onChange={(e) => updateSpeech({ ...speech, voiceURI: e.target.value || null })}
+            >
+              <option value="">自动选择（推荐）</option>
+              {voices.map((voice) => (
+                <option key={voice.voiceURI} value={voice.voiceURI}>
+                  {voice.name} ({voice.lang})
+                </option>
+              ))}
+            </select>
+            <p className="small muted">
+              {voices.length > 0
+                ? `找到 ${voices.length} 个英语声音。带 Natural 或 Neural 的通常最自然。`
+                : '正在读取系统里的语音包…'}
+            </p>
+          </div>
+          <div className="field">
+            <label htmlFor="rate">语速：{speech.rate.toFixed(2)}×</label>
+            <input
+              id="rate"
+              type="range"
+              min={MIN_RATE}
+              max={MAX_RATE}
+              step={0.05}
+              value={speech.rate}
+              onChange={(e) => updateSpeech({ ...speech, rate: Number(e.target.value) })}
+            />
+          </div>
+          <div className="row">
+            <button type="button" onClick={preview} aria-label="试听当前发音">🔊 试听</button>
+            <span className="muted small">当前：{pickVoice(voices, speech.voiceURI)?.name ?? '系统默认'}</span>
+          </div>
+        </div>
+      )}
     </div>
   )
 }

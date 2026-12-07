@@ -102,6 +102,12 @@ function toCard(p: ProgressSnapshot, now: Date): Card {
 export interface AnswerInput {
   correct: boolean;
   responseMs: number | null;
+  /**
+   * The learner needed a hint (or answered with a synonym instead of the target).
+   * Counts as a correct answer, but never advances them toward "learnt" and is
+   * scheduled to come back within a day.
+   */
+  hinted?: boolean;
 }
 
 export interface AnswerResult {
@@ -124,13 +130,18 @@ export function applyAnswer(
   });
 
   const rating = chooseRating(answer.correct, answer.responseMs, cfg);
-  const { card } = scheduler.next(toCard(prev, now), now, rating);
-
+  // A hinted answer still proves recognition, so it earns a rating — but no better than
+  // Hard, because recalling it unaided is the thing we are trying to measure.
+  const effectiveRating: Grade = answer.hinted && rating > Rating.Hard ? Rating.Hard : rating;
+  const { card } = scheduler.next(toCard(prev, now), now, effectiveRating);
+  const fullCredit = answer.correct && !answer.hinted;
   const sameDayAsLast = prev.lastReviewAt != null && dayKey(prev.lastReviewAt) === dayKey(now);
   const totalAttempts = prev.totalAttempts + 1;
 
   let state: WordStateName = prev.state === 'new' ? 'learning' : prev.state;
-  let correctStreak = answer.correct ? prev.correctStreak + 1 : 0;
+  let correctStreak = answer.correct
+    ? (fullCredit ? prev.correctStreak + 1 : prev.correctStreak)
+    : 0;
   let distinctDaysCorrect = prev.distinctDaysCorrect;
   let lapses = prev.lapses;
   let learntAt = prev.learntAt;
@@ -143,11 +154,11 @@ export function applyAnswer(
       state = 'relearning';
       if (prev.state === 'review') lapses += 1;
     }
-  } else if (prev.correctStreak === 0 || !sameDayAsLast) {
+  } else if (fullCredit && (prev.correctStreak === 0 || !sameDayAsLast)) {
     distinctDaysCorrect = prev.correctStreak === 0 ? 1 : distinctDaysCorrect + 1;
   }
 
-  if (answer.correct) {
+  if (fullCredit) {
     if (state === 'learning') {
       const fast = answer.responseMs != null && answer.responseMs < cfg.learntMaxMs;
       if (correctStreak >= cfg.learntStreak && distinctDaysCorrect >= cfg.learntDays && fast) {
@@ -164,13 +175,14 @@ export function applyAnswer(
   let dueAt = answer.correct
     ? card.due
     : new Date(now.getTime() + cfg.missRetryMinutes * 60_000);
-  if (answer.correct && state !== 'review') {
+  // Unlearnt words, and anything answered with a hint, come back within a day at the latest.
+  if (answer.correct && (state !== 'review' || answer.hinted)) {
     const cap = new Date(now.getTime() + cfg.unlearntMaxIntervalDays * 86_400_000);
     if (dueAt > cap) dueAt = cap;
   }
 
   return {
-    rating,
+    rating: effectiveRating,
     stateBefore: prev.state,
     becameLearnt,
     next: {

@@ -27,6 +27,23 @@ npm run db:migrate
 npm run db:seed        # needs data/words.json, see "Word list" below
 ```
 
+### Grading typed answers
+
+Free-text answers are graded on the server. Rules run first: the headword, its listed
+alternative forms, its inflections, a one-letter typo, and any other word in the list that
+shares a sense with the target (accepted as a synonym, but it does not count toward
+mastery). Anything the rules cannot settle is sent to an optional judge — set **one** of
+these in `server/.env`:
+
+```
+JEV_API_KEY=...        # TypeSafe Jev: state + typed choice, calibrated confidence
+LLM_API_KEY=...        # any OpenAI-compatible endpoint; set LLM_BASE_URL and LLM_MODEL too
+```
+
+Leave both blank and grading stays rule-only: no network calls, nothing to configure.
+A judge that times out or answers with low confidence marks the answer "unverified" —
+nothing is recorded, so a flaky network never counts as a wrong answer.
+
 ## Run
 
 Run these commands from the repository root. Setup, migration and seeding only need to be repeated when their inputs change.

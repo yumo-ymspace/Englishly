@@ -1,9 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactElement } from 'react'
 import { Link } from 'react-router-dom'
-import { api, type PoolWord, type QuestionType, type Queue, type QueueWord, type ReviewResult } from '../api'
+import {
+  api, type PoolWord, type QuestionType, type Queue, type QueueWord, type ReviewRelation, type ReviewResult,
+} from '../api'
 import { Spinner, StudySkeleton } from '../components/Loading'
 import { canSpeak, speak } from '../lib/speech'
-import { buildCloze, checkTyped, firstMeaning, shuffle, splitList } from '../lib/text'
+import { buildCloze, firstMeaning, shuffle, splitList } from '../lib/text'
 
 const ROUND_SIZE = 40
 
@@ -40,7 +42,7 @@ function buildQuestion(item: Item, pool: PoolWord[]): Question {
     : null
   let type: QuestionType = 'mcq'
   if (word.state !== 'new' && !missed) {
-    const choices: QuestionType[] = ['mcq', 'typing']
+    const choices: QuestionType[] = ['mcq', 'typing', 'synonym']
     if (cloze) choices.push('cloze')
     if (canSpeak()) choices.push('listen')
     type = choices[Math.floor(Math.random() * choices.length)] ?? 'mcq'
@@ -49,9 +51,22 @@ function buildQuestion(item: Item, pool: PoolWord[]): Question {
   return { type, options, cloze: type === 'cloze' ? cloze : null }
 }
 
+// Hearing the word is the answer for a production question, so only the types where
+// it is free reinforcement play on their own.
+function autoplays(type: QuestionType): boolean {
+  return type === 'mcq' || type === 'listen'
+}
+
+function elapsedMs(startedAt: number): number {
+  return Math.round(performance.now() - startedAt)
+}
+
 interface Outcome {
   correct: boolean
-  typo: boolean
+  credited: boolean
+  requeue: boolean
+  relation: ReviewRelation
+  note: string | null
   chosenId?: number
   learnt: boolean
 }
@@ -65,6 +80,8 @@ export default function Study(): ReactElement {
   const [learntNow, setLearntNow] = useState<string[]>([])
   const [outcome, setOutcome] = useState<Outcome | null>(null)
   const [typed, setTyped] = useState('')
+  const [hintUsed, setHintUsed] = useState(false)
+  const [grading, setGrading] = useState(false)
   const [error, setError] = useState('')
   const [saving, setSaving] = useState(0)
   const [round, setRound] = useState(0)
@@ -85,6 +102,7 @@ export default function Study(): ReactElement {
         setLearntNow([])
         setOutcome(null)
         setTyped('')
+        setHintUsed(false)
         setError('')
       })
       .catch(() => !cancelled && setError('无法加载今日单词，请确认服务器是否在运行。'))
@@ -97,7 +115,7 @@ export default function Study(): ReactElement {
   useEffect(() => {
     if (!current || !question) return
     startedAt.current = performance.now()
-    if (question.type === 'listen') speak(current.word.headword)
+    if (autoplays(question.type)) speak(current.word.headword)
   }, [current, question])
 
   const next = useCallback(() => {
@@ -105,14 +123,16 @@ export default function Study(): ReactElement {
       if (!prev || !outcome || prev.length === 0) return prev
       const [head, ...rest] = prev
       if (!head) return prev
-      if (outcome.correct) return rest
+      // Anything that has not settled comes back later in the same round.
+      if (!outcome.requeue) return rest
       const retry: Item = { key: keyCounter.current++, word: head.word, missed: true }
       const at = Math.min(3, rest.length)
       return [...rest.slice(0, at), retry, ...rest.slice(at)]
     })
-    if (outcome?.correct) setDoneCount((n) => n + 1)
+    if (outcome?.requeue === false) setDoneCount((n) => n + 1)
     setOutcome(null)
     setTyped('')
+    setHintUsed(false)
   }, [outcome])
 
   useEffect(() => {
@@ -130,11 +150,24 @@ export default function Study(): ReactElement {
     setRound((r) => r + 1)
   }
 
-  async function record(correct: boolean, typo: boolean, chosenId?: number): Promise<void> {
+  function applyResult(r: ReviewResult): void {
+    setOutcome((o) => ({
+      correct: r.correct,
+      credited: r.credited,
+      requeue: r.requeue,
+      relation: r.relation,
+      note: r.note,
+      chosenId: o?.chosenId,
+      learnt: r.becameLearnt,
+    }))
+    if (r.becameLearnt && current) setLearntNow((l) => [...l, current.word.headword])
+  }
+
+  async function recordChoice(correct: boolean, chosenId?: number): Promise<void> {
     if (!current || !question || outcome) return
-    const responseMs = Math.round(performance.now() - startedAt.current)
+    const responseMs = elapsedMs(startedAt.current)
     setError('')
-    setOutcome({ correct, typo, chosenId, learnt: false })
+    setOutcome({ correct, credited: correct, requeue: !correct, relation: correct ? 'same' : 'wrong', note: null, chosenId, learnt: false })
     setAttempts((a) => ({ right: a.right + (correct ? 1 : 0), wrong: a.wrong + (correct ? 0 : 1) }))
     setSaving((n) => n + 1)
     try {
@@ -142,10 +175,7 @@ export default function Study(): ReactElement {
         method: 'POST',
         body: { wordId: current.word.id, questionType: question.type, correct, responseMs },
       })
-      if (r.becameLearnt) {
-        setLearntNow((l) => [...l, current.word.headword])
-        setOutcome((o) => (o ? { ...o, learnt: true } : o))
-      }
+      applyResult(r)
     } catch {
       setError('无法保存刚才的答案，请检查服务器连接。')
     } finally {
@@ -153,12 +183,42 @@ export default function Study(): ReactElement {
     }
   }
 
-  function submitTyped(e: FormEvent): void {
+  async function submitTyped(e: FormEvent): Promise<void> {
     e.preventDefault()
-    if (!current || outcome || !typed.trim()) return
-    const accepted = [current.word.headword, ...splitList(current.word.altForms)]
-    const r = checkTyped(typed, question?.type === 'cloze' && question.cloze ? [question.cloze.answer, ...accepted] : accepted)
-    void record(r.correct, r.typo)
+    if (!current || outcome || grading || !typed.trim()) return
+    const responseMs = elapsedMs(startedAt.current)
+    setError('')
+    setGrading(true)
+    setSaving((n) => n + 1)
+    try {
+      const r = await api<ReviewResult>('/review', {
+        method: 'POST',
+        body: {
+          wordId: current.word.id,
+          questionType: question?.type ?? 'typing',
+          answer: typed,
+          hintUsed,
+          responseMs,
+        },
+      })
+      if (r.unverified) {
+        setOutcome({ correct: false, credited: false, requeue: true, relation: 'unverified', note: r.note, learnt: false })
+      } else {
+        setAttempts((a) => ({ right: a.right + (r.correct ? 1 : 0), wrong: a.wrong + (r.correct ? 0 : 1) }))
+        applyResult(r)
+      }
+    } catch {
+      setError('无法验证刚才的答案，请检查服务器连接。')
+    } finally {
+      setGrading(false)
+      setSaving((n) => Math.max(0, n - 1))
+    }
+  }
+
+  function revealAudio(): void {
+    if (!current) return
+    setHintUsed(true)
+    speak(current.word.headword)
   }
 
   if (error && !items) {
@@ -193,6 +253,9 @@ export default function Study(): ReactElement {
 
   const w = current.word
   const meaning = firstMeaning(w.meaningZh)
+  // The inverse exercise is typed too, but hearing the target word would not help.
+  const needsInput = question.type === 'typing' || question.type === 'cloze' || question.type === 'synonym'
+  const hintable = question.type === 'typing' || question.type === 'cloze'
 
   return (
     <div>
@@ -207,6 +270,11 @@ export default function Study(): ReactElement {
           <>
             <div className="prompt">{w.headword}</div>
             <div className="sub">{w.ipa ?? ''} {w.pos ? `· ${w.pos}.` : ''}</div>
+            {canSpeak() && (
+              <button className="audio-hint" onClick={() => speak(w.headword)} aria-label={`朗读 ${w.headword}`}>
+                🔊 听发音
+              </button>
+            )}
             {current.missed && <p className="small muted">这个词刚才答错了，再试一次。</p>}
           </>
         )}
@@ -228,6 +296,27 @@ export default function Study(): ReactElement {
             <div className="sub">{w.exampleZh ?? meaning}</div>
           </>
         )}
+        {question.type === 'synonym' && (
+          <>
+            <div className="prompt" style={{ fontSize: '1.5rem' }}>{meaning}</div>
+            <div className="sub">
+              用另一个英文单词或短语表达这个意思，<strong>不要用 {w.headword}</strong>。
+            </div>
+          </>
+        )}
+
+        {hintable && canSpeak() && !outcome && (
+          <button
+            className={`audio-hint${hintUsed ? ' used' : ''}`}
+            onClick={revealAudio}
+            aria-label="听发音，这是一条提示"
+          >
+            {hintUsed ? '🔊 再听一次' : '🔊 听发音（提示）'}
+          </button>
+        )}
+        {hintable && hintUsed && !outcome && (
+          <p className="hint-note">已使用提示：这道题不算完整正确，这个单词会再出现一次。</p>
+        )}
 
         {(question.type === 'mcq' || question.type === 'listen') && (
           <div className="options">
@@ -238,7 +327,7 @@ export default function Study(): ReactElement {
                   key={o.id}
                   className={`option ${state}`}
                   disabled={!!outcome}
-                  onClick={() => void record(o.id === w.id, false, o.id)}
+                  onClick={() => void recordChoice(o.id === w.id, o.id)}
                 >
                   {o.text}
                 </button>
@@ -247,35 +336,42 @@ export default function Study(): ReactElement {
           </div>
         )}
 
-        {(question.type === 'typing' || question.type === 'cloze') && (
-          <form className="typing" onSubmit={submitTyped}>
+        {needsInput && (
+          <form className="typing" onSubmit={(e) => void submitTyped(e)}>
             <input
               type="text"
               value={typed}
               onChange={(e) => setTyped(e.target.value)}
-              disabled={!!outcome}
+              disabled={!!outcome || grading}
               autoFocus
               autoComplete="off"
               autoCapitalize="off"
               spellCheck={false}
               placeholder="输入答案"
             />
-            <button className="primary" type="submit" disabled={!!outcome || !typed.trim()}>检查</button>
+            <button className="primary" type="submit" disabled={!!outcome || grading || !typed.trim()} aria-busy={grading}>
+              {grading ? <Spinner size={14} label="判定中…" /> : '检查'}
+            </button>
           </form>
         )}
 
         {outcome && (
-          <div className={`feedback ${outcome.correct ? 'good' : 'bad'}`}>
+          <div className={`feedback ${outcome.relation === 'unverified' ? 'neutral' : outcome.correct ? 'good' : 'bad'}`}>
             <div>
               <span className="headword">{w.headword}</span>
               {w.ipa && <span className="muted"> {w.ipa}</span>}
-              {canSpeak() && <button className="link" style={{ marginLeft: '0.5rem' }} onClick={() => speak(w.headword)} aria-label="朗读">🔊</button>}
+              {canSpeak() && (
+                <button className="link" style={{ marginLeft: '0.5rem' }} onClick={() => speak(w.headword)} aria-label={`朗读 ${w.headword}`}>🔊</button>
+              )}
               {w.isLeech && <span className="badge warn">易错词</span>}
               {outcome.learnt && <span className="badge">已掌握！</span>}
             </div>
-            {outcome.correct
-              ? <p className="small" style={{ color: 'var(--good)' }}>{outcome.typo ? '正确，但请注意拼写。' : '正确'}</p>
-              : <p className="small" style={{ color: 'var(--bad)' }}>不太对。</p>}
+            {outcome.relation === 'unverified'
+              ? <p className="small muted">{outcome.note ?? '暂时没能验证这个答案，不计分。'}</p>
+              : outcome.correct
+                ? <p className="small" style={{ color: 'var(--good)' }}>{outcome.credited ? '正确' : '正确，但不算完整掌握。'}</p>
+                : <p className="small" style={{ color: 'var(--bad)' }}>不太对。</p>}
+            {outcome.note && outcome.relation !== 'unverified' && <p className="small muted">{outcome.note}</p>}
             <p className="meaning">{w.meaningZh}</p>
             {w.exampleEn && <p className="small">{w.exampleEn}<br /><span className="muted">{w.exampleZh}</span></p>}
             {w.isLeech && w.exampleEn && <p className="small muted">这个词总是记不住。把例句大声读一遍。</p>}

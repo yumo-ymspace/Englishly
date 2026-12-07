@@ -6,6 +6,7 @@ import { BootScreen } from './components/Loading'
 import Home from './pages/Home'
 import Login from './pages/Login'
 import Placement from './pages/Placement'
+import Review from './pages/Review'
 import Settings from './pages/Settings'
 import Stats from './pages/Stats'
 import Study from './pages/Study'
@@ -24,6 +25,7 @@ function Shell(): ReactElement {
         <NavLink to="/" end>首页</NavLink>
         <NavLink to="/words">单词</NavLink>
         <NavLink to="/stats">统计</NavLink>
+        {user.isTeacher && <NavLink to="/review">审核</NavLink>}
         <NavLink to="/settings">设置</NavLink>
       </nav>
       <main className="main">
@@ -34,6 +36,7 @@ function Shell(): ReactElement {
           <Route path="/words" element={<Words />} />
           <Route path="/words/:id" element={<WordDetail />} />
           <Route path="/stats" element={<Stats />} />
+          {user.isTeacher && <Route path="/review" element={<Review />} />}
           <Route path="/settings" element={<Settings />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

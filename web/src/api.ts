@@ -11,7 +11,7 @@ export class ApiError extends Error {
 }
 
 interface ApiRequest {
-  method?: 'GET' | 'POST' | 'PATCH'
+  method?: 'GET' | 'POST' | 'PATCH' | 'DELETE'
   body?: unknown
 }
 
@@ -45,6 +45,7 @@ export interface User {
   username: string
   displayName: string | null
   dailyNewLimit: number
+  isTeacher: boolean
 }
 
 export interface UserResponse {
@@ -52,7 +53,7 @@ export interface UserResponse {
 }
 
 export type WordState = 'new' | 'learning' | 'review' | 'relearning'
-export type QuestionType = 'mcq' | 'typing' | 'cloze' | 'listen'
+export type QuestionType = 'mcq' | 'typing' | 'cloze' | 'listen' | 'synonym'
 
 export interface Word {
   id: number
@@ -90,12 +91,56 @@ export interface Queue {
   pool: PoolWord[]
 }
 
+export type ReviewRelation =
+  | 'same' | 'inflection' | 'typo' | 'synonym' | 'excluded' | 'unverified' | 'wrong'
+
 export interface ReviewResult {
-  state: WordState
-  dueAt: string
+  state: WordState | null
+  dueAt: string | null
   becameLearnt: boolean
   isLeech: boolean
   lapses: number
+  /** Whether the answer was right. */
+  correct: boolean
+  /** Whether it counts in full toward mastery; false when a hint or a synonym was used. */
+  credited: boolean
+  /** Whether the question comes back later in the same round. */
+  requeue: boolean
+  relation: ReviewRelation
+  target: string
+  note: string | null
+  /** The judge could not decide; nothing was recorded. */
+  unverified?: boolean
+}
+
+export interface JudgeCall {
+  id: number
+  answerText: string
+  exercise: string
+  verdict: string
+  confidence: number | null
+  source: string
+  status: 'pending' | 'confirmed' | 'corrected'
+  decided: string | null
+  createdAt: string
+  wordId: number
+  headword: string
+  pos: string | null
+  meaningZh: string
+  exampleEn: string | null
+}
+
+export interface JudgeCounts {
+  pending: number
+  confirmed: number
+  corrected: number
+  unverified: number
+  total: number
+}
+
+export interface JudgeCallsResponse {
+  calls: JudgeCall[]
+  counts: JudgeCounts
 }
 
 export interface Summary {
@@ -227,8 +272,23 @@ const QUESTION_TYPE_LABEL: Record<QuestionType, string> = {
   typing: '拼写',
   cloze: '填空',
   listen: '听力',
+  synonym: '换个词',
 }
 
 export function questionTypeLabel(type: QuestionType): string {
   return QUESTION_TYPE_LABEL[type]
+}
+
+const RELATION_LABEL: Record<ReviewRelation, string> = {
+  same: '就是这个词',
+  inflection: '词形',
+  typo: '拼写小错',
+  synonym: '同义但不同词',
+  excluded: '正是要排除的词',
+  unverified: '无法判断',
+  wrong: '不对',
+}
+
+export function relationLabel(relation: ReviewRelation | string): string {
+  return RELATION_LABEL[relation as ReviewRelation] ?? relation
 }

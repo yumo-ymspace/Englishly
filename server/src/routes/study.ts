@@ -1,19 +1,42 @@
-import { and, asc, eq, isNull, lte, ne, sql } from 'drizzle-orm';
+import { and, asc, desc, eq, isNull, lte, ne, sql } from 'drizzle-orm';
 import type { FastifyInstance } from 'fastify';
 import { z } from 'zod';
 import { requireUser } from '../auth.js';
 import { getDb } from '../db.js';
 import { applyAnswer, emptyProgress, type ProgressSnapshot } from '../engine/engine.js';
-import { progress, reviews, users, words } from '../schema.js';
+import { clozeAnswer, gradeAnswer, splitList, type AcceptedAnswer, type GradeResult } from '../grader/grade.js';
+import { getSiblings } from '../grader/gloss-cache.js';
+import { judgeFromEnv, type Judge } from '../judge/judge.js';
+import { acceptedAnswers, judgeCalls, progress, reviews, users, words } from '../schema.js';
 
 const reviewBody = z.object({
   wordId: z.number().int(),
-  questionType: z.enum(['mcq', 'typing', 'cloze', 'listen']),
-  correct: z.boolean(),
+  questionType: z.enum(['mcq', 'typing', 'cloze', 'listen', 'synonym']),
+  // Free-text answers are graded here; multiple choice sends the verdict it already knows.
+  answer: z.string().trim().max(120).optional(),
+  correct: z.boolean().optional(),
+  hintUsed: z.boolean().optional(),
   responseMs: z.number().int().min(0).max(600_000).nullable().optional(),
 });
 
 const placementBody = z.object({ knownWordIds: z.array(z.number().int()).max(3500) });
+
+let judgeInstance: Judge | null | undefined;
+
+function getJudge(): Judge | null {
+  if (judgeInstance === undefined) judgeInstance = judgeFromEnv();
+  return judgeInstance;
+}
+
+async function teacherRules(wordId: number): Promise<AcceptedAnswer[]> {
+  const rows = await getDb()
+    .select({ text: acceptedAnswers.text, relation: acceptedAnswers.relation })
+    .from(acceptedAnswers)
+    .where(eq(acceptedAnswers.wordId, wordId));
+  return rows as AcceptedAnswer[];
+}
+
+
 
 export async function studyRoutes(app: FastifyInstance) {
   app.addHook('preHandler', requireUser);
@@ -68,14 +91,105 @@ export async function studyRoutes(app: FastifyInstance) {
   app.post('/review', async (req, reply) => {
     const body = reviewBody.safeParse(req.body);
     if (!body.success) return reply.code(400).send({ error: 'invalid_body' });
-    const { wordId, questionType, correct } = body.data;
-    const responseMs = body.data.responseMs ?? null;
+    const { wordId, questionType, responseMs = null } = body.data;
+    const hintUsed = body.data.hintUsed ?? false;
     const db = getDb();
     const now = new Date();
 
+    const [word] = await db.select().from(words).where(eq(words.id, wordId));
+    if (!word) return reply.code(404).send({ error: 'word_not_found' });
+
+    let correct: boolean;
+    let hinted = hintUsed;
+    let graded: GradeResult | null = null;
+
+    if (body.data.answer !== undefined) {
+      const excludeTarget = questionType === 'synonym';
+      const expectedForm = questionType === 'cloze' && word.exampleEn
+        ? clozeAnswer(word.exampleEn, [word.headword, ...splitList(word.altForms), ...splitList(word.inflections)])
+        : null;
+      graded = await gradeAnswer(word, body.data.answer, {
+        siblings: await getSiblings(word),
+        accepted: await teacherRules(wordId),
+        hintUsed,
+        expectedForm,
+        excludeTarget,
+        judge: getJudge(),
+        exercise: questionType,
+      });
+
+      // Every model judgement is kept for the teacher, including unverified ones.
+      if (graded.source === 'judge' && graded.judge) {
+        await db.insert(judgeCalls).values({
+          userId: req.userId,
+          wordId,
+          answerText: body.data.answer,
+          exercise: questionType,
+          verdict: graded.verdict,
+          confidence: graded.judge.confidence,
+          source: graded.judge.name,
+        });
+      }
+
+      if (graded.verdict === 'unverified') {
+        // The judge could not decide. Record nothing against the learner.
+        return {
+          unverified: true,
+          state: null,
+          dueAt: null,
+          becameLearnt: false,
+          isLeech: false,
+          lapses: 0,
+          correct: false,
+          credited: false,
+          requeue: true,
+          relation: graded.verdict,
+          target: graded.target,
+          note: graded.note,
+        };
+      }
+      correct = graded.correct;
+      hinted = graded.hinted;
+    } else if (body.data.correct !== undefined) {
+      correct = body.data.correct;
+    } else {
+      return reply.code(400).send({ error: 'missing_answer' });
+    }
+
+    // The inverse exercise grades meaning, not the target, so it never moves the schedule.
+    if (questionType === 'synonym') {
+      const [row] = await db
+        .select()
+        .from(progress)
+        .where(and(eq(progress.userId, req.userId), eq(progress.wordId, wordId)));
+      await db.insert(reviews).values({
+        userId: req.userId,
+        wordId,
+        reviewedAt: now,
+        questionType,
+        correct,
+        responseMs,
+        stateBefore: row?.state ?? null,
+        answerText: body.data.answer ?? null,
+        verdict: graded?.verdict ?? null,
+        hinted: false,
+      });
+      return {
+        state: row?.state ?? null,
+        dueAt: row?.dueAt ?? null,
+        becameLearnt: false,
+        isLeech: row?.isLeech ?? false,
+        lapses: row?.lapses ?? 0,
+        correct,
+        credited: false,
+        requeue: graded?.requeue ?? true,
+        relation: graded?.verdict ?? 'wrong',
+        target: word.headword,
+        note: graded?.note ?? null,
+      };
+    }
+
     const result = await db.transaction(async (tx) => {
-      const [word] = await tx.select({ id: words.id }).from(words).where(eq(words.id, wordId));
-      if (!word) return null;
       const [row] = await tx
         .select()
         .from(progress)
@@ -86,7 +200,7 @@ export async function studyRoutes(app: FastifyInstance) {
         const { userId: _u, wordId: _w, ...snap } = row;
         prev = snap;
       }
-      const r = applyAnswer(prev, { correct, responseMs }, now);
+      const r = applyAnswer(prev, { correct, responseMs, hinted }, now);
       await tx
         .insert(progress)
         .values({ userId: req.userId, wordId, ...r.next })
@@ -100,17 +214,25 @@ export async function studyRoutes(app: FastifyInstance) {
         responseMs,
         stateBefore: r.stateBefore,
         stabilityAfter: r.next.stability,
+        answerText: body.data.answer ?? null,
+        verdict: graded?.verdict ?? (correct ? 'same' : 'wrong'),
+        hinted,
       });
       return r;
     });
 
-    if (!result) return reply.code(404).send({ error: 'word_not_found' });
     return {
       state: result.next.state,
       dueAt: result.next.dueAt,
       becameLearnt: result.becameLearnt,
       isLeech: result.next.isLeech,
       lapses: result.next.lapses,
+      correct,
+      credited: graded ? graded.credited : correct && !hinted,
+      requeue: graded ? graded.requeue : !correct,
+      relation: graded ? graded.verdict : correct ? 'same' : 'wrong',
+      target: word.headword,
+      note: graded?.note ?? null,
     };
   });
 

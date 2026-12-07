@@ -1,6 +1,6 @@
 import {
   pgTable, pgEnum, serial, bigserial, text, integer, real, boolean,
-  timestamp, primaryKey, index,
+  timestamp, primaryKey, index, uniqueIndex,
 } from 'drizzle-orm/pg-core';
 
 export const wordState = pgEnum('word_state', ['new', 'learning', 'review', 'relearning']);
@@ -63,8 +63,48 @@ export const reviews = pgTable('reviews', {
   responseMs: integer('response_ms'),
   stateBefore: wordState('state_before'),
   stabilityAfter: real('stability_after'),
+  // What the learner actually typed, and how it was graded — the audit trail for
+  // rule-first grading and the source of teacher-confirmed answers.
+  answerText: text('answer_text'),
+  verdict: text('verdict'),
+  hinted: boolean('hinted').notNull().default(false),
 }, (t) => ({
   userTimeIdx: index('idx_reviews_user_time').on(t.userId, t.reviewedAt),
+}));
+
+// Answers a teacher has ruled on. Checked before the judge, so a settled answer never
+// costs a model call again. relation 'wrong' records a known-wrong answer.
+export const acceptedAnswers = pgTable('accepted_answers', {
+  id: serial('id').primaryKey(),
+  wordId: integer('word_id').notNull().references(() => words.id),
+  text: text('text').notNull(),
+  relation: text('relation').notNull(),
+  source: text('source').notNull(),
+  createdBy: integer('created_by').references(() => users.id, { onDelete: 'set null' }),
+  createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+}, (t) => ({
+  uniq: uniqueIndex('uniq_accepted_answer').on(t.wordId, t.text),
+}));
+
+// Every model judgement, including the ones that came back unverified. Nothing here
+// affects scheduling; it is the teacher's queue.
+export const judgeCalls = pgTable('judge_calls', {
+  id: bigserial('id', { mode: 'number' }).primaryKey(),
+  userId: integer('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+  wordId: integer('word_id').notNull().references(() => words.id),
+  answerText: text('answer_text').notNull(),
+  exercise: text('exercise').notNull(),
+  verdict: text('verdict').notNull(),
+  confidence: real('confidence'),
+  source: text('source').notNull(),
+  // pending | confirmed | corrected | rejected
+  status: text('status').notNull().default('pending'),
+  decided: text('decided'),
+  reviewedBy: integer('reviewed_by').references(() => users.id, { onDelete: 'set null' }),
+  reviewedAt: timestamp('reviewed_at', { withTimezone: true }),
+  createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+}, (t) => ({
+  statusIdx: index('idx_judge_calls_status').on(t.status, t.createdAt),
 }));
 
 export const sessions = pgTable('sessions', {

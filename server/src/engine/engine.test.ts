@@ -66,6 +66,61 @@ describe('learnt rule', () => {
   });
 });
 
+describe('hinted answers', () => {
+  it('does not advance a hint-assisted correct answer toward learnt', () => {
+    const { p } = run([
+      { t: at(1), correct: true, ms: 2000 },
+      { t: at(1, 11), correct: true, ms: 2000 },
+      { t: at(2), correct: true, ms: 2000 },
+    ]);
+    expect(p.state).toBe('review');
+
+    const hinted = applyAnswer(emptyProgress, { correct: true, responseMs: 2000, hinted: true }, at(1));
+    expect(hinted.next.state).toBe('learning');
+    expect(hinted.next.correctStreak).toBe(0);
+    expect(hinted.next.distinctDaysCorrect).toBe(0);
+    expect(hinted.next.learntAt).toBeNull();
+    expect(hinted.next.reps).toBe(1);
+  });
+
+  it('keeps a streak intact but does not grow it', () => {
+    const first = applyAnswer(emptyProgress, { correct: true, responseMs: 2000 }, at(1)).next;
+    expect(first.correctStreak).toBe(1);
+    const second = applyAnswer(first, { correct: true, responseMs: 2000, hinted: true }, at(1, 11)).next;
+    expect(second.correctStreak).toBe(1);
+    expect(second.distinctDaysCorrect).toBe(1);
+  });
+
+  it('caps the rating at Hard and brings the word back within a day', () => {
+    const fast = applyAnswer(emptyProgress, { correct: true, responseMs: 1000 }, at(1));
+    const hinted = applyAnswer(emptyProgress, { correct: true, responseMs: 1000, hinted: true }, at(1));
+    expect(fast.rating).toBe(4);
+    expect(hinted.rating).toBe(2);
+    expect(hinted.next.dueAt!.getTime() - at(1).getTime()).toBeLessThanOrEqual(86_400_000);
+  });
+
+  it('never becomes learnt from hinted answers alone', () => {
+    let p = emptyProgress;
+    for (let day = 1; day <= 6; day++) {
+      p = applyAnswer(p, { correct: true, responseMs: 2000, hinted: true }, at(day)).next;
+      p = applyAnswer(p, { correct: true, responseMs: 2000, hinted: true }, at(day, 11)).next;
+    }
+    expect(p.state).toBe('learning');
+    expect(p.learntAt).toBeNull();
+  });
+
+  it('still records a lapse for a wrong answer even after hints', () => {
+    const learnt = run([
+      { t: at(1), correct: true, ms: 2000 },
+      { t: at(1, 11), correct: true, ms: 2000 },
+      { t: at(2), correct: true, ms: 2000 },
+    ]).p;
+    const hintedWrong = applyAnswer(learnt, { correct: false, responseMs: 3000, hinted: true }, at(10));
+    expect(hintedWrong.next.state).toBe('relearning');
+    expect(hintedWrong.next.lapses).toBe(1);
+  });
+});
+
 describe('lapses and leeches', () => {
   const learnt = run([
     { t: at(1), correct: true, ms: 2000 },

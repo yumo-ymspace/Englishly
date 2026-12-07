@@ -6,6 +6,7 @@ import {
 } from '../auth.js';
 import { getDb } from '../db.js';
 import { sessions, users } from '../schema.js';
+import { isTeacherName } from '../teacher.js';
 
 const credentials = z.object({
   username: z.string().trim().min(3).max(32).regex(/^[A-Za-z0-9_.-]+$/),
@@ -34,6 +35,7 @@ const publicUser = (u: typeof users.$inferSelect) => ({
   username: u.username,
   displayName: u.displayName,
   dailyNewLimit: u.dailyNewLimit,
+  isTeacher: isTeacherName(u.username),
 });
 
 export async function authRoutes(app: FastifyInstance) {
