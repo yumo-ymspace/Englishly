@@ -9,7 +9,7 @@ interface SkeletonProps {
   className?: string
 }
 
-export function Skeleton({ width = '100%', height = '1rem', radius = 6, className = '' }: SkeletonProps): ReactElement {
+export function Skeleton({ width = '100%', height = '1rem', radius = 3, className = '' }: SkeletonProps): ReactElement {
   const style: CSSProperties = { width, height, borderRadius: radius }
   return <span className={`skeleton ${className}`.trim()} style={style} aria-hidden="true" />
 }
@@ -72,7 +72,7 @@ export function HomeSkeleton(): ReactElement {
             <Skeleton width={250} height="1.2rem" />
             <Skeleton width={185} height="0.85rem" />
           </div>
-          <Skeleton width={96} height={46} radius={10} />
+          <Skeleton width={96} height={46} />
         </div>
       </div>
       <div className="grid skeleton-gap">
@@ -140,7 +140,7 @@ export function StatsSkeleton(): ReactElement {
       {[0, 1, 2].map((i) => (
         <div className="card" key={i}>
           <Skeleton width={210} height="1.2rem" className="skeleton-gap-sm" />
-          <Skeleton height={i === 0 ? 120 : 180} radius={8} />
+          <Skeleton height={i === 0 ? 120 : 180} />
         </div>
       ))}
     </div>
@@ -154,7 +154,7 @@ export function StudySkeleton(): ReactElement {
         <Skeleton width={64} height="0.85rem" />
         <Skeleton width={80} height="0.85rem" />
       </div>
-      <Skeleton height={8} radius={99} />
+      <Skeleton height={8} />
       <div className="card question" style={{ marginTop: '1rem' }}>
         <div className="skeleton-center">
           <Skeleton width={200} height="2.2rem" className="skeleton-gap-sm" />
@@ -162,7 +162,7 @@ export function StudySkeleton(): ReactElement {
         </div>
         <div className="options">
           {[0, 1, 2, 3].map((i) => (
-            <Skeleton key={i} height={48} radius={10} />
+            <Skeleton key={i} height={48} />
           ))}
         </div>
       </div>
@@ -209,13 +209,13 @@ export function ReviewSkeleton(): ReactElement {
         <div className="card" key={i}>
           <div className="row spread skeleton-gap-sm">
             <Skeleton width={150} height="1.1rem" />
-            <Skeleton width={90} height="1.1rem" radius={99} />
+            <Skeleton width={90} height="1.1rem" />
           </div>
           <Skeleton width="45%" height="1rem" className="skeleton-gap-sm" />
           <Skeleton width="60%" height="0.85rem" className="skeleton-gap-sm" />
           <div className="row" style={{ gap: 6 }}>
             {[0, 1, 2, 3].map((j) => (
-              <Skeleton key={j} width={84} height={30} radius={8} />
+              <Skeleton key={j} width={84} height={30} />
             ))}
           </div>
         </div>
@@ -232,7 +232,7 @@ export function PlacementSkeleton(): ReactElement {
       <div className="placement-list">
         {Array.from({ length: 12 }, (_, i) => (
           <div className="placement-skeleton" key={i}>
-            <Skeleton width={16} height={16} radius={4} />
+            <Skeleton width={16} height={16} />
             <div className="skeleton-stack">
               <Skeleton width="55%" height="0.95rem" />
               <Skeleton width="80%" height="0.8rem" />
@@ -240,7 +240,7 @@ export function PlacementSkeleton(): ReactElement {
           </div>
         ))}
       </div>
-      <Skeleton width={150} height={44} radius={10} className="skeleton-gap" />
+      <Skeleton width={150} height={44} className="skeleton-gap" />
     </div>
   )
 }

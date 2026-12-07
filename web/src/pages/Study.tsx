@@ -5,6 +5,7 @@ import {
 } from '../api'
 import { Spinner, StudySkeleton } from '../components/Loading'
 import { canSpeak, speak } from '../lib/speech'
+import { retryIndex } from '../lib/scheduling'
 import { buildCloze, firstMeaning, shuffle, splitList } from '../lib/text'
 
 const ROUND_SIZE = 40
@@ -126,7 +127,7 @@ export default function Study(): ReactElement {
       // Anything that has not settled comes back later in the same round.
       if (!outcome.requeue) return rest
       const retry: Item = { key: keyCounter.current++, word: head.word, missed: true }
-      const at = Math.min(3, rest.length)
+      const at = retryIndex(rest)
       return [...rest.slice(0, at), retry, ...rest.slice(at)]
     })
     if (outcome?.requeue === false) setDoneCount((n) => n + 1)

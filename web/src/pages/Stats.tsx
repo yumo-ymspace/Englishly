@@ -19,7 +19,7 @@ function dayList(n: number): string[] {
 }
 
 const TOOLTIP_STYLE: CSSProperties = {
-  borderRadius: 10,
+  borderRadius: 3,
   border: '1px solid #e7e9ef',
   boxShadow: '0 4px 16px rgba(16, 24, 40, 0.08)',
   fontSize: 12,
@@ -106,8 +106,8 @@ export default function Stats(): ReactElement {
               <XAxis dataKey="day" fontSize={11} interval={4} />
               <YAxis fontSize={11} allowDecimals={false} />
               <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={TOOLTIP_LABEL} itemStyle={TOOLTIP_ITEM} />
-              <Bar dataKey="reviews" fill="#7ea3f7" name="复习" radius={[4, 4, 0, 0]} />
-              <Bar dataKey="newLearnt" fill="#12a150" name="新学" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="reviews" fill="#7ea3f7" name="复习" radius={[3, 3, 0, 0]} />
+              <Bar dataKey="newLearnt" fill="#12a150" name="新学" radius={[3, 3, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -138,7 +138,7 @@ export default function Stats(): ReactElement {
               <XAxis dataKey="day" fontSize={11} />
               <YAxis fontSize={11} allowDecimals={false} />
               <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={TOOLTIP_LABEL} itemStyle={TOOLTIP_ITEM} />
-              <Bar dataKey="due" fill="#2f6fed" name="待复习" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="due" fill="#2f6fed" name="待复习" radius={[3, 3, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>

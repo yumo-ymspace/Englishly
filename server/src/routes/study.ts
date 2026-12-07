@@ -51,7 +51,9 @@ export async function studyRoutes(app: FastifyInstance) {
       .from(progress)
       .innerJoin(words, eq(words.id, progress.wordId))
       .where(and(eq(progress.userId, req.userId), ne(progress.state, 'new'), lte(progress.dueAt, now)))
-      .orderBy(asc(progress.dueAt))
+      // Reviews come back in a fresh order every session rather than always
+      // oldest-due-first, which walks the same words in the same sequence.
+      .orderBy(sql`random()`)
       .limit(300);
 
     const startOfToday = sql`(date_trunc('day', now() at time zone 'Asia/Shanghai') at time zone 'Asia/Shanghai')`;
@@ -68,7 +70,9 @@ export async function studyRoutes(app: FastifyInstance) {
           .from(words)
           .leftJoin(progress, and(eq(progress.wordId, words.id), eq(progress.userId, req.userId)))
           .where(isNull(progress.wordId))
-          .orderBy(asc(words.tier), asc(words.id))
+          // Still working outward from the compulsory words, but which ones you get
+          // on a given day is random instead of the next ten in list order.
+          .orderBy(asc(words.tier), sql`random()`)
           .limit(remaining);
 
     const pool = await db
