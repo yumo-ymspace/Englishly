@@ -1,6 +1,7 @@
-import { useState, type FormEvent } from 'react'
-import { api, ApiError, type User } from '../api'
-import { useAuth } from '../auth'
+import { useState, type FormEvent, type ReactElement } from 'react'
+import { api, ApiError, type UserResponse } from '../api'
+import { useAuth } from '../auth-context'
+import { Spinner } from '../components/Loading'
 
 const MESSAGES: Record<string, string> = {
   invalid_credentials: 'Wrong username or password.',
@@ -8,7 +9,7 @@ const MESSAGES: Record<string, string> = {
   invalid_body: 'Username: 3-32 letters, digits, _ . - only. Password: at least 6 characters.',
 }
 
-export default function Login() {
+export default function Login(): ReactElement {
   const { setUser } = useAuth()
   const [mode, setMode] = useState<'login' | 'register'>('login')
   const [username, setUsername] = useState('')
@@ -17,13 +18,13 @@ export default function Login() {
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
 
-  async function submit(e: FormEvent) {
+  async function submit(e: FormEvent): Promise<void> {
     e.preventDefault()
     setBusy(true)
     setError('')
     try {
       const body = mode === 'login' ? { username, password } : { username, password, displayName: displayName || undefined }
-      const r = await api<{ user: User }>(`/auth/${mode}`, { method: 'POST', body })
+      const r = await api<UserResponse>(`/auth/${mode}`, { method: 'POST', body })
       setUser(r.user)
     } catch (err) {
       const code = err instanceof ApiError ? err.code : 'network'
@@ -53,8 +54,10 @@ export default function Login() {
           </div>
         )}
         {error && <p className="error">{error}</p>}
-        <button className="primary big" type="submit" disabled={busy}>
-          {mode === 'login' ? 'Log in' : 'Create account'}
+        <button className="primary big" type="submit" disabled={busy} aria-busy={busy}>
+          {busy
+            ? <Spinner size={16} label={mode === 'login' ? 'Logging in…' : 'Creating account…'} />
+            : mode === 'login' ? 'Log in' : 'Create account'}
         </button>
         <p className="small muted" style={{ marginTop: '1rem' }}>
           {mode === 'login' ? 'No account? ' : 'Have an account? '}

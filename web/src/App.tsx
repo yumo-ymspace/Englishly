@@ -1,5 +1,8 @@
+import type { ReactElement } from 'react'
 import { BrowserRouter, NavLink, Navigate, Route, Routes } from 'react-router-dom'
-import { AuthProvider, useAuth } from './auth'
+import { AuthProvider } from './auth'
+import { useAuth } from './auth-context'
+import { BootScreen } from './components/Loading'
 import Home from './pages/Home'
 import Login from './pages/Login'
 import Placement from './pages/Placement'
@@ -9,9 +12,9 @@ import Study from './pages/Study'
 import WordDetail from './pages/WordDetail'
 import Words from './pages/Words'
 
-function Shell() {
+function Shell(): ReactElement {
   const { user, loading } = useAuth()
-  if (loading) return <p className="center-note">Loading…</p>
+  if (loading) return <BootScreen />
   if (!user) return <Login />
 
   return (
@@ -39,7 +42,7 @@ function Shell() {
   )
 }
 
-export default function App() {
+export default function App(): ReactElement {
   return (
     <BrowserRouter>
       <AuthProvider>

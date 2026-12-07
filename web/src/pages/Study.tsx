@@ -1,12 +1,11 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactElement } from 'react'
 import { Link } from 'react-router-dom'
-import { api, type PoolWord, type Queue, type QueueWord, type ReviewResult } from '../api'
+import { api, type PoolWord, type QuestionType, type Queue, type QueueWord, type ReviewResult } from '../api'
+import { Spinner, StudySkeleton } from '../components/Loading'
 import { canSpeak, speak } from '../lib/speech'
 import { buildCloze, checkTyped, firstMeaning, shuffle, splitList } from '../lib/text'
 
 const ROUND_SIZE = 40
-
-type QuestionType = 'mcq' | 'typing' | 'cloze' | 'listen'
 
 interface Item {
   key: number
@@ -44,7 +43,7 @@ function buildQuestion(item: Item, pool: PoolWord[]): Question {
     const choices: QuestionType[] = ['mcq', 'typing']
     if (cloze) choices.push('cloze')
     if (canSpeak()) choices.push('listen')
-    type = choices[Math.floor(Math.random() * choices.length)]
+    type = choices[Math.floor(Math.random() * choices.length)] ?? 'mcq'
   }
   const options = type === 'mcq' || type === 'listen' ? buildOptions(word, pool) : []
   return { type, options, cloze: type === 'cloze' ? cloze : null }
@@ -57,7 +56,7 @@ interface Outcome {
   learnt: boolean
 }
 
-export default function Study() {
+export default function Study(): ReactElement {
   const [pool, setPool] = useState<PoolWord[]>([])
   const [items, setItems] = useState<Item[] | null>(null)
   const [total, setTotal] = useState(0)
@@ -67,13 +66,13 @@ export default function Study() {
   const [outcome, setOutcome] = useState<Outcome | null>(null)
   const [typed, setTyped] = useState('')
   const [error, setError] = useState('')
+  const [saving, setSaving] = useState(0)
   const [round, setRound] = useState(0)
   const startedAt = useRef(0)
   const keyCounter = useRef(0)
 
   useEffect(() => {
     let cancelled = false
-    setItems(null)
     api<Queue>('/queue')
       .then((q) => {
         if (cancelled) return
@@ -86,6 +85,7 @@ export default function Study() {
         setLearntNow([])
         setOutcome(null)
         setTyped('')
+        setError('')
       })
       .catch(() => !cancelled && setError('Could not load today\'s words. Is the server running?'))
     return () => { cancelled = true }
@@ -102,8 +102,9 @@ export default function Study() {
 
   const next = useCallback(() => {
     setItems((prev) => {
-      if (!prev || !outcome) return prev
+      if (!prev || !outcome || prev.length === 0) return prev
       const [head, ...rest] = prev
+      if (!head) return prev
       if (outcome.correct) return rest
       const retry: Item = { key: keyCounter.current++, word: head.word, missed: true }
       const at = Math.min(3, rest.length)
@@ -123,11 +124,19 @@ export default function Study() {
     return () => window.removeEventListener('keydown', onKey)
   }, [outcome, next])
 
-  async function record(correct: boolean, typo: boolean, chosenId?: number) {
+  function reload(): void {
+    setError('')
+    setItems(null)
+    setRound((r) => r + 1)
+  }
+
+  async function record(correct: boolean, typo: boolean, chosenId?: number): Promise<void> {
     if (!current || !question || outcome) return
     const responseMs = Math.round(performance.now() - startedAt.current)
+    setError('')
     setOutcome({ correct, typo, chosenId, learnt: false })
     setAttempts((a) => ({ right: a.right + (correct ? 1 : 0), wrong: a.wrong + (correct ? 0 : 1) }))
+    setSaving((n) => n + 1)
     try {
       const r = await api<ReviewResult>('/review', {
         method: 'POST',
@@ -139,10 +148,12 @@ export default function Study() {
       }
     } catch {
       setError('Could not save your last answer. Check the server connection.')
+    } finally {
+      setSaving((n) => Math.max(0, n - 1))
     }
   }
 
-  function submitTyped(e: FormEvent) {
+  function submitTyped(e: FormEvent): void {
     e.preventDefault()
     if (!current || outcome || !typed.trim()) return
     const accepted = [current.word.headword, ...splitList(current.word.altForms)]
@@ -150,8 +161,15 @@ export default function Study() {
     void record(r.correct, r.typo)
   }
 
-  if (error && !items) return <p className="error">{error}</p>
-  if (!items) return <p className="muted">Loading…</p>
+  if (error && !items) {
+    return (
+      <div className="card" style={{ textAlign: 'center' }}>
+        <p className="error">{error}</p>
+        <button className="primary" onClick={reload}>Try again</button>
+      </div>
+    )
+  }
+  if (!items) return <StudySkeleton />
 
   if (!current || !question) {
     const accuracy = attempts.right + attempts.wrong ? Math.round((attempts.right / (attempts.right + attempts.wrong)) * 100) : null
@@ -166,7 +184,7 @@ export default function Study() {
         {learntNow.length > 0 && <p>Newly learnt: <strong>{learntNow.join(', ')}</strong></p>}
         {error && <p className="error">{error}</p>}
         <div className="row" style={{ justifyContent: 'center', marginTop: '1rem' }}>
-          {total > 0 && <button className="primary" onClick={() => setRound((r) => r + 1)}>Another round</button>}
+          {total > 0 && <button className="primary" onClick={reload}>Another round</button>}
           <Link className="btn" to="/">Home</Link>
         </div>
       </div>
@@ -263,7 +281,9 @@ export default function Study() {
             {w.isLeech && w.exampleEn && <p className="small muted">This word keeps slipping. Say the example sentence out loud once.</p>}
             <div className="row" style={{ marginTop: '0.5rem' }}>
               <button className="primary" autoFocus onClick={next}>Next</button>
-              <span className="muted small">or press Enter</span>
+              <span className="muted small">
+                {saving > 0 ? <Spinner size={12} label="Saving…" /> : 'or press Enter'}
+              </span>
             </div>
           </div>
         )}

@@ -1,36 +1,28 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactElement } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { api, TIER_LABEL, type Word } from '../api'
+import { api, tierLabel, type WordDetailResponse } from '../api'
+import { WordDetailSkeleton } from '../components/Loading'
 import { canSpeak, speak } from '../lib/speech'
 
-interface Detail {
-  word: Word
-  progress: {
-    state: string
-    dueAt: string | null
-    lapses: number
-    reps: number
-    totalAttempts: number
-    attemptsToLearn: number | null
-    isLeech: boolean
-    learntAt: string | null
-  } | null
-  history: { reviewedAt: string; questionType: string; correct: boolean; responseMs: number | null; stateBefore: string | null }[]
-  avgResponseMs: number | null
-  daysToLearn: number | null
+export default function WordDetail(): ReactElement {
+  const { id } = useParams()
+  return <WordDetailView key={id ?? 'missing'} id={id} />
 }
 
-export default function WordDetail() {
-  const { id } = useParams()
-  const [d, setD] = useState<Detail | null>(null)
+function WordDetailView({ id }: { id: string | undefined }): ReactElement {
+  const [d, setD] = useState<WordDetailResponse | null>(null)
   const [error, setError] = useState('')
 
   useEffect(() => {
-    api<Detail>(`/words/${id}`).then(setD).catch(() => setError('Could not load this word.'))
+    let cancelled = false
+    api<WordDetailResponse>(`/words/${id}`)
+      .then((r) => { if (!cancelled) setD(r) })
+      .catch(() => { if (!cancelled) setError('Could not load this word.') })
+    return () => { cancelled = true }
   }, [id])
 
   if (error) return <p className="error">{error}</p>
-  if (!d) return <p className="muted">Loading…</p>
+  if (!d) return <WordDetailSkeleton />
   const { word, progress: p } = d
 
   return (
@@ -40,7 +32,7 @@ export default function WordDetail() {
         <h1>
           {word.headword} {canSpeak() && <button className="link" onClick={() => speak(word.headword)} aria-label="Pronounce">🔊</button>}
         </h1>
-        <p className="muted">{word.ipa} {word.pos ? `· ${word.pos}.` : ''} · {TIER_LABEL[word.tier]}</p>
+        <p className="muted">{word.ipa} {word.pos ? `· ${word.pos}.` : ''} · {tierLabel(word.tier)}</p>
         <p className="meaning">{word.meaningZh}</p>
         {word.exampleEn && <p>{word.exampleEn}<br /><span className="muted">{word.exampleZh}</span></p>}
       </div>
@@ -61,7 +53,7 @@ export default function WordDetail() {
             <thead><tr><th>When</th><th>Type</th><th>Result</th><th>Time</th></tr></thead>
             <tbody>
               {d.history.map((h, i) => (
-                <tr key={i}>
+                <tr key={`${h.reviewedAt}-${i}`}>
                   <td>{new Date(h.reviewedAt).toLocaleString()}</td>
                   <td>{h.questionType}</td>
                   <td style={{ color: h.correct ? 'var(--good)' : 'var(--bad)' }}>{h.correct ? 'correct' : 'wrong'}</td>

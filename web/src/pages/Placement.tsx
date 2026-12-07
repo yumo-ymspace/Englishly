@@ -1,9 +1,10 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactElement } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { api, type PoolWord } from '../api'
+import { api, type PlacementWordsResponse, type PoolWord } from '../api'
+import { PlacementSkeleton, Spinner } from '../components/Loading'
 import { firstMeaning } from '../lib/text'
 
-export default function Placement() {
+export default function Placement(): ReactElement {
   const nav = useNavigate()
   const [words, setWords] = useState<PoolWord[] | null>(null)
   const [known, setKnown] = useState<Set<number>>(new Set())
@@ -11,10 +12,14 @@ export default function Placement() {
   const [error, setError] = useState('')
 
   useEffect(() => {
-    api<{ words: PoolWord[] }>('/placement/words').then((r) => setWords(r.words)).catch(() => setError('Could not load words.'))
+    let cancelled = false
+    api<PlacementWordsResponse>('/placement/words')
+      .then((r) => { if (!cancelled) setWords(r.words) })
+      .catch(() => { if (!cancelled) setError('Could not load words.') })
+    return () => { cancelled = true }
   }, [])
 
-  function toggle(id: number) {
+  function toggle(id: number): void {
     setKnown((prev) => {
       const next = new Set(prev)
       if (next.has(id)) next.delete(id)
@@ -23,18 +28,20 @@ export default function Placement() {
     })
   }
 
-  async function submit() {
+  async function submit(): Promise<void> {
     setBusy(true)
+    setError('')
     try {
       await api('/placement', { method: 'POST', body: { knownWordIds: [...known] } })
       nav('/')
     } catch {
       setError('Could not save.')
+    } finally {
       setBusy(false)
     }
   }
 
-  if (!words) return <p className="muted">{error || 'Loading…'}</p>
+  if (!words) return error ? <p className="error">{error}</p> : <PlacementSkeleton />
 
   return (
     <div>
@@ -53,7 +60,9 @@ export default function Placement() {
       </div>
       {error && <p className="error">{error}</p>}
       <div className="row" style={{ marginTop: '1rem' }}>
-        <button className="primary" onClick={submit} disabled={busy}>Save ({known.size} known)</button>
+        <button className="primary" onClick={() => void submit()} disabled={busy} aria-busy={busy}>
+          {busy ? <Spinner size={16} label="Saving…" /> : `Save (${known.size} known)`}
+        </button>
         <Link to="/">Skip</Link>
       </div>
     </div>

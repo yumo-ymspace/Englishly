@@ -1,14 +1,27 @@
 export class ApiError extends Error {
-  status: number
-  code: string
+  readonly status: number
+  readonly code: string
+
   constructor(status: number, code: string) {
     super(code)
+    this.name = 'ApiError'
     this.status = status
     this.code = code
   }
 }
 
-export async function api<T>(path: string, init: { method?: string; body?: unknown } = {}): Promise<T> {
+interface ApiRequest {
+  method?: 'GET' | 'POST' | 'PATCH'
+  body?: unknown
+}
+
+function readErrorCode(body: unknown): string | null {
+  if (typeof body !== 'object' || body === null || !('error' in body)) return null
+  const { error } = body
+  return typeof error === 'string' ? error : null
+}
+
+export async function api<T>(path: string, init: ApiRequest = {}): Promise<T> {
   const res = await fetch(`/api${path}`, {
     method: init.method ?? 'GET',
     headers: init.body !== undefined ? { 'Content-Type': 'application/json' } : undefined,
@@ -18,9 +31,9 @@ export async function api<T>(path: string, init: { method?: string; body?: unkno
   if (!res.ok) {
     let code = 'request_failed'
     try {
-      code = ((await res.json()) as { error?: string }).error ?? code
+      code = readErrorCode(await res.json()) ?? code
     } catch {
-      // non-JSON error body
+      // Non-JSON error body; keep the fallback code.
     }
     throw new ApiError(res.status, code)
   }
@@ -34,7 +47,12 @@ export interface User {
   dailyNewLimit: number
 }
 
+export interface UserResponse {
+  user: User
+}
+
 export type WordState = 'new' | 'learning' | 'review' | 'relearning'
+export type QuestionType = 'mcq' | 'typing' | 'cloze' | 'listen'
 
 export interface Word {
   id: number
@@ -102,17 +120,93 @@ export interface DailyStat {
   newLearnt: number
 }
 
+export interface DailyStatsResponse {
+  days: DailyStat[]
+}
+
+export interface ForecastDay {
+  day: string
+  due: number
+}
+
+export interface Forecast {
+  days: ForecastDay[]
+}
+
 export interface ListWord {
   id: number
   headword: string
   pos: string | null
   meaningZh: string
   tier: number
-  state: string
+  state: WordState
   dueAt: string | null
   lapses: number | null
   isLeech: boolean
   learntAt: string | null
 }
 
-export const TIER_LABEL = ['Core', 'Required *', 'Selective **']
+export interface WordList {
+  total: number
+  words: ListWord[]
+}
+
+export interface WordProgress {
+  state: WordState
+  dueAt: string | null
+  lapses: number
+  reps: number
+  totalAttempts: number
+  attemptsToLearn: number | null
+  isLeech: boolean
+  learntAt: string | null
+}
+
+export interface ReviewHistoryEntry {
+  reviewedAt: string
+  questionType: QuestionType
+  correct: boolean
+  responseMs: number | null
+  stateBefore: WordState | null
+}
+
+export interface WordDetailResponse {
+  word: Word
+  progress: WordProgress | null
+  history: ReviewHistoryEntry[]
+  avgResponseMs: number | null
+  daysToLearn: number | null
+}
+
+export interface HardestWord {
+  id: number
+  headword: string
+  meaningZh: string
+  attempts: number
+  wrong: number
+  avgMs: number | null
+}
+
+export interface HardestWordsResponse {
+  words: HardestWord[]
+}
+
+export interface ThemeStat {
+  theme: string
+  attempts: number
+  accuracy: number | null
+}
+
+export interface ThemesResponse {
+  themes: ThemeStat[]
+}
+
+export interface PlacementWordsResponse {
+  words: PoolWord[]
+}
+
+const TIER_LABEL = ['Core', 'Required *', 'Selective **'] as const
+
+export function tierLabel(tier: number): string {
+  return TIER_LABEL[tier] ?? TIER_LABEL[0]
+}

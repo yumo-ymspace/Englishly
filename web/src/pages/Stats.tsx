@@ -1,32 +1,38 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState, type ReactElement } from 'react'
 import { Link } from 'react-router-dom'
 import { Bar, BarChart, CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
-import { api, type DailyStat, type Summary } from '../api'
-
-interface Hardest { words: { id: number; headword: string; meaningZh: string; attempts: number; wrong: number; avgMs: number | null }[] }
-interface Forecast { days: { day: string; due: number }[] }
-interface Themes { themes: { theme: string; attempts: number; accuracy: number | null }[] }
+import {
+  api,
+  type DailyStat,
+  type DailyStatsResponse,
+  type Forecast,
+  type HardestWordsResponse,
+  type Summary,
+  type ThemeStat,
+  type ThemesResponse,
+} from '../api'
+import { StatsSkeleton } from '../components/Loading'
 
 function dayList(n: number): string[] {
   const fmt = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' })
   return Array.from({ length: n }, (_, i) => fmt.format(new Date(Date.now() - (n - 1 - i) * 86_400_000)))
 }
 
-export default function Stats() {
+export default function Stats(): ReactElement {
   const [summary, setSummary] = useState<Summary | null>(null)
   const [daily, setDaily] = useState<DailyStat[]>([])
   const [forecast, setForecast] = useState<Forecast['days']>([])
-  const [hardest, setHardest] = useState<Hardest['words']>([])
-  const [themes, setThemes] = useState<Themes['themes']>([])
+  const [hardest, setHardest] = useState<HardestWordsResponse['words']>([])
+  const [themes, setThemes] = useState<ThemeStat[]>([])
   const [error, setError] = useState('')
 
   useEffect(() => {
     Promise.all([
       api<Summary>('/stats/summary'),
-      api<{ days: DailyStat[] }>('/stats/daily'),
+      api<DailyStatsResponse>('/stats/daily'),
       api<Forecast>('/stats/forecast'),
-      api<Hardest>('/stats/hardest'),
-      api<Themes>('/stats/themes'),
+      api<HardestWordsResponse>('/stats/hardest'),
+      api<ThemesResponse>('/stats/themes'),
     ])
       .then(([s, d, f, h, t]) => { setSummary(s); setDaily(d.days); setForecast(f.days); setHardest(h.words); setThemes(t.themes) })
       .catch(() => setError('Could not load stats.'))
@@ -39,17 +45,20 @@ export default function Stats() {
 
   const last30 = useMemo(() => {
     const map = new Map(daily.map((d) => [d.day, d]))
-    return dayList(30).map((day) => ({
-      day: day.slice(5),
-      reviews: map.get(day)?.reviews ?? 0,
-      newLearnt: map.get(day)?.newLearnt ?? 0,
-      accuracy: map.get(day)?.accuracy != null ? Math.round(map.get(day)!.accuracy! * 100) : null,
-      minutes: map.get(day)?.minutes ?? 0,
-    }))
+    return dayList(30).map((day) => {
+      const entry = map.get(day)
+      return {
+        day: day.slice(5),
+        reviews: entry?.reviews ?? 0,
+        newLearnt: entry?.newLearnt ?? 0,
+        accuracy: entry?.accuracy == null ? null : Math.round(entry.accuracy * 100),
+        minutes: entry?.minutes ?? 0,
+      }
+    })
   }, [daily])
 
   if (error) return <p className="error">{error}</p>
-  if (!summary) return <p className="muted">Loading…</p>
+  if (!summary) return <StatsSkeleton />
 
   return (
     <div>

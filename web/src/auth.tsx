@@ -1,23 +1,15 @@
-import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
-import { api, ApiError, type User } from './api'
-
-interface AuthValue {
-  user: User | null
-  loading: boolean
-  setUser: (u: User | null) => void
-  logout: () => Promise<void>
-}
-
-const AuthContext = createContext<AuthValue | null>(null)
+import { useCallback, useEffect, useState, type ReactNode } from 'react'
+import { api, ApiError, type User, type UserResponse } from './api'
+import { AuthContext } from './auth-context'
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null)
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    api<{ user: User }>('/me')
+    api<UserResponse>('/me')
       .then((r) => setUser(r.user))
-      .catch((e) => {
+      .catch((e: unknown) => {
         if (!(e instanceof ApiError && e.status === 401)) console.error(e)
       })
       .finally(() => setLoading(false))
@@ -29,10 +21,4 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, [])
 
   return <AuthContext.Provider value={{ user, loading, setUser, logout }}>{children}</AuthContext.Provider>
-}
-
-export function useAuth(): AuthValue {
-  const ctx = useContext(AuthContext)
-  if (!ctx) throw new Error('useAuth must be used inside AuthProvider')
-  return ctx
 }

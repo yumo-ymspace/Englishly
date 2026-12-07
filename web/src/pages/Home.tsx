@@ -1,11 +1,10 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactElement } from 'react'
 import { Link } from 'react-router-dom'
-import { api, type DailyStat, type Queue, type Summary } from '../api'
-import { useAuth } from '../auth'
+import { api, type Forecast, type Queue, type Summary } from '../api'
+import { useAuth } from '../auth-context'
+import { HomeSkeleton } from '../components/Loading'
 
-interface Forecast { days: { day: string; due: number }[] }
-
-export default function Home() {
+export default function Home(): ReactElement {
   const { user } = useAuth()
   const [queue, setQueue] = useState<Queue | null>(null)
   const [summary, setSummary] = useState<Summary | null>(null)
@@ -19,7 +18,7 @@ export default function Home() {
   }, [])
 
   if (error) return <p className="error">{error}</p>
-  if (!queue || !summary) return <p className="muted">Loading…</p>
+  if (!queue || !summary) return <HomeSkeleton />
 
   const total = queue.dueCount + queue.newCount
   const noProgress = summary.started === 0
@@ -73,5 +72,3 @@ export default function Home() {
     </div>
   )
 }
-
-export type { DailyStat }
