@@ -1,0 +1,2342 @@
+[
+ {
+  "headword": "policeman",
+  "pos": "n",
+  "meaningZh": "n. 警察",
+  "inflections": [
+   "policemen"
+  ]
+ },
+ {
+  "headword": "policy",
+  "pos": "n",
+  "meaningZh": "n. 政策；方针；策略；保险单",
+  "inflections": [
+   "policies"
+  ]
+ },
+ {
+  "headword": "polish",
+  "pos": "a",
+  "meaningZh": "a. 波兰的\nn. 波兰人；上光剂；光泽；优雅",
+  "inflections": [
+   "polished",
+   "polishing",
+   "polishes"
+  ]
+ },
+ {
+  "headword": "polite",
+  "pos": "a",
+  "meaningZh": "a. 有礼貌的；文雅的；客气的；有教养的",
+  "inflections": [
+   "politest",
+   "politer"
+  ]
+ },
+ {
+  "headword": "political",
+  "pos": "a",
+  "meaningZh": "a. 政治的；政治上的；政党的；从事政治的",
+  "inflections": []
+ },
+ {
+  "headword": "politician",
+  "pos": "n",
+  "meaningZh": "n. 政客；政治家；从事党派政治的人",
+  "inflections": [
+   "politicians"
+  ]
+ },
+ {
+  "headword": "politics",
+  "pos": "n",
+  "meaningZh": "n. 政治；政治学；政见；政治活动",
+  "inflections": []
+ },
+ {
+  "headword": "pollute",
+  "pos": "vt",
+  "meaningZh": "vt. 污染；弄脏；玷污",
+  "inflections": [
+   "polluting",
+   "polluted",
+   "pollutes"
+  ]
+ },
+ {
+  "headword": "pollution",
+  "pos": "n",
+  "meaningZh": "n. 污染；玷污",
+  "inflections": [
+   "pollutions"
+  ]
+ },
+ {
+  "headword": "pond",
+  "pos": "n",
+  "meaningZh": "n. 池塘\nv. 筑成池塘",
+  "inflections": [
+   "ponds"
+  ]
+ },
+ {
+  "headword": "pool",
+  "pos": "n",
+  "meaningZh": "n. 池；水塘；石油层；联营\nvt. 合伙经营；共享；采掘；汇聚成",
+  "inflections": [
+   "pools",
+   "pooling",
+   "pooled"
+  ]
+ },
+ {
+  "headword": "poor",
+  "pos": "a",
+  "meaningZh": "a. 贫穷的；贫乏的；不幸的；可怜的",
+  "inflections": [
+   "poorer",
+   "poorest"
+  ]
+ },
+ {
+  "headword": "popular",
+  "pos": "a",
+  "meaningZh": "a. 通俗的；流行的；受欢迎的；大众的",
+  "inflections": [
+   "populars"
+  ]
+ },
+ {
+  "headword": "population",
+  "pos": "n",
+  "meaningZh": "n. 人口；人口数",
+  "inflections": [
+   "populations"
+  ]
+ },
+ {
+  "headword": "pork",
+  "pos": "n",
+  "meaningZh": "n. 猪肉",
+  "inflections": [
+   "porking"
+  ]
+ },
+ {
+  "headword": "porridge",
+  "pos": "n",
+  "meaningZh": "n. 粥；糊",
+  "inflections": [
+   "porridges"
+  ]
+ },
+ {
+  "headword": "port",
+  "pos": "n",
+  "meaningZh": "n. 港口；埠；舱门；避风港\nvt. 左转舵；持(枪)",
+  "inflections": [
+   "ports",
+   "ported",
+   "porting"
+  ]
+ },
+ {
+  "headword": "portrait",
+  "pos": "n",
+  "meaningZh": "n. 肖像；人像；半身像；描写",
+  "inflections": [
+   "portraits"
+  ]
+ },
+ {
+  "headword": "pose",
+  "pos": "n",
+  "meaningZh": "n. 姿势；姿态；装模作样；伪装\nvi. 摆姿势；装模作样；假装",
+  "inflections": [
+   "posed",
+   "poses",
+   "posing"
+  ]
+ },
+ {
+  "headword": "position",
+  "pos": "n",
+  "meaningZh": "n. 位置；地位；身分；形势\nvt. 安置；决定...的位置",
+  "inflections": [
+   "positions",
+   "positioned",
+   "positioning"
+  ]
+ },
+ {
+  "headword": "positive",
+  "pos": "a",
+  "meaningZh": "a. 肯定的；积极的；有把握的",
+  "inflections": [
+   "positives"
+  ]
+ },
+ {
+  "headword": "possession",
+  "pos": "n",
+  "meaningZh": "n. 拥有；占有；所有；财产",
+  "inflections": [
+   "possessions"
+  ]
+ },
+ {
+  "headword": "possible",
+  "pos": "a",
+  "meaningZh": "a. 可能的；潜在的；合适的\nn. 可能性；可能的事物",
+  "inflections": []
+ },
+ {
+  "headword": "post",
+  "pos": "n",
+  "meaningZh": "n. 柱；杆；准星；邮件\nvt. 张帖；邮递；公布；登入帐",
+  "inflections": [
+   "posts",
+   "posted",
+   "posting"
+  ]
+ },
+ {
+  "headword": "postcard",
+  "pos": "n",
+  "meaningZh": "n. 明信片",
+  "inflections": [
+   "postcards"
+  ]
+ },
+ {
+  "headword": "poster",
+  "pos": "n",
+  "meaningZh": "n. 海报；招贴；驿马",
+  "inflections": [
+   "posters"
+  ]
+ },
+ {
+  "headword": "postman",
+  "pos": "n",
+  "meaningZh": "n. 邮递员",
+  "inflections": [
+   "postmen"
+  ]
+ },
+ {
+  "headword": "postpone",
+  "pos": "vt",
+  "meaningZh": "vt. 延迟；使延期；缓办；搁延\nvi. 延缓；延缓发作",
+  "inflections": [
+   "postponed",
+   "postpones",
+   "postponing"
+  ]
+ },
+ {
+  "headword": "pot",
+  "pos": "n",
+  "meaningZh": "n. 盆；罐；壶；坩埚\nvt. 装入盆中；在锅中煮；随手射击",
+  "inflections": [
+   "pots",
+   "potting",
+   "potted"
+  ]
+ },
+ {
+  "headword": "potato",
+  "pos": "n",
+  "meaningZh": "n. 马铃薯",
+  "inflections": [
+   "potatoes"
+  ]
+ },
+ {
+  "headword": "potential",
+  "pos": "n",
+  "meaningZh": "n. 潜在性；可能性；潜力；潜能\na. 有潜力的；可能的；潜在的",
+  "inflections": [
+   "potentials"
+  ]
+ },
+ {
+  "headword": "pound",
+  "pos": "n",
+  "meaningZh": "n. 磅；英镑；重击；鱼塘\nvt. 强烈打击；捣烂；监禁；关入栏内",
+  "inflections": [
+   "pounds",
+   "pounded",
+   "pounding"
+  ]
+ },
+ {
+  "headword": "pour",
+  "pos": "n",
+  "meaningZh": "n. 流出；倾泻；骤雨\nvt. 倒；灌；注；倾泻",
+  "inflections": [
+   "poured",
+   "pouring",
+   "pours"
+  ]
+ },
+ {
+  "headword": "poverty",
+  "pos": "n",
+  "meaningZh": "n. 贫穷；贫困；缺乏",
+  "inflections": []
+ },
+ {
+  "headword": "power",
+  "pos": "n",
+  "meaningZh": "n. 力；体力；力量；势力\nvt. 使...有力量；供以动力；激励",
+  "inflections": [
+   "powers",
+   "powered",
+   "powering"
+  ]
+ },
+ {
+  "headword": "practical",
+  "pos": "a",
+  "meaningZh": "a. 实际的；现实的；实用性的",
+  "inflections": [
+   "practicals"
+  ]
+ },
+ {
+  "headword": "practise",
+  "pos": "v",
+  "meaningZh": "v. 实践；实行；练习；实习",
+  "inflections": [
+   "practised",
+   "practising",
+   "practises"
+  ]
+ },
+ {
+  "headword": "praise",
+  "pos": "n",
+  "meaningZh": "n. 赞美；称赞；崇拜\nvt. 称赞；赞美",
+  "inflections": [
+   "praised",
+   "praising",
+   "praises"
+  ]
+ },
+ {
+  "headword": "pray",
+  "pos": "v",
+  "meaningZh": "v. 祈祷；恳求；请",
+  "inflections": [
+   "praying",
+   "prayed",
+   "prays"
+  ]
+ },
+ {
+  "headword": "precious",
+  "pos": "a",
+  "meaningZh": "a. 宝贵的；珍贵的；过于精致的；珍爱的",
+  "inflections": []
+ },
+ {
+  "headword": "precisely",
+  "pos": "adv",
+  "meaningZh": "adv. 精确地；明确地；刻板地；拘泥地",
+  "inflections": []
+ },
+ {
+  "headword": "predict",
+  "pos": "v",
+  "meaningZh": "v. 预知；预言；预报",
+  "inflections": [
+   "predicted",
+   "predicting",
+   "predicts"
+  ]
+ },
+ {
+  "headword": "prefer",
+  "pos": "vt",
+  "meaningZh": "vt. 宁可；较喜欢；提出",
+  "inflections": [
+   "preferred",
+   "preferring",
+   "prefers"
+  ]
+ },
+ {
+  "headword": "preference",
+  "pos": "n",
+  "meaningZh": "n. 偏爱；优先；喜爱物",
+  "inflections": [
+   "preferences"
+  ]
+ },
+ {
+  "headword": "prejudice",
+  "pos": "n",
+  "meaningZh": "n. 偏见；成见；侵害\nvt. 使存偏见；使有成见；侵害",
+  "inflections": [
+   "prejudices",
+   "prejudiced",
+   "prejudicing"
+  ]
+ },
+ {
+  "headword": "premier",
+  "pos": "n",
+  "meaningZh": "n. 总理；首相\na. 首位的；最初的",
+  "inflections": [
+   "premiers",
+   "premiered",
+   "premiering"
+  ]
+ },
+ {
+  "headword": "prepare",
+  "pos": "vt",
+  "meaningZh": "vt. 准备；筹备；使在思想上有准备；制造\nvi. 预备",
+  "inflections": [
+   "prepared",
+   "preparing",
+   "prepares"
+  ]
+ },
+ {
+  "headword": "present",
+  "pos": "n",
+  "meaningZh": "n. 现在；礼品；瞄准\na. 现在的；出席的",
+  "inflections": [
+   "presented",
+   "presents",
+   "presenting"
+  ]
+ },
+ {
+  "headword": "presentation",
+  "pos": "n",
+  "meaningZh": "n. 赠与；描述；介绍",
+  "inflections": [
+   "presentations"
+  ]
+ },
+ {
+  "headword": "preserve",
+  "pos": "vt",
+  "meaningZh": "vt. 保护；保持；保存；维持\nvi. 加工食品；禁猎",
+  "inflections": [
+   "preserved",
+   "preserving",
+   "preserves"
+  ]
+ },
+ {
+  "headword": "president",
+  "pos": "n",
+  "meaningZh": "n. 总统；总裁；董事长；(学院)院长",
+  "inflections": [
+   "presidents"
+  ]
+ },
+ {
+  "headword": "press",
+  "pos": "n",
+  "meaningZh": "n. 压；揿；按；人群\nvt. 压；压榨；紧抱；逼迫",
+  "inflections": [
+   "pressed",
+   "pressing",
+   "presses"
+  ]
+ },
+ {
+  "headword": "pressure",
+  "pos": "n",
+  "meaningZh": "n. 压；榨；按；强制\nvt. 迫使；使增压；密封",
+  "inflections": [
+   "pressures",
+   "pressured",
+   "pressuring"
+  ]
+ },
+ {
+  "headword": "pretend",
+  "pos": "v",
+  "meaningZh": "v. 假装；伪称；自命；自称",
+  "inflections": [
+   "pretending",
+   "pretended",
+   "pretends"
+  ]
+ },
+ {
+  "headword": "pretty",
+  "pos": "a",
+  "meaningZh": "a. 漂亮的；优美的；机灵的；狡猾的\nadv. 相当；颇",
+  "inflections": [
+   "prettiest",
+   "prettier"
+  ]
+ },
+ {
+  "headword": "prevent",
+  "pos": "v",
+  "meaningZh": "v. 预防；防止；阻止；妨碍",
+  "inflections": [
+   "preventing",
+   "prevented",
+   "prevents"
+  ]
+ },
+ {
+  "headword": "previous",
+  "pos": "a",
+  "meaningZh": "a. 早先的；前面的；过急的",
+  "inflections": []
+ },
+ {
+  "headword": "price",
+  "pos": "n",
+  "meaningZh": "n. 价格；代价；价值\nvt. 定...的价格",
+  "inflections": [
+   "prices",
+   "priced",
+   "pricing"
+  ]
+ },
+ {
+  "headword": "pride",
+  "pos": "n",
+  "meaningZh": "n. 骄傲；自尊心；自豪；精华\nvt. 以...自豪",
+  "inflections": [
+   "prides",
+   "prided",
+   "priding"
+  ]
+ },
+ {
+  "headword": "primary",
+  "pos": "n",
+  "meaningZh": "n. 最主要者；原色\na. 主要的；初期的；根本的；原始的",
+  "inflections": [
+   "primaries"
+  ]
+ },
+ {
+  "headword": "primitive",
+  "pos": "n",
+  "meaningZh": "n. 原始人；早期艺术家\na. 原始的；上古的",
+  "inflections": [
+   "primitives"
+  ]
+ },
+ {
+  "headword": "prince",
+  "pos": "n",
+  "meaningZh": "n. 王子；亲王；国君；贵族",
+  "inflections": [
+   "princes"
+  ]
+ },
+ {
+  "headword": "principal",
+  "pos": "n",
+  "meaningZh": "n. 校长；首长；本金；主犯\na. 主要的；最重要的；首要的",
+  "inflections": [
+   "principals"
+  ]
+ },
+ {
+  "headword": "principle",
+  "pos": "n",
+  "meaningZh": "n. 原则；原理；主义",
+  "inflections": [
+   "principles"
+  ]
+ },
+ {
+  "headword": "print",
+  "pos": "n",
+  "meaningZh": "n. 打印；版；印刷物；痕迹\nv. 打印；印刷；铭记；留印记于",
+  "inflections": [
+   "printed",
+   "prints",
+   "printing"
+  ]
+ },
+ {
+  "headword": "prior",
+  "pos": "a",
+  "meaningZh": "a. 更重要的；较早的；在先的\nn. 小隐修院院长；大隐修院副院长",
+  "inflections": [
+   "priors"
+  ]
+ },
+ {
+  "headword": "priority",
+  "pos": "n",
+  "meaningZh": "n. 优先权；优先",
+  "inflections": [
+   "priorities"
+  ]
+ },
+ {
+  "headword": "prison",
+  "pos": "n",
+  "meaningZh": "n. 监狱；监禁；拘留所\nvt. 监禁",
+  "inflections": [
+   "prisons"
+  ]
+ },
+ {
+  "headword": "private",
+  "pos": "a",
+  "meaningZh": "a. 私人的；秘密的；私立的；隐蔽的\nn. 士兵；隐士；阴部",
+  "inflections": [
+   "privates"
+  ]
+ },
+ {
+  "headword": "prize",
+  "pos": "n",
+  "meaningZh": "n. 奖赏；奖金；奖品；战利品\na. 得奖的",
+  "inflections": [
+   "prizes",
+   "prized",
+   "prizing"
+  ]
+ },
+ {
+  "headword": "probably",
+  "pos": "adv",
+  "meaningZh": "adv. 大概；或许",
+  "inflections": []
+ },
+ {
+  "headword": "problem",
+  "pos": "n",
+  "meaningZh": "n. 问题；难题\na. 成问题的；难处理的",
+  "inflections": [
+   "problems"
+  ]
+ },
+ {
+  "headword": "procedure",
+  "pos": "n",
+  "meaningZh": "n. 程序；过程；手续",
+  "inflections": [
+   "procedures"
+  ]
+ },
+ {
+  "headword": "proceed",
+  "pos": "vi",
+  "meaningZh": "vi. 继续进行；进行；开始；发出",
+  "inflections": [
+   "proceeds",
+   "proceeded",
+   "proceeding"
+  ]
+ },
+ {
+  "headword": "process",
+  "pos": "n",
+  "meaningZh": "n. 程序；进行；过程\nvt. 加工；使...接受处理；对...处置；对...起诉",
+  "inflections": [
+   "processes",
+   "processed",
+   "processing"
+  ]
+ },
+ {
+  "headword": "produce",
+  "pos": "n",
+  "meaningZh": "n. 生产品；物产；后代\nvt. 产生；生产；提出；出示",
+  "inflections": [
+   "produced",
+   "producing",
+   "produces"
+  ]
+ },
+ {
+  "headword": "product",
+  "pos": "n",
+  "meaningZh": "n. 产品；结果；乘积",
+  "inflections": [
+   "products"
+  ]
+ },
+ {
+  "headword": "profession",
+  "pos": "n",
+  "meaningZh": "n. 职业；表白；声明",
+  "inflections": [
+   "professions"
+  ]
+ },
+ {
+  "headword": "professional",
+  "pos": "n",
+  "meaningZh": "n. 专业人才\na. 专业的；职业的",
+  "inflections": [
+   "professionals"
+  ]
+ },
+ {
+  "headword": "professor",
+  "pos": "n",
+  "meaningZh": "n. 教授",
+  "inflections": [
+   "professors"
+  ]
+ },
+ {
+  "headword": "profile",
+  "pos": "n",
+  "meaningZh": "n. 侧面；轮廓；传略\nvt. 描绘...轮廓；写...的传略",
+  "inflections": [
+   "profiles",
+   "profiling",
+   "profiled"
+  ]
+ },
+ {
+  "headword": "profit",
+  "pos": "n",
+  "meaningZh": "n. 利润；赢利；利益\nvi. 有益；获利；赚钱",
+  "inflections": [
+   "profits",
+   "profiting",
+   "profited"
+  ]
+ },
+ {
+  "headword": "programme",
+  "pos": "n",
+  "meaningZh": "n. 节目；节目单；程序；纲要\nvt. 规划；拟...计划",
+  "inflections": [
+   "programmes",
+   "programmed",
+   "programming",
+   "programs"
+  ]
+ },
+ {
+  "headword": "progress",
+  "pos": "n",
+  "meaningZh": "n. 进步；发展；前进\nvi. 进步；进行",
+  "inflections": [
+   "progressing",
+   "progressed",
+   "progresses"
+  ]
+ },
+ {
+  "headword": "prohibit",
+  "pos": "vt",
+  "meaningZh": "vt. 禁止；阻止",
+  "inflections": [
+   "prohibited",
+   "prohibiting",
+   "prohibits"
+  ]
+ },
+ {
+  "headword": "project",
+  "pos": "n",
+  "meaningZh": "n. 计划；设计；事业\nvt. 计划；设计；投掷；发射",
+  "inflections": [
+   "projects",
+   "projected",
+   "projecting"
+  ]
+ },
+ {
+  "headword": "promise",
+  "pos": "n",
+  "meaningZh": "n. 诺言；约定的事情；有指望\nvt. 允诺；约定；预示",
+  "inflections": [
+   "promised",
+   "promises",
+   "promising"
+  ]
+ },
+ {
+  "headword": "promote",
+  "pos": "vt",
+  "meaningZh": "vt. 促进；晋升；创办；推销",
+  "inflections": [
+   "promoted",
+   "promoting",
+   "promotes"
+  ]
+ },
+ {
+  "headword": "pronounce",
+  "pos": "v",
+  "meaningZh": "v. 发音；宣告；断言",
+  "inflections": [
+   "pronounced",
+   "pronouncing",
+   "pronounces"
+  ]
+ },
+ {
+  "headword": "pronunciation",
+  "pos": "n",
+  "meaningZh": "n. 发音；读法",
+  "inflections": [
+   "pronunciations"
+  ]
+ },
+ {
+  "headword": "proof",
+  "pos": "n",
+  "meaningZh": "n. 证据；证明；试验；检验\na. 不能透入的；证明用的；防...的；耐...的",
+  "inflections": [
+   "proofs",
+   "proofed",
+   "proofing"
+  ]
+ },
+ {
+  "headword": "proper",
+  "pos": "a",
+  "meaningZh": "a. 适当的；固有的；高尚的；专属的\nadv. 完全地；彻底地",
+  "inflections": []
+ },
+ {
+  "headword": "property",
+  "pos": "n",
+  "meaningZh": "n. 财产；所有权；性质；属性",
+  "inflections": [
+   "properties"
+  ]
+ },
+ {
+  "headword": "proportion",
+  "pos": "n",
+  "meaningZh": "n. 比例；比率；均衡；部分\nvt. 使成比例；使均衡",
+  "inflections": [
+   "proportions",
+   "proportioned",
+   "proportioning"
+  ]
+ },
+ {
+  "headword": "proposal",
+  "pos": "n",
+  "meaningZh": "n. 提议；计划；求婚",
+  "inflections": [
+   "proposals"
+  ]
+ },
+ {
+  "headword": "prospect",
+  "pos": "n",
+  "meaningZh": "n. 景色；展望\nvt. 勘探；勘察",
+  "inflections": [
+   "prospects",
+   "prospecting",
+   "prospected"
+  ]
+ },
+ {
+  "headword": "prosperity",
+  "pos": "n",
+  "meaningZh": "n. 繁荣；茂盛；成功",
+  "inflections": [
+   "prosperities"
+  ]
+ },
+ {
+  "headword": "protect",
+  "pos": "vt",
+  "meaningZh": "vt. 防卫；保护；警戒",
+  "inflections": [
+   "protected",
+   "protecting",
+   "protects"
+  ]
+ },
+ {
+  "headword": "protein",
+  "pos": "n",
+  "meaningZh": "n. 蛋白质\na. 蛋白质的",
+  "inflections": [
+   "proteins"
+  ]
+ },
+ {
+  "headword": "protest",
+  "pos": "n",
+  "meaningZh": "n. 抗议；反对；抗议书；断言\nv. 反对；抗议；断言",
+  "inflections": [
+   "protests",
+   "protested",
+   "protesting"
+  ]
+ },
+ {
+  "headword": "proud",
+  "pos": "a",
+  "meaningZh": "a. 骄傲的；自大的；自豪的；辉煌的",
+  "inflections": [
+   "proudest",
+   "prouder"
+  ]
+ },
+ {
+  "headword": "prove",
+  "pos": "vt",
+  "meaningZh": "vt. 证明；查验；检验；勘探\nvi. 证明是",
+  "inflections": [
+   "proved",
+   "proving",
+   "proves"
+  ]
+ },
+ {
+  "headword": "provide",
+  "pos": "vt",
+  "meaningZh": "vt. 提供；供应；规定；预备\nvi. 作准备；抚养；规定",
+  "inflections": [
+   "provided",
+   "provides",
+   "providing"
+  ]
+ },
+ {
+  "headword": "province",
+  "pos": "n",
+  "meaningZh": "n. 省；地方；职权；领域",
+  "inflections": [
+   "provinces"
+  ]
+ },
+ {
+  "headword": "psychology",
+  "pos": "n",
+  "meaningZh": "n. 心理学；心理状态",
+  "inflections": [
+   "psychologies"
+  ]
+ },
+ {
+  "headword": "pub",
+  "pos": "n",
+  "meaningZh": "n. 酒馆；客栈",
+  "inflections": [
+   "pubs"
+  ]
+ },
+ {
+  "headword": "public",
+  "pos": "n",
+  "meaningZh": "n. 公众；民众\na. 公众的；公共的；公立的；公用的",
+  "inflections": []
+ },
+ {
+  "headword": "publish",
+  "pos": "vt",
+  "meaningZh": "vt. 出版；发行；公开；发表\nvi. 出版；发行",
+  "inflections": [
+   "published",
+   "publishing",
+   "publishes"
+  ]
+ },
+ {
+  "headword": "pudding",
+  "pos": "n",
+  "meaningZh": "n. 布丁",
+  "inflections": [
+   "puddings"
+  ]
+ },
+ {
+  "headword": "pull",
+  "pos": "vt",
+  "meaningZh": "vt. 拉；拖；拔；牵\nvi. 拉；拖；拔；有吸引力",
+  "inflections": [
+   "pulled",
+   "pulling",
+   "pulls"
+  ]
+ },
+ {
+  "headword": "punish",
+  "pos": "vt",
+  "meaningZh": "vt. 处罚；惩罚；严厉对待\nvi. 惩罚",
+  "inflections": [
+   "punished",
+   "punishing",
+   "punishes"
+  ]
+ },
+ {
+  "headword": "purchase",
+  "pos": "n",
+  "meaningZh": "n. 购买；购买品；紧握；绞辘\nvt. 购买；赢得；努力取得；用滑轮起(锚等)",
+  "inflections": [
+   "purchased",
+   "purchases",
+   "purchasing"
+  ]
+ },
+ {
+  "headword": "pure",
+  "pos": "a",
+  "meaningZh": "a. 纯的；纯净的；纯洁的；清白的",
+  "inflections": [
+   "purest",
+   "purer"
+  ]
+ },
+ {
+  "headword": "purple",
+  "pos": "n",
+  "meaningZh": "n. 紫色；帝位\na. 紫色的；帝王的；华而不实的",
+  "inflections": [
+   "purples",
+   "purpled",
+   "purpling",
+   "purpler",
+   "purplest"
+  ]
+ },
+ {
+  "headword": "purpose",
+  "pos": "n",
+  "meaningZh": "n. 目的；意向；决心；用途\nvt. 意欲；企图；计划",
+  "inflections": [
+   "purposes",
+   "purposing",
+   "purposed"
+  ]
+ },
+ {
+  "headword": "purse",
+  "pos": "n",
+  "meaningZh": "n. 钱包；小钱袋；金钱；募捐款\nv. 缩拢；皱起",
+  "inflections": [
+   "pursed",
+   "purses",
+   "pursing"
+  ]
+ },
+ {
+  "headword": "pursue",
+  "pos": "vt",
+  "meaningZh": "vt. 追赶；追踪；追随；追求\nvi. 追赶；继续",
+  "inflections": [
+   "pursued",
+   "pursuing",
+   "pursues"
+  ]
+ },
+ {
+  "headword": "push",
+  "pos": "n",
+  "meaningZh": "n. 推；推动；奋斗；攻击\nvt. 推；推动；使伸出；推行",
+  "inflections": [
+   "pushed",
+   "pushing",
+   "pushes"
+  ]
+ },
+ {
+  "headword": "put",
+  "pos": "vt",
+  "meaningZh": "vt. 放；摆；安置；移动\nvi. 出发；航行；发芽",
+  "inflections": [
+   "dp",
+   "putting",
+   "puts"
+  ]
+ },
+ {
+  "headword": "puzzle",
+  "pos": "n",
+  "meaningZh": "n. 难题；迷惑\nvt. 使困惑；使为难",
+  "inflections": [
+   "puzzles",
+   "puzzling",
+   "puzzled"
+  ]
+ },
+ {
+  "headword": "pyramid",
+  "pos": "n",
+  "meaningZh": "n. 角锥；金字塔\nv. (使)成金字塔状；(使)渐增；(使)上涨",
+  "inflections": [
+   "pyramids",
+   "pyramiding",
+   "pyramided"
+  ]
+ },
+ {
+  "headword": "qualification",
+  "pos": "n",
+  "meaningZh": "n. 资格；条件；限制",
+  "inflections": [
+   "qualifications"
+  ]
+ },
+ {
+  "headword": "qualify",
+  "pos": "vi",
+  "meaningZh": "vi. 取得资格；有资格\nvt. 使有资格；使合格；限定；限制",
+  "inflections": [
+   "qualified",
+   "qualifies",
+   "qualifying"
+  ]
+ },
+ {
+  "headword": "quality",
+  "pos": "n",
+  "meaningZh": "n. 品质；特性；才能；质量\na. 优质的",
+  "inflections": [
+   "qualities"
+  ]
+ },
+ {
+  "headword": "quantity",
+  "pos": "n",
+  "meaningZh": "n. 量；数量；总量",
+  "inflections": [
+   "quantities"
+  ]
+ },
+ {
+  "headword": "quarter",
+  "pos": "n",
+  "meaningZh": "n. 四分之一；一刻钟；季度；地区\nvt. 四等分；肢解",
+  "inflections": [
+   "quarters",
+   "quartered",
+   "quartering"
+  ]
+ },
+ {
+  "headword": "queen",
+  "pos": "n",
+  "meaningZh": "n. 王后；女王\nvt. 立为女王",
+  "inflections": [
+   "queens",
+   "queening",
+   "queened"
+  ]
+ },
+ {
+  "headword": "question",
+  "pos": "n",
+  "meaningZh": "n. 问题；询问\nv. 询问；审问；怀疑",
+  "inflections": [
+   "questions",
+   "questioned",
+   "questioning"
+  ]
+ },
+ {
+  "headword": "quick",
+  "pos": "a",
+  "meaningZh": "a. 快的；迅速的；敏捷的；灵敏的\nadv. 快",
+  "inflections": [
+   "quicker",
+   "quickest"
+  ]
+ },
+ {
+  "headword": "quiet",
+  "pos": "n",
+  "meaningZh": "n. 安静；闲适；平静\na. 安静的；静止的；寂静的；朴素的",
+  "inflections": [
+   "quieter",
+   "quietest",
+   "quieted",
+   "quieting",
+   "quiets"
+  ]
+ },
+ {
+  "headword": "quit",
+  "pos": "vi",
+  "meaningZh": "vi. 离开；辞职；停止\nvt. 离开；放弃；使解除；停止",
+  "inflections": [
+   "pd",
+   "quitting",
+   "quits"
+  ]
+ },
+ {
+  "headword": "quite",
+  "pos": "adv",
+  "meaningZh": "adv. 相当；完全；十分",
+  "inflections": []
+ },
+ {
+  "headword": "quote",
+  "pos": "n",
+  "meaningZh": "n. 引用\nvt. 引述；举证；报(价)",
+  "inflections": [
+   "quoted",
+   "quoting",
+   "quotes"
+  ]
+ },
+ {
+  "headword": "rabbit",
+  "pos": "n",
+  "meaningZh": "n. 兔子\nvi. 猎兔",
+  "inflections": [
+   "rabbits",
+   "rabbiting",
+   "rabbited"
+  ]
+ },
+ {
+  "headword": "race",
+  "pos": "n",
+  "meaningZh": "n. 种族；人种；赛跑；比赛\nvi. 赛跑；竞赛；疾走",
+  "inflections": [
+   "races",
+   "racing",
+   "raced"
+  ]
+ },
+ {
+  "headword": "racial",
+  "pos": "a",
+  "meaningZh": "a. 人种的；种族的",
+  "inflections": []
+ },
+ {
+  "headword": "radiation",
+  "pos": "n",
+  "meaningZh": "n. 辐射",
+  "inflections": [
+   "radiations"
+  ]
+ },
+ {
+  "headword": "radio",
+  "pos": "n",
+  "meaningZh": "n. 无线电；收音机；无线电报；无线电广播\nv. 用无线电发送",
+  "inflections": [
+   "radios",
+   "radioing",
+   "radioed"
+  ]
+ },
+ {
+  "headword": "radium",
+  "pos": "n",
+  "meaningZh": "n. 镭",
+  "inflections": []
+ },
+ {
+  "headword": "railway",
+  "pos": "n",
+  "meaningZh": "n. 铁路；轨道",
+  "inflections": [
+   "railways"
+  ]
+ },
+ {
+  "headword": "rain",
+  "pos": "n",
+  "meaningZh": "n. 雨；下雨；雨天\nvi. 下雨",
+  "inflections": [
+   "raining",
+   "rains",
+   "rained"
+  ]
+ },
+ {
+  "headword": "rainbow",
+  "pos": "n",
+  "meaningZh": "n. 彩虹\na. 五彩缤纷的",
+  "inflections": [
+   "rainbows"
+  ]
+ },
+ {
+  "headword": "rainy",
+  "pos": "a",
+  "meaningZh": "a. 下雨的；多雨的",
+  "inflections": [
+   "rainiest"
+  ]
+ },
+ {
+  "headword": "raise",
+  "pos": "n",
+  "meaningZh": "n. 上升；高地；增高\nvt. 升起；举起；唤起；提高",
+  "inflections": [
+   "raised",
+   "raising",
+   "raises"
+  ]
+ },
+ {
+  "headword": "random",
+  "pos": "n",
+  "meaningZh": "n. 随意；随机\na. 任意的；随便的；胡乱的；随机的",
+  "inflections": []
+ },
+ {
+  "headword": "range",
+  "pos": "n",
+  "meaningZh": "n. 排；行；山脉；范围\nvt. 排列；归类于；使并列；放牧",
+  "inflections": [
+   "ranging",
+   "ranges",
+   "ranged"
+  ]
+ },
+ {
+  "headword": "rank",
+  "pos": "n",
+  "meaningZh": "n. 等级；排；横列；队伍\na. 茂密丛生的；恶臭的；十足的；粗俗的",
+  "inflections": [
+   "ranks",
+   "ranked",
+   "ranking"
+  ]
+ },
+ {
+  "headword": "rapid",
+  "pos": "a",
+  "meaningZh": "a. 迅速的；飞快的；急促的；陡的\nn. 急流",
+  "inflections": [
+   "rapids"
+  ]
+ },
+ {
+  "headword": "rare",
+  "pos": "a",
+  "meaningZh": "a. 稀罕的；罕有的；珍奇的；稀薄的\nadv. 非常",
+  "inflections": [
+   "rarer",
+   "rarest",
+   "raring"
+  ]
+ },
+ {
+  "headword": "rate",
+  "pos": "n",
+  "meaningZh": "n. 比率；率；速度；价格\nvt. 估价；认为；鉴定等级；责骂",
+  "inflections": [
+   "rates",
+   "rated",
+   "rating"
+  ]
+ },
+ {
+  "headword": "rather",
+  "pos": "adv",
+  "meaningZh": "adv. 宁可；稍微；相当",
+  "inflections": []
+ },
+ {
+  "headword": "rating",
+  "pos": "n",
+  "meaningZh": "n. 等级；额定功率；责骂",
+  "inflections": [
+   "rate",
+   "i",
+   "ratings"
+  ]
+ },
+ {
+  "headword": "raw",
+  "pos": "n",
+  "meaningZh": "n. 擦伤处；半成品\na. 生的；未加工的；生疏的；不成熟的",
+  "inflections": [
+   "rawest"
+  ]
+ },
+ {
+  "headword": "ray",
+  "pos": "n",
+  "meaningZh": "n. 光线；射线；闪烁；光辉\nvi. 射出光线；浮现；放射光线",
+  "inflections": [
+   "rays",
+   "raying",
+   "rayed"
+  ]
+ },
+ {
+  "headword": "reach",
+  "pos": "n",
+  "meaningZh": "n. 伸出；延伸；区域；范围\nvt. 到达；达到；伸出；延伸",
+  "inflections": [
+   "reached",
+   "reaching",
+   "reaches"
+  ]
+ },
+ {
+  "headword": "react",
+  "pos": "vi",
+  "meaningZh": "vi. 起反应；起作用；反攻",
+  "inflections": [
+   "reacted",
+   "reacting",
+   "reacts"
+  ]
+ },
+ {
+  "headword": "reaction",
+  "pos": "n",
+  "meaningZh": "n. 反应；反作用；反动",
+  "inflections": [
+   "reactions"
+  ]
+ },
+ {
+  "headword": "read",
+  "pos": "v",
+  "meaningZh": "v. 读；阅读；理解\na. 有学问的",
+  "inflections": [
+   "dp",
+   "reading",
+   "reads"
+  ]
+ },
+ {
+  "headword": "ready",
+  "pos": "n",
+  "meaningZh": "n. 预备好的状态；现款\na. 准备好的；备用的；可以使用的",
+  "inflections": [
+   "readies",
+   "readying",
+   "readier",
+   "readied"
+  ]
+ },
+ {
+  "headword": "real",
+  "pos": "a",
+  "meaningZh": "a. 真的；真实的；实际的；实在的\nn. 实数；现实",
+  "inflections": []
+ },
+ {
+  "headword": "realise",
+  "pos": "vt",
+  "meaningZh": "vt. 实现；认识到；体会到；了解",
+  "inflections": [
+   "realised",
+   "realising",
+   "realises"
+  ]
+ },
+ {
+  "headword": "realistic",
+  "pos": "a",
+  "meaningZh": "a. 现实的；逼真的；现实主义的；实在论的",
+  "inflections": []
+ },
+ {
+  "headword": "reality",
+  "pos": "n",
+  "meaningZh": "n. 实在；事实；实体；逼真",
+  "inflections": [
+   "realities"
+  ]
+ },
+ {
+  "headword": "really",
+  "pos": "adv",
+  "meaningZh": "adv. 实际上；真实地；实在",
+  "inflections": []
+ },
+ {
+  "headword": "reason",
+  "pos": "n",
+  "meaningZh": "n. 理由；原因；理智；道理\nvt. 说服；推论；辩论",
+  "inflections": [
+   "reasons",
+   "reasoned",
+   "reasoning"
+  ]
+ },
+ {
+  "headword": "recall",
+  "pos": "n",
+  "meaningZh": "n. 回忆；召回；撤消\nvt. 回想；回忆；召回；撤消",
+  "inflections": [
+   "recalled",
+   "recalls",
+   "recalling"
+  ]
+ },
+ {
+  "headword": "receipt",
+  "pos": "n",
+  "meaningZh": "n. 收据；收入；收到\nvt. 开...的收据",
+  "inflections": [
+   "receipts",
+   "receipting",
+   "receipted"
+  ]
+ },
+ {
+  "headword": "receive",
+  "pos": "vt",
+  "meaningZh": "vt. 收到；接到；得到；接待\nvi. 收到；会客",
+  "inflections": [
+   "received",
+   "receiving",
+   "receives"
+  ]
+ },
+ {
+  "headword": "recent",
+  "pos": "a",
+  "meaningZh": "a. 最近的；近代的；最新的",
+  "inflections": []
+ },
+ {
+  "headword": "recently",
+  "pos": "adv",
+  "meaningZh": "adv. 最近",
+  "inflections": []
+ },
+ {
+  "headword": "receptionist",
+  "pos": "n",
+  "meaningZh": "n. 接待员",
+  "inflections": [
+   "receptionists"
+  ]
+ },
+ {
+  "headword": "recipe",
+  "pos": "n",
+  "meaningZh": "n. 食谱；处方；秘诀",
+  "inflections": [
+   "recipes"
+  ]
+ },
+ {
+  "headword": "recite",
+  "pos": "v",
+  "meaningZh": "v. 背诵；朗读；叙述",
+  "inflections": [
+   "reciting",
+   "recited",
+   "recites"
+  ]
+ },
+ {
+  "headword": "recognise",
+  "pos": "vt",
+  "meaningZh": "vt. 认识；辩认；认出；承认",
+  "inflections": [
+   "recognised",
+   "recognising",
+   "recognises"
+  ]
+ },
+ {
+  "headword": "recognition",
+  "pos": "n",
+  "meaningZh": "n. 赞誉；认得；识别；承认",
+  "inflections": [
+   "recognitions"
+  ]
+ },
+ {
+  "headword": "recommend",
+  "pos": "vt",
+  "meaningZh": "vt. 推荐；介绍；劝告；使受欢迎",
+  "inflections": [
+   "recommended",
+   "recommends",
+   "recommending"
+  ]
+ },
+ {
+  "headword": "record",
+  "pos": "n",
+  "meaningZh": "n. 记录；履历；档案；审判记录\nvt. 记录；记载；标明；将...录音",
+  "inflections": [
+   "records",
+   "recorded",
+   "recording"
+  ]
+ },
+ {
+  "headword": "recording",
+  "pos": "a",
+  "meaningZh": "a. 记录的；记录用的\nn. 录音",
+  "inflections": [
+   "record",
+   "i",
+   "recordings"
+  ]
+ },
+ {
+  "headword": "recover",
+  "pos": "vt",
+  "meaningZh": "vt. 重新获得；恢复；复原；拯救\nvi. 痊愈；复原；胜诉",
+  "inflections": [
+   "recovered",
+   "recovering",
+   "recovers"
+  ]
+ },
+ {
+  "headword": "recreation",
+  "pos": "n",
+  "meaningZh": "n. 娱乐；消遣；休息；再创造",
+  "inflections": [
+   "recreations"
+  ]
+ },
+ {
+  "headword": "recycle",
+  "pos": "vt",
+  "meaningZh": "vt. 使再循环；重新利用；再制\nn. 再循环",
+  "inflections": [
+   "recycling",
+   "recycled",
+   "recycles"
+  ]
+ },
+ {
+  "headword": "red",
+  "pos": "a",
+  "meaningZh": "a. 红的；红色的；红肿的；流血的\nn. 红色；红颜料；赤字",
+  "inflections": [
+   "reds",
+   "redder"
+  ]
+ },
+ {
+  "headword": "reduce",
+  "pos": "vt",
+  "meaningZh": "vt. 减少；分解；降低；使衰退\nvi. 减少；减肥；缩小",
+  "inflections": [
+   "reduced",
+   "reducing",
+   "reduces"
+  ]
+ },
+ {
+  "headword": "refer",
+  "pos": "vt",
+  "meaningZh": "vt. 提交；归诸于；把...提交；使求助于\nvi. 提到；涉及；查阅；查询",
+  "inflections": [
+   "referred",
+   "refers",
+   "referring"
+  ]
+ },
+ {
+  "headword": "reference",
+  "pos": "n",
+  "meaningZh": "n. 参考；索引；参照\nvt. 给...加上参考资料",
+  "inflections": [
+   "references",
+   "referenced",
+   "referencing"
+  ]
+ },
+ {
+  "headword": "reflect",
+  "pos": "vt",
+  "meaningZh": "vt. 反射；反映；招致；深思\nvi. 被反射；映出；深思；考虑",
+  "inflections": [
+   "reflects",
+   "reflected",
+   "reflecting"
+  ]
+ },
+ {
+  "headword": "reform",
+  "pos": "n",
+  "meaningZh": "n. 改革；改正；改造\nvt. 改革；改过；革新；重整",
+  "inflections": [
+   "reforms",
+   "reformed",
+   "reforming"
+  ]
+ },
+ {
+  "headword": "refresh",
+  "pos": "vt",
+  "meaningZh": "vt. 使清新；使恢复；使生气蓬勃\nvi. 提起精神；恢复精神；吃点心；喝饮料",
+  "inflections": [
+   "refreshed",
+   "refreshing",
+   "refreshes"
+  ]
+ },
+ {
+  "headword": "refuse",
+  "pos": "vt",
+  "meaningZh": "vt. 拒绝；谢绝\nvi. 拒绝",
+  "inflections": [
+   "refused",
+   "refusing",
+   "refuses"
+  ]
+ },
+ {
+  "headword": "regard",
+  "pos": "n",
+  "meaningZh": "n. 关心；注意；尊敬；关系\nvt. 视为；注意；考虑；和...有关",
+  "inflections": [
+   "regarded",
+   "regards",
+   "regarding"
+  ]
+ },
+ {
+  "headword": "regardless",
+  "pos": "a",
+  "meaningZh": "a. 不管；不注意；不顾",
+  "inflections": []
+ },
+ {
+  "headword": "region",
+  "pos": "n",
+  "meaningZh": "n. 区域；地带；地区；领域",
+  "inflections": [
+   "regions"
+  ]
+ },
+ {
+  "headword": "register",
+  "pos": "n",
+  "meaningZh": "n. 寄存器；记录；登记簿；注册\nvt. 记录；注册；提示；表达",
+  "inflections": [
+   "registered",
+   "registers",
+   "registering"
+  ]
+ },
+ {
+  "headword": "regret",
+  "pos": "n",
+  "meaningZh": "n. 遗憾；后悔；悔恨；抱歉\nvt. 为...感到遗憾；后悔；惋惜；懊悔",
+  "inflections": [
+   "regretted",
+   "regrets",
+   "regretting"
+  ]
+ },
+ {
+  "headword": "regular",
+  "pos": "a",
+  "meaningZh": "a. 规则的；常例的；有秩序的；整齐的\nn. 正规军；正式队员",
+  "inflections": [
+   "regulars"
+  ]
+ },
+ {
+  "headword": "reinforce",
+  "pos": "vt",
+  "meaningZh": "vt. 加强；增援；补充\nvi. 求援；得到增援",
+  "inflections": [
+   "reinforced",
+   "reinforces",
+   "reinforcing"
+  ]
+ },
+ {
+  "headword": "reject",
+  "pos": "n",
+  "meaningZh": "n. 被拒之人；被弃之物；不合格品；次品\nvt. 拒绝；抵制；否决；驳回",
+  "inflections": [
+   "rejected",
+   "rejecting",
+   "rejects"
+  ]
+ },
+ {
+  "headword": "rejuvenate",
+  "pos": "vt",
+  "meaningZh": "vt. 使年轻；使复原；使恢复精神\nvi. 返老还童；复原",
+  "inflections": [
+   "rejuvenated",
+   "rejuvenating",
+   "rejuvenates"
+  ]
+ },
+ {
+  "headword": "relate",
+  "pos": "vt",
+  "meaningZh": "vt. 讲；叙述；使互相关联\nvi. 有关；符合；相处得好",
+  "inflections": [
+   "relating",
+   "related",
+   "relates"
+  ]
+ },
+ {
+  "headword": "relationship",
+  "pos": "n",
+  "meaningZh": "n. 关系；关联",
+  "inflections": [
+   "relationships"
+  ]
+ },
+ {
+  "headword": "relative",
+  "pos": "n",
+  "meaningZh": "n. 亲戚；关系词\na. 有关系的；相对的；比较的",
+  "inflections": [
+   "relatives"
+  ]
+ },
+ {
+  "headword": "relax",
+  "pos": "vi",
+  "meaningZh": "vi. 放松；松懈；松弛；变从容\nvt. 使松弛；缓和；使松懈；使休息",
+  "inflections": [
+   "relaxed",
+   "relaxing",
+   "relaxes"
+  ]
+ },
+ {
+  "headword": "relay",
+  "pos": "n",
+  "meaningZh": "n. 驿马；替班；中继；接力\nvt. 分程传递；转播；使接替",
+  "inflections": [
+   "relayed",
+   "relaying",
+   "relays"
+  ]
+ },
+ {
+  "headword": "release",
+  "pos": "n",
+  "meaningZh": "n. 释放；发泄；豁免；发行\nvt. 释放；解除；放松；豁免",
+  "inflections": [
+   "released",
+   "releasing",
+   "releases"
+  ]
+ },
+ {
+  "headword": "relevant",
+  "pos": "a",
+  "meaningZh": "a. 有关联的；有关系的；适当的；相应的",
+  "inflections": []
+ },
+ {
+  "headword": "reliable",
+  "pos": "a",
+  "meaningZh": "a. 可靠的；可信赖的",
+  "inflections": []
+ },
+ {
+  "headword": "relief",
+  "pos": "n",
+  "meaningZh": "n. 减轻；解除；救济；安慰",
+  "inflections": [
+   "reliefs"
+  ]
+ },
+ {
+  "headword": "relieve",
+  "pos": "vt",
+  "meaningZh": "vt. 减轻；救济；解除；使免除\nvi. 救济；当替补投手；呈鲜明突出",
+  "inflections": [
+   "relieved",
+   "relieving",
+   "relieves"
+  ]
+ },
+ {
+  "headword": "religion",
+  "pos": "n",
+  "meaningZh": "n. 宗教；信仰",
+  "inflections": [
+   "religions"
+  ]
+ },
+ {
+  "headword": "rely",
+  "pos": "vi",
+  "meaningZh": "vi. 信赖；依赖；信任",
+  "inflections": [
+   "relying",
+   "relies",
+   "relied"
+  ]
+ },
+ {
+  "headword": "remain",
+  "pos": "vi",
+  "meaningZh": "vi. 保持；逗留；剩余",
+  "inflections": [
+   "remains",
+   "remained",
+   "remaining"
+  ]
+ },
+ {
+  "headword": "remarkable",
+  "pos": "a",
+  "meaningZh": "a. 不平常的；值得注意的；显著的",
+  "inflections": []
+ },
+ {
+  "headword": "remember",
+  "pos": "vt",
+  "meaningZh": "vt. 记得；回忆起；记住；铭记\nvi. 记得",
+  "inflections": [
+   "remembered",
+   "remembering",
+   "remembers"
+  ]
+ },
+ {
+  "headword": "remind",
+  "pos": "vt",
+  "meaningZh": "vt. 提醒；使想起",
+  "inflections": [
+   "reminded",
+   "reminds",
+   "reminding"
+  ]
+ },
+ {
+  "headword": "remote",
+  "pos": "a",
+  "meaningZh": "a. 遥远的；偏僻的；疏远的；微少的",
+  "inflections": [
+   "remoter",
+   "remotest"
+  ]
+ },
+ {
+  "headword": "remove",
+  "pos": "vt",
+  "meaningZh": "vt. 移动；调动；除去；迁移\nvi. 迁移；移动；搬家",
+  "inflections": [
+   "removed",
+   "removing",
+   "removes"
+  ]
+ },
+ {
+  "headword": "rent",
+  "pos": "n",
+  "meaningZh": "n. 租金；房租；出租物；裂缝\nvt. 租用；租出",
+  "inflections": [
+   "rents",
+   "renting",
+   "rented",
+   "d"
+  ]
+ },
+ {
+  "headword": "repair",
+  "pos": "n",
+  "meaningZh": "n. 修理；补救；修复\nvt. 修理；修补；补救；恢复",
+  "inflections": [
+   "repairs",
+   "repairing",
+   "repaired"
+  ]
+ },
+ {
+  "headword": "repeat",
+  "pos": "n",
+  "meaningZh": "n. 重复；反复\nvt. 重做；重复；复述；使再现",
+  "inflections": [
+   "repeated",
+   "repeating",
+   "repeats"
+  ]
+ },
+ {
+  "headword": "replace",
+  "pos": "vt",
+  "meaningZh": "vt. 代替；替换；放回；归还",
+  "inflections": [
+   "replaced",
+   "replacing",
+   "replaces"
+  ]
+ },
+ {
+  "headword": "reply",
+  "pos": "n",
+  "meaningZh": "n. 答复；回答；答辩\nvi. 答复；回答；回击；反响",
+  "inflections": [
+   "replied",
+   "replies",
+   "replying"
+  ]
+ },
+ {
+  "headword": "report",
+  "pos": "n",
+  "meaningZh": "n. 报告；报道；传说；案情报告\nvt. 报告；汇报；转述；报道",
+  "inflections": [
+   "reported",
+   "reports",
+   "reporting"
+  ]
+ },
+ {
+  "headword": "represent",
+  "pos": "vt",
+  "meaningZh": "vt. 表现；表示；描绘；讲述\nvi. 提出异议",
+  "inflections": [
+   "represented",
+   "represents",
+   "representing"
+  ]
+ },
+ {
+  "headword": "representative",
+  "pos": "n",
+  "meaningZh": "n. 代表；众议员；典型\na. 描写的；表现的；代理的；代表的",
+  "inflections": [
+   "representatives"
+  ]
+ },
+ {
+  "headword": "republic",
+  "pos": "n",
+  "meaningZh": "n. 共和国；共和政体；团体；界",
+  "inflections": [
+   "republics"
+  ]
+ },
+ {
+  "headword": "reputation",
+  "pos": "n",
+  "meaningZh": "n. 名誉；名声；声望",
+  "inflections": [
+   "reputations"
+  ]
+ },
+ {
+  "headword": "request",
+  "pos": "n",
+  "meaningZh": "n. 请求；需要；申请书\nvt. 请求；要求；邀请",
+  "inflections": [
+   "requests",
+   "requested",
+   "requesting"
+  ]
+ },
+ {
+  "headword": "require",
+  "pos": "vt",
+  "meaningZh": "vt. 需要；命令；要求",
+  "inflections": [
+   "required",
+   "requires",
+   "requiring"
+  ]
+ },
+ {
+  "headword": "rescue",
+  "pos": "n",
+  "meaningZh": "n. 援救；解救；营救\nvt. 援救；救出；营救",
+  "inflections": [
+   "rescued",
+   "rescuing",
+   "rescues"
+  ]
+ },
+ {
+  "headword": "research",
+  "pos": "n",
+  "meaningZh": "n. 研究；调查；考察\nvi. 研究；调查",
+  "inflections": [
+   "researching",
+   "researched",
+   "researches"
+  ]
+ },
+ {
+  "headword": "reserve",
+  "pos": "n",
+  "meaningZh": "n. 储备品；贮量；后备军；自然保护区\nvt. 保留；保存；预订；延期",
+  "inflections": [
+   "reserves",
+   "reserved",
+   "reserving"
+  ]
+ },
+ {
+  "headword": "resident",
+  "pos": "n",
+  "meaningZh": "n. 居民；常驻程序；居住者；留鸟\na. 居留的；定居的",
+  "inflections": [
+   "residents"
+  ]
+ },
+ {
+  "headword": "resign",
+  "pos": "vt",
+  "meaningZh": "vt. 辞职；放弃；使顺从\nvi. 辞职；屈从",
+  "inflections": [
+   "resigned",
+   "resigning",
+   "resigns"
+  ]
+ },
+ {
+  "headword": "resistance",
+  "pos": "n",
+  "meaningZh": "n. 抵抗力；反抗；耐力；阻力",
+  "inflections": [
+   "resistances"
+  ]
+ },
+ {
+  "headword": "resolution",
+  "pos": "n",
+  "meaningZh": "n. 解析；决心；坚定；决定\nn. 图形分辨率",
+  "inflections": [
+   "resolutions"
+  ]
+ },
+ {
+  "headword": "resolve",
+  "pos": "vi",
+  "meaningZh": "vi. 决定；分解；决心\nvt. 使分解；解析；解决；消除",
+  "inflections": [
+   "resolved",
+   "resolving",
+   "resolves"
+  ]
+ },
+ {
+  "headword": "resource",
+  "pos": "n",
+  "meaningZh": "n. 资源；财力；办法；策略",
+  "inflections": [
+   "resources",
+   "resourced",
+   "resourcing"
+  ]
+ },
+ {
+  "headword": "respect",
+  "pos": "n",
+  "meaningZh": "n. 尊敬；尊重；问候\nvt. 尊敬；注意；遵守",
+  "inflections": [
+   "respects",
+   "respected",
+   "respecting"
+  ]
+ },
+ {
+  "headword": "respective",
+  "pos": "a",
+  "meaningZh": "a. 分别的；各自的",
+  "inflections": []
+ },
+ {
+  "headword": "respond",
+  "pos": "vt",
+  "meaningZh": "vt. 以...回答\nvi. 回答；响应；回报；有反应",
+  "inflections": [
+   "responding",
+   "responded",
+   "responds"
+  ]
+ },
+ {
+  "headword": "response",
+  "pos": "n",
+  "meaningZh": "n. 反应；回答；响应",
+  "inflections": [
+   "responses"
+  ]
+ },
+ {
+  "headword": "responsibility",
+  "pos": "n",
+  "meaningZh": "n. 责任；职责；负担；可靠性",
+  "inflections": [
+   "responsibilities"
+  ]
+ },
+ {
+  "headword": "responsible",
+  "pos": "a",
+  "meaningZh": "a. 有责任的；负责的；责任重大的",
+  "inflections": []
+ },
+ {
+  "headword": "rest",
+  "pos": "n",
+  "meaningZh": "n. 休息；睡眠；安息；稍息\nvi. 休息；睡；长眠；安心",
+  "inflections": [
+   "resting",
+   "rested",
+   "rests"
+  ]
+ },
+ {
+  "headword": "restaurant",
+  "pos": "n",
+  "meaningZh": "n. 餐馆；饭店",
+  "inflections": [
+   "restaurants"
+  ]
+ },
+ {
+  "headword": "restore",
+  "pos": "vt",
+  "meaningZh": "vt. 回复；恢复；归还；修补\nvt. 还原",
+  "inflections": [
+   "restored",
+   "restoring",
+   "restores"
+  ]
+ },
+ {
+  "headword": "restrict",
+  "pos": "vt",
+  "meaningZh": "vt. 限制；限定；约束",
+  "inflections": [
+   "restricted",
+   "restricting",
+   "restricts"
+  ]
+ },
+ {
+  "headword": "result",
+  "pos": "n",
+  "meaningZh": "n. 结果；成绩；答案\nvi. 产生；结果；致使",
+  "inflections": [
+   "results",
+   "resulted",
+   "resulting"
+  ]
+ },
+ {
+  "headword": "retire",
+  "pos": "n",
+  "meaningZh": "n. 隐居\nvi. 引退；退役；退休；退去",
+  "inflections": [
+   "retired",
+   "retiring",
+   "retires"
+  ]
+ },
+ {
+  "headword": "return",
+  "pos": "n",
+  "meaningZh": "n. 回来；返回；来回票；归还\na. 返回的；回程的；报答的；反向的",
+  "inflections": [
+   "returned",
+   "returning",
+   "returns"
+  ]
+ },
+ {
+  "headword": "reveal",
+  "pos": "vt",
+  "meaningZh": "vt. 露出；显示；透露；揭露\nn. 窗侧；门侧",
+  "inflections": [
+   "revealed",
+   "reveals",
+   "revealing"
+  ]
+ },
+ {
+  "headword": "review",
+  "pos": "n",
+  "meaningZh": "n. 检讨；复习；回顾；检阅\nvt. 温习；检讨；评论；再检察",
+  "inflections": [
+   "reviewed",
+   "reviews",
+   "reviewing"
+  ]
+ },
+ {
+  "headword": "revise",
+  "pos": "n",
+  "meaningZh": "n. 校订；修正；改样\nvt. 校订；修正；校正",
+  "inflections": [
+   "revised",
+   "revising",
+   "revises"
+  ]
+ },
+ {
+  "headword": "revolution",
+  "pos": "n",
+  "meaningZh": "n. 革命；大变革；旋转；转数",
+  "inflections": [
+   "revolutions"
+  ]
+ },
+ {
+  "headword": "reward",
+  "pos": "n",
+  "meaningZh": "n. 报酬；酬谢；赏金\nvt. 奖赏；酬谢；给...应有报应",
+  "inflections": [
+   "rewards",
+   "rewarded",
+   "rewarding"
+  ]
+ },
+ {
+  "headword": "rhyme",
+  "pos": "n",
+  "meaningZh": "n. 韵；押韵；韵文\nvi. 押韵",
+  "inflections": [
+   "rhymes",
+   "rhyming",
+   "rhymed"
+  ]
+ },
+ {
+  "headword": "rhythm",
+  "pos": "n",
+  "meaningZh": "n. 旋律；节奏；韵律；匀称",
+  "inflections": [
+   "rhythms"
+  ]
+ },
+ {
+  "headword": "rice",
+  "pos": "n",
+  "meaningZh": "n. 米；米饭；稻\nvt. 将...压成米粒状",
+  "inflections": [
+   "rices",
+   "ricing",
+   "riced"
+  ]
+ },
+ {
+  "headword": "rich",
+  "pos": "a",
+  "meaningZh": "a. 富裕的；富饶的；浓厚的；贵重的",
+  "inflections": [
+   "richer",
+   "richest"
+  ]
+ },
+ {
+  "headword": "riddle",
+  "pos": "n",
+  "meaningZh": "n. 谜；谜语；粗筛\nvt. 解谜；给...出谜；筛；寻根究底地检验",
+  "inflections": [
+   "riddled",
+   "riddles",
+   "riddling"
+  ]
+ }
+]

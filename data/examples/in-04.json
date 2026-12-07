@@ -1,0 +1,2231 @@
+[
+ {
+  "headword": "desire",
+  "pos": "n",
+  "meaningZh": "n. 欲望；要求\nvt. 想要；请求",
+  "inflections": [
+   "desires",
+   "desired",
+   "desiring"
+  ]
+ },
+ {
+  "headword": "desk",
+  "pos": "n",
+  "meaningZh": "n. 书桌；办公桌；工作台",
+  "inflections": [
+   "desks"
+  ]
+ },
+ {
+  "headword": "desperate",
+  "pos": "a",
+  "meaningZh": "a. 不顾一切的；危急的；令人绝望的；极渴望的",
+  "inflections": []
+ },
+ {
+  "headword": "despite",
+  "pos": "n",
+  "meaningZh": "n. 轻视；憎恨\nprep. 虽然；尽管",
+  "inflections": []
+ },
+ {
+  "headword": "dessert",
+  "pos": "n",
+  "meaningZh": "n. 餐后甜点",
+  "inflections": [
+   "desserts"
+  ]
+ },
+ {
+  "headword": "destination",
+  "pos": "n",
+  "meaningZh": "n. 目的地；目标；目的",
+  "inflections": [
+   "destinations"
+  ]
+ },
+ {
+  "headword": "destroy",
+  "pos": "vt",
+  "meaningZh": "vt. 破坏；毁坏；消灭",
+  "inflections": [
+   "destroyed",
+   "destroying",
+   "destroys"
+  ]
+ },
+ {
+  "headword": "detail",
+  "pos": "n",
+  "meaningZh": "n. 细节；详情\nvt. 详述；选派",
+  "inflections": [
+   "details",
+   "detailing",
+   "detailed"
+  ]
+ },
+ {
+  "headword": "detect",
+  "pos": "vt",
+  "meaningZh": "vt. 发现；察觉；探测",
+  "inflections": [
+   "detected",
+   "detecting",
+   "detects"
+  ]
+ },
+ {
+  "headword": "detective",
+  "pos": "n",
+  "meaningZh": "n. 侦探\na. 侦探的",
+  "inflections": [
+   "detectives"
+  ]
+ },
+ {
+  "headword": "determine",
+  "pos": "v",
+  "meaningZh": "v. 决定；决心",
+  "inflections": [
+   "determined",
+   "determining",
+   "determines"
+  ]
+ },
+ {
+  "headword": "develop",
+  "pos": "vt",
+  "meaningZh": "vt. 发展；使发达；进步；洗印\nvi. 发展；生长",
+  "inflections": [
+   "developed",
+   "developing",
+   "develops"
+  ]
+ },
+ {
+  "headword": "development",
+  "pos": "n",
+  "meaningZh": "n. 发展",
+  "inflections": [
+   "developments"
+  ]
+ },
+ {
+  "headword": "device",
+  "pos": "n",
+  "meaningZh": "n. 装置；设计；策略；发明物",
+  "inflections": [
+   "devices"
+  ]
+ },
+ {
+  "headword": "devote",
+  "pos": "vt",
+  "meaningZh": "vt. 投入于；献身",
+  "inflections": [
+   "devoted",
+   "devoting",
+   "devotes"
+  ]
+ },
+ {
+  "headword": "diagram",
+  "pos": "n",
+  "meaningZh": "n. 图表；图解",
+  "inflections": [
+   "diagrams",
+   "diagrammed",
+   "diagramming"
+  ]
+ },
+ {
+  "headword": "dialogue",
+  "pos": "n",
+  "meaningZh": "n. 对话\nvi. 对话",
+  "inflections": [
+   "dialogues"
+  ]
+ },
+ {
+  "headword": "diamond",
+  "pos": "n",
+  "meaningZh": "n. 钻石；菱形",
+  "inflections": [
+   "diamonds"
+  ]
+ },
+ {
+  "headword": "diary",
+  "pos": "n",
+  "meaningZh": "n. 日记",
+  "inflections": [
+   "diaries"
+  ]
+ },
+ {
+  "headword": "dictionary",
+  "pos": "n",
+  "meaningZh": "n. 字典；词典",
+  "inflections": [
+   "dictionaries"
+  ]
+ },
+ {
+  "headword": "die",
+  "pos": "vi",
+  "meaningZh": "vi. 死亡；消逝；平息；熄灭\nvt. 死",
+  "inflections": [
+   "died",
+   "dying",
+   "dies"
+  ]
+ },
+ {
+  "headword": "diet",
+  "pos": "n",
+  "meaningZh": "n. 日常饮食；议会\nvt. 照规定饮食",
+  "inflections": [
+   "diets",
+   "dieting",
+   "dieted"
+  ]
+ },
+ {
+  "headword": "differ",
+  "pos": "vi",
+  "meaningZh": "vi. 不一致；不同",
+  "inflections": [
+   "differs",
+   "differed",
+   "differing"
+  ]
+ },
+ {
+  "headword": "difference",
+  "pos": "n",
+  "meaningZh": "n. 不同；差异",
+  "inflections": [
+   "differences"
+  ]
+ },
+ {
+  "headword": "different",
+  "pos": "a",
+  "meaningZh": "a. 不同的",
+  "inflections": []
+ },
+ {
+  "headword": "difficult",
+  "pos": "a",
+  "meaningZh": "a. 困难的",
+  "inflections": []
+ },
+ {
+  "headword": "difficulty",
+  "pos": "n",
+  "meaningZh": "n. 困难；难点",
+  "inflections": [
+   "difficulties"
+  ]
+ },
+ {
+  "headword": "dig",
+  "pos": "vt",
+  "meaningZh": "vt. 挖；翻土；发掘\nvi. 挖掘",
+  "inflections": [
+   "dug",
+   "digging",
+   "digs"
+  ]
+ },
+ {
+  "headword": "digest",
+  "pos": "n",
+  "meaningZh": "n. 文摘\nvi. 消化",
+  "inflections": [
+   "digested",
+   "digesting",
+   "digests"
+  ]
+ },
+ {
+  "headword": "digital",
+  "pos": "a",
+  "meaningZh": "a. 数字显示的；数字的\nn. 数字仪表；数字式电子表(或时钟)",
+  "inflections": []
+ },
+ {
+  "headword": "dignity",
+  "pos": "n",
+  "meaningZh": "n. 尊严；高贵",
+  "inflections": [
+   "dignities"
+  ]
+ },
+ {
+  "headword": "dimension",
+  "pos": "n",
+  "meaningZh": "n. 尺寸；次元；面积；维数\nvt. 标出尺寸",
+  "inflections": [
+   "dimensions",
+   "dimensioned",
+   "dimensioning"
+  ]
+ },
+ {
+  "headword": "dining",
+  "pos": "n",
+  "meaningZh": "n. 正餐；宴会",
+  "inflections": [
+   "i"
+  ]
+ },
+ {
+  "headword": "dinner",
+  "pos": "n",
+  "meaningZh": "n. 晚餐；正餐；宴会",
+  "inflections": [
+   "dinners"
+  ]
+ },
+ {
+  "headword": "dinosaur",
+  "pos": "n",
+  "meaningZh": "n. 恐龙",
+  "inflections": [
+   "dinosaurs"
+  ]
+ },
+ {
+  "headword": "direct",
+  "pos": "a",
+  "meaningZh": "a. 直接的；坦白的\nvt. 指示；指挥；命令；导演",
+  "inflections": [
+   "directed",
+   "directing",
+   "directs"
+  ]
+ },
+ {
+  "headword": "direction",
+  "pos": "n",
+  "meaningZh": "n. 方向；指导；趋势",
+  "inflections": [
+   "directions"
+  ]
+ },
+ {
+  "headword": "director",
+  "pos": "n",
+  "meaningZh": "n. 主管；导演；董事",
+  "inflections": [
+   "directors"
+  ]
+ },
+ {
+  "headword": "directory",
+  "pos": "n",
+  "meaningZh": "n. 目录；工商名录；指南",
+  "inflections": [
+   "directories"
+  ]
+ },
+ {
+  "headword": "dirty",
+  "pos": "a",
+  "meaningZh": "a. 肮脏的；卑鄙的\nvt. 弄脏",
+  "inflections": [
+   "dirtiest",
+   "dirtier",
+   "dirtying",
+   "dirtied",
+   "dirties"
+  ]
+ },
+ {
+  "headword": "disability",
+  "pos": "n",
+  "meaningZh": "n. 无力；无能；残疾",
+  "inflections": [
+   "disabilities"
+  ]
+ },
+ {
+  "headword": "disabled",
+  "pos": "a",
+  "meaningZh": "a. 残废的；有缺陷的；失效的",
+  "inflections": [
+   "dp"
+  ]
+ },
+ {
+  "headword": "disappear",
+  "pos": "vi",
+  "meaningZh": "vi. 消失；不见",
+  "inflections": [
+   "disappeared",
+   "disappears",
+   "disappearing"
+  ]
+ },
+ {
+  "headword": "disappoint",
+  "pos": "vt",
+  "meaningZh": "vt. 使失望",
+  "inflections": [
+   "disappointed",
+   "disappoints",
+   "disappointing"
+  ]
+ },
+ {
+  "headword": "disappointed",
+  "pos": "a",
+  "meaningZh": "a. 失望的",
+  "inflections": [
+   "pd"
+  ]
+ },
+ {
+  "headword": "disaster",
+  "pos": "n",
+  "meaningZh": "n. 灾祸；不幸；彻底失败",
+  "inflections": [
+   "disasters"
+  ]
+ },
+ {
+  "headword": "discipline",
+  "pos": "n",
+  "meaningZh": "n. 训练；纪律\nvt. 训练；惩罚",
+  "inflections": [
+   "disciplines",
+   "disciplined",
+   "disciplining"
+  ]
+ },
+ {
+  "headword": "discount",
+  "pos": "n",
+  "meaningZh": "n. 折扣；贴现率\nvt. 打折扣",
+  "inflections": [
+   "discounts",
+   "discounted",
+   "discounting"
+  ]
+ },
+ {
+  "headword": "discover",
+  "pos": "vt",
+  "meaningZh": "vt. 发现；找到；暴露\nvi. 发现",
+  "inflections": [
+   "discovered",
+   "discovering",
+   "discovers"
+  ]
+ },
+ {
+  "headword": "discovery",
+  "pos": "n",
+  "meaningZh": "n. 发现；被发现的事物",
+  "inflections": [
+   "discoveries"
+  ]
+ },
+ {
+  "headword": "discrimination",
+  "pos": "n",
+  "meaningZh": "n. 差别；岐视；辨别力",
+  "inflections": [
+   "discriminations"
+  ]
+ },
+ {
+  "headword": "discuss",
+  "pos": "vt",
+  "meaningZh": "vt. 讨论；论述",
+  "inflections": [
+   "discussed",
+   "discussing",
+   "discusses"
+  ]
+ },
+ {
+  "headword": "discussion",
+  "pos": "n",
+  "meaningZh": "n. 讨论",
+  "inflections": [
+   "discussions"
+  ]
+ },
+ {
+  "headword": "disease",
+  "pos": "n",
+  "meaningZh": "n. 疾病；弊病",
+  "inflections": [
+   "diseases"
+  ]
+ },
+ {
+  "headword": "dish",
+  "pos": "n",
+  "meaningZh": "n. 盘子；碟；菜肴",
+  "inflections": [
+   "dishes",
+   "dishing",
+   "dished"
+  ]
+ },
+ {
+  "headword": "disc",
+  "pos": "n",
+  "meaningZh": "n. 圆盘；唱片\nvt. 灌唱片",
+  "inflections": [
+   "discs"
+  ]
+ },
+ {
+  "headword": "dismiss",
+  "pos": "vt",
+  "meaningZh": "vt. 解散；开除；解职\nvi. 解散",
+  "inflections": [
+   "dismissed",
+   "dismissing",
+   "dismisses"
+  ]
+ },
+ {
+  "headword": "display",
+  "pos": "n",
+  "meaningZh": "n. 显示；陈列；炫耀；显示器\nvt. 陈列；显示；表现；夸示",
+  "inflections": [
+   "displayed",
+   "displays",
+   "displaying"
+  ]
+ },
+ {
+  "headword": "distance",
+  "pos": "n",
+  "meaningZh": "n. 距离；远方；遥远",
+  "inflections": [
+   "distances",
+   "distancing",
+   "distanced"
+  ]
+ },
+ {
+  "headword": "distant",
+  "pos": "a",
+  "meaningZh": "a. 远的；疏远的",
+  "inflections": []
+ },
+ {
+  "headword": "distinct",
+  "pos": "a",
+  "meaningZh": "a. 清楚的；显著的；不同的",
+  "inflections": []
+ },
+ {
+  "headword": "distinguish",
+  "pos": "v",
+  "meaningZh": "v. 区别；辨别",
+  "inflections": [
+   "distinguished",
+   "distinguishes",
+   "distinguishing"
+  ]
+ },
+ {
+  "headword": "distribution",
+  "pos": "n",
+  "meaningZh": "n. 分配",
+  "inflections": [
+   "distributions"
+  ]
+ },
+ {
+  "headword": "district",
+  "pos": "n",
+  "meaningZh": "n. 区域；地方",
+  "inflections": [
+   "districts",
+   "districting",
+   "districted"
+  ]
+ },
+ {
+  "headword": "disturb",
+  "pos": "vt",
+  "meaningZh": "vt. 扰乱；妨碍；使不安",
+  "inflections": [
+   "disturbed",
+   "disturbing",
+   "disturbs"
+  ]
+ },
+ {
+  "headword": "dive",
+  "pos": "n",
+  "meaningZh": "n. 潜水；跳水\nvi. 跳水；俯冲；猛冲",
+  "inflections": [
+   "dived",
+   "diving",
+   "dives"
+  ]
+ },
+ {
+  "headword": "diverse",
+  "pos": "a",
+  "meaningZh": "a. 不同的；变化多的",
+  "inflections": []
+ },
+ {
+  "headword": "divide",
+  "pos": "vi",
+  "meaningZh": "vi. 分开；分配；分裂\nvt. 分；分开；分裂；除",
+  "inflections": [
+   "divided",
+   "dividing",
+   "divides"
+  ]
+ },
+ {
+  "headword": "division",
+  "pos": "n",
+  "meaningZh": "n. 分；分开；除法；部门(如部、处、系等)",
+  "inflections": [
+   "divisions"
+  ]
+ },
+ {
+  "headword": "dizzy",
+  "pos": "a",
+  "meaningZh": "a. 晕眩的；眼花缭乱的\nvt. 使晕眩",
+  "inflections": [
+   "dizzied",
+   "dizzier",
+   "dizzying",
+   "dizzies"
+  ]
+ },
+ {
+  "headword": "do",
+  "pos": "v",
+  "meaningZh": "v. 做；进行；完成",
+  "inflections": [
+   "doing",
+   "did",
+   "does",
+   "done"
+  ]
+ },
+ {
+  "headword": "doctor",
+  "pos": "n",
+  "meaningZh": "n. 医生；博士\nvt. 授以博士学位；诊断；修改",
+  "inflections": [
+   "doctors",
+   "doctoring",
+   "doctored"
+  ]
+ },
+ {
+  "headword": "document",
+  "pos": "n",
+  "meaningZh": "n. 文件；公文；文档\nvt. 证明；为...引证",
+  "inflections": [
+   "documents",
+   "documented",
+   "documenting"
+  ]
+ },
+ {
+  "headword": "dog",
+  "pos": "n",
+  "meaningZh": "n. 狗；坏蛋\nvt. 跟踪；尾随",
+  "inflections": [
+   "dogs",
+   "dogged",
+   "dogging"
+  ]
+ },
+ {
+  "headword": "doll",
+  "pos": "n",
+  "meaningZh": "n. 洋娃娃；无头脑的美丽女人",
+  "inflections": [
+   "dolls",
+   "dolled",
+   "dolling"
+  ]
+ },
+ {
+  "headword": "dollar",
+  "pos": "n",
+  "meaningZh": "n. 美元；元(加、澳等国货币单位)",
+  "inflections": [
+   "dollars"
+  ]
+ },
+ {
+  "headword": "dolphin",
+  "pos": "n",
+  "meaningZh": "n. 海豚",
+  "inflections": [
+   "dolphins"
+  ]
+ },
+ {
+  "headword": "domain",
+  "pos": "n",
+  "meaningZh": "n. 领域；领土；产业；范围",
+  "inflections": [
+   "domains"
+  ]
+ },
+ {
+  "headword": "domestic",
+  "pos": "a",
+  "meaningZh": "a. 家庭的；国内的；驯养的",
+  "inflections": [
+   "domestics"
+  ]
+ },
+ {
+  "headword": "dominate",
+  "pos": "v",
+  "meaningZh": "v. 支配；占优势",
+  "inflections": [
+   "dominated",
+   "dominates",
+   "dominating"
+  ]
+ },
+ {
+  "headword": "donate",
+  "pos": "v",
+  "meaningZh": "v. 捐赠",
+  "inflections": [
+   "donated",
+   "donating",
+   "donates"
+  ]
+ },
+ {
+  "headword": "door",
+  "pos": "n",
+  "meaningZh": "n. 门",
+  "inflections": [
+   "doors"
+  ]
+ },
+ {
+  "headword": "dormitory",
+  "pos": "n",
+  "meaningZh": "n. 宿舍",
+  "inflections": [
+   "dormitories"
+  ]
+ },
+ {
+  "headword": "double",
+  "pos": "n",
+  "meaningZh": "n. 两倍\na. 两倍的；双重的",
+  "inflections": [
+   "doubled",
+   "doubling",
+   "doubles"
+  ]
+ },
+ {
+  "headword": "doubt",
+  "pos": "n",
+  "meaningZh": "n. 怀疑；疑惑\nv. 怀疑；不信",
+  "inflections": [
+   "doubts",
+   "doubted",
+   "doubting"
+  ]
+ },
+ {
+  "headword": "down",
+  "pos": "a",
+  "meaningZh": "a. 向下的\nadv. 下；下去；降下",
+  "inflections": [
+   "downs",
+   "downing",
+   "downed"
+  ]
+ },
+ {
+  "headword": "download",
+  "pos": null,
+  "meaningZh": null,
+  "inflections": [
+   "downloaded",
+   "downloading",
+   "downloads"
+  ]
+ },
+ {
+  "headword": "downstairs",
+  "pos": "n",
+  "meaningZh": "n. 楼下\na. 楼下的",
+  "inflections": []
+ },
+ {
+  "headword": "downtown",
+  "pos": "n",
+  "meaningZh": "n. 市中心区\na. 市中心的",
+  "inflections": [
+   "downtowner"
+  ]
+ },
+ {
+  "headword": "dozen",
+  "pos": "n",
+  "meaningZh": "n. 打；十二个\na. 一打的",
+  "inflections": []
+ },
+ {
+  "headword": "draft",
+  "pos": "n",
+  "meaningZh": "n. 气流；草稿；汇票；草案\nvt. 起草；征兵",
+  "inflections": [
+   "drafted",
+   "drafting",
+   "drafts"
+  ]
+ },
+ {
+  "headword": "drag",
+  "pos": "n",
+  "meaningZh": "n. 拖；拖累\nv. 拖累；拖拉；沉重缓慢地走；拖动",
+  "inflections": [
+   "dragged",
+   "dragging",
+   "drags"
+  ]
+ },
+ {
+  "headword": "dragon",
+  "pos": "n",
+  "meaningZh": "n. 龙；凶暴的人",
+  "inflections": [
+   "dragons"
+  ]
+ },
+ {
+  "headword": "drama",
+  "pos": "n",
+  "meaningZh": "n. 戏剧；戏剧艺术",
+  "inflections": [
+   "dramas"
+  ]
+ },
+ {
+  "headword": "dramatic",
+  "pos": "a",
+  "meaningZh": "a. 戏剧性的；生动的",
+  "inflections": [
+   "dramatics"
+  ]
+ },
+ {
+  "headword": "draw",
+  "pos": "vi",
+  "meaningZh": "vi. 拉；拖；拔剑\nvt. 拖拉；挨近；领取；打成平局",
+  "inflections": [
+   "drawn",
+   "drew",
+   "drawing",
+   "draws"
+  ]
+ },
+ {
+  "headword": "drawer",
+  "pos": "n",
+  "meaningZh": "n. 抽屉；开票人",
+  "inflections": [
+   "drawers"
+  ]
+ },
+ {
+  "headword": "dream",
+  "pos": "n",
+  "meaningZh": "n. 梦；空想；愿望\nv. 做梦；想象；梦想",
+  "inflections": [
+   "dreams",
+   "dreaming",
+   "dreamed"
+  ]
+ },
+ {
+  "headword": "dress",
+  "pos": "n",
+  "meaningZh": "n. 服装；覆盖物\nvi. 穿着",
+  "inflections": [
+   "dressed",
+   "dresses",
+   "dressing"
+  ]
+ },
+ {
+  "headword": "drill",
+  "pos": "n",
+  "meaningZh": "n. 钻孔机；钻子；播种机；粗斜纹布\nv. 训练；钻孔",
+  "inflections": [
+   "drilling",
+   "drills",
+   "drilled"
+  ]
+ },
+ {
+  "headword": "drink",
+  "pos": "n",
+  "meaningZh": "n. 饮料；酒\nv. 喝；喝酒",
+  "inflections": [
+   "drinks",
+   "drinking",
+   "drank",
+   "drunk"
+  ]
+ },
+ {
+  "headword": "drive",
+  "pos": "n",
+  "meaningZh": "n. 驾车；快车道；推进力；驱动\nvt. 开车；驱使；推动；驾驶",
+  "inflections": [
+   "drove",
+   "driven",
+   "driving",
+   "drives"
+  ]
+ },
+ {
+  "headword": "driver",
+  "pos": "n",
+  "meaningZh": "n. 驾驶员；驱动器；驱动程序",
+  "inflections": [
+   "drivers"
+  ]
+ },
+ {
+  "headword": "drone",
+  "pos": "n",
+  "meaningZh": "n. 雄蜂；懒惰者；嗡嗡的声音；无人驾驶飞机(或船)\nvi. 嗡嗡作声；混日子",
+  "inflections": [
+   "droned",
+   "drones",
+   "droning"
+  ]
+ },
+ {
+  "headword": "drop",
+  "pos": "n",
+  "meaningZh": "n. 滴；微量；落下；空投\nvi. 放下；掉下；下降",
+  "inflections": [
+   "dropped",
+   "dropping",
+   "drops"
+  ]
+ },
+ {
+  "headword": "drought",
+  "pos": "n",
+  "meaningZh": "n. 干旱；缺乏",
+  "inflections": [
+   "droughts"
+  ]
+ },
+ {
+  "headword": "drown",
+  "pos": "vi",
+  "meaningZh": "vi. 淹死\nvt. 把...淹死；淹没",
+  "inflections": [
+   "drowned",
+   "drowning",
+   "drowns"
+  ]
+ },
+ {
+  "headword": "drug",
+  "pos": "n",
+  "meaningZh": "n. 药；麻药；麻醉药\nvi. 吸毒",
+  "inflections": [
+   "drugs",
+   "drugged",
+   "drugging"
+  ]
+ },
+ {
+  "headword": "dry",
+  "pos": "a",
+  "meaningZh": "a. 干的；无酒的；枯燥无味的；干燥的\nvt. 把...弄干",
+  "inflections": [
+   "dried",
+   "drying",
+   "dries",
+   "drier",
+   "driest"
+  ]
+ },
+ {
+  "headword": "duck",
+  "pos": "n",
+  "meaningZh": "n. 鸭子\nvi. 没入水中；闪避",
+  "inflections": [
+   "ducks",
+   "ducked",
+   "ducking"
+  ]
+ },
+ {
+  "headword": "due to",
+  "pos": null,
+  "meaningZh": "由于；应归于",
+  "inflections": []
+ },
+ {
+  "headword": "dumpling",
+  "pos": "n",
+  "meaningZh": "n. 面团布丁；团子",
+  "inflections": [
+   "dumplings"
+  ]
+ },
+ {
+  "headword": "duration",
+  "pos": "n",
+  "meaningZh": "n. 持续时间；持续",
+  "inflections": [
+   "durations"
+  ]
+ },
+ {
+  "headword": "during",
+  "pos": "prep",
+  "meaningZh": "prep. 在...的时候",
+  "inflections": []
+ },
+ {
+  "headword": "dust",
+  "pos": "n",
+  "meaningZh": "n. 灰尘；尘埃；粉末；花粉\nvt. 拂去灰尘；撒；弄成粉末",
+  "inflections": [
+   "dusting",
+   "dusted",
+   "dusts"
+  ]
+ },
+ {
+  "headword": "duty",
+  "pos": "n",
+  "meaningZh": "n. 责任；关税；职务；尊敬",
+  "inflections": [
+   "duties"
+  ]
+ },
+ {
+  "headword": "dynamic",
+  "pos": "a",
+  "meaningZh": "a. 动态的；有活力的；有力的；动力的\nn. 动力；动态",
+  "inflections": []
+ },
+ {
+  "headword": "dynasty",
+  "pos": "n",
+  "meaningZh": "n. 朝代；王朝",
+  "inflections": [
+   "dynasties"
+  ]
+ },
+ {
+  "headword": "each",
+  "pos": "a",
+  "meaningZh": "a. 每个；每一\nadv. 每个",
+  "inflections": []
+ },
+ {
+  "headword": "eager",
+  "pos": "a",
+  "meaningZh": "a. 热心的；渴望的；热望的",
+  "inflections": []
+ },
+ {
+  "headword": "eagle",
+  "pos": "n",
+  "meaningZh": "n. 鹰；鹰状标饰",
+  "inflections": [
+   "eagles",
+   "eagled",
+   "eagling"
+  ]
+ },
+ {
+  "headword": "ear",
+  "pos": "n",
+  "meaningZh": "n. 耳朵；倾听；听觉；穗\nvi. 抽穗",
+  "inflections": [
+   "ears"
+  ]
+ },
+ {
+  "headword": "early",
+  "pos": "a",
+  "meaningZh": "a. 早的；早熟的\nadv. 很早；初",
+  "inflections": [
+   "earlier",
+   "earliest"
+  ]
+ },
+ {
+  "headword": "earn",
+  "pos": "vt",
+  "meaningZh": "vt. 赚得；获得；博得",
+  "inflections": [
+   "earning",
+   "earned",
+   "earns"
+  ]
+ },
+ {
+  "headword": "earth",
+  "pos": "n",
+  "meaningZh": "n. 地球；泥土；世界；尘世\nvt. 埋入土中；赶入洞内",
+  "inflections": [
+   "earths",
+   "earthed",
+   "earthing"
+  ]
+ },
+ {
+  "headword": "earthquake",
+  "pos": "n",
+  "meaningZh": "n. 地震",
+  "inflections": [
+   "earthquakes"
+  ]
+ },
+ {
+  "headword": "ease",
+  "pos": "n",
+  "meaningZh": "n. 安乐；安逸；悠闲\nvt. 使安乐；使安心；减轻；放松",
+  "inflections": [
+   "eased",
+   "easing",
+   "eases"
+  ]
+ },
+ {
+  "headword": "east",
+  "pos": "n",
+  "meaningZh": "n. 东方；东\na. 东方的；向东的",
+  "inflections": []
+ },
+ {
+  "headword": "eastern",
+  "pos": "n",
+  "meaningZh": "n. 东方人；东正教徒\na. 东方的；向东的；自东的",
+  "inflections": []
+ },
+ {
+  "headword": "easy",
+  "pos": "a",
+  "meaningZh": "a. 容易的；缓缓的；舒适的；从容的\nadv. 容易地；慢慢地",
+  "inflections": [
+   "easier",
+   "easiest"
+  ]
+ },
+ {
+  "headword": "eat",
+  "pos": "v",
+  "meaningZh": "v. 吃；腐蚀",
+  "inflections": [
+   "eating",
+   "ate",
+   "eaten",
+   "eats"
+  ]
+ },
+ {
+  "headword": "ecology",
+  "pos": "n",
+  "meaningZh": "n. 生态学；社会生态学",
+  "inflections": [
+   "ecologies"
+  ]
+ },
+ {
+  "headword": "economic",
+  "pos": "a",
+  "meaningZh": "a. 经济上的；实用的；节省的",
+  "inflections": []
+ },
+ {
+  "headword": "economy",
+  "pos": "n",
+  "meaningZh": "n. 经济；理财；节约",
+  "inflections": [
+   "economies"
+  ]
+ },
+ {
+  "headword": "edge",
+  "pos": "n",
+  "meaningZh": "n. 边缘；尖锐；刀刃；优势\nvt. 使锐利；挤进；镶边",
+  "inflections": [
+   "edges",
+   "edged",
+   "edging"
+  ]
+ },
+ {
+  "headword": "editor",
+  "pos": "n",
+  "meaningZh": "n. 编者；编辑；主笔；编辑器",
+  "inflections": [
+   "editors"
+  ]
+ },
+ {
+  "headword": "education",
+  "pos": "n",
+  "meaningZh": "n. 教育；训练；教育学",
+  "inflections": []
+ },
+ {
+  "headword": "educator",
+  "pos": "n",
+  "meaningZh": "n. 教育家",
+  "inflections": [
+   "educators"
+  ]
+ },
+ {
+  "headword": "effect",
+  "pos": "n",
+  "meaningZh": "n. 结果；影响；效果；印象\nvt. 实行；引起；完成",
+  "inflections": [
+   "effects",
+   "effected",
+   "effecting"
+  ]
+ },
+ {
+  "headword": "efficient",
+  "pos": "a",
+  "meaningZh": "a. 有效率的；能干的",
+  "inflections": []
+ },
+ {
+  "headword": "effort",
+  "pos": "n",
+  "meaningZh": "n. 努力；成就",
+  "inflections": [
+   "efforts"
+  ]
+ },
+ {
+  "headword": "egg",
+  "pos": "n",
+  "meaningZh": "n. 蛋；卵\nvt. 挑唆；煽动；调蛋黄",
+  "inflections": [
+   "eggs",
+   "egged",
+   "egging"
+  ]
+ },
+ {
+  "headword": "either",
+  "pos": "a",
+  "meaningZh": "a. (两者之中)任一的；(两者之中)各一的\npron. (两者之中)任一",
+  "inflections": []
+ },
+ {
+  "headword": "elder",
+  "pos": "n",
+  "meaningZh": "n. 年长者；老人；前辈\na. 年长的；资深的",
+  "inflections": [
+   "r",
+   "elders"
+  ]
+ },
+ {
+  "headword": "elderly",
+  "pos": "a",
+  "meaningZh": "a. 过了中年的；稍老的",
+  "inflections": []
+ },
+ {
+  "headword": "election",
+  "pos": "n",
+  "meaningZh": "n. 选举；当选；选择权",
+  "inflections": [
+   "elections"
+  ]
+ },
+ {
+  "headword": "electric",
+  "pos": "a",
+  "meaningZh": "a. 电的；导电的；电动的",
+  "inflections": [
+   "electrics"
+  ]
+ },
+ {
+  "headword": "electricity",
+  "pos": "n",
+  "meaningZh": "n. 电；电流；电学；热情",
+  "inflections": []
+ },
+ {
+  "headword": "electronic",
+  "pos": "a",
+  "meaningZh": "a. 电子的",
+  "inflections": []
+ },
+ {
+  "headword": "elegant",
+  "pos": "a",
+  "meaningZh": "a. 优雅的；端庄的；高雅的",
+  "inflections": []
+ },
+ {
+  "headword": "element",
+  "pos": "n",
+  "meaningZh": "n. 元件；元素；要素",
+  "inflections": [
+   "elements"
+  ]
+ },
+ {
+  "headword": "elephant",
+  "pos": "n",
+  "meaningZh": "n. 象",
+  "inflections": [
+   "elephants"
+  ]
+ },
+ {
+  "headword": "elevator",
+  "pos": "n",
+  "meaningZh": "n. 电梯；升降机",
+  "inflections": [
+   "elevators"
+  ]
+ },
+ {
+  "headword": "eliminate",
+  "pos": "vt",
+  "meaningZh": "vt. 除去；排除；剔除；消除",
+  "inflections": [
+   "eliminated",
+   "eliminating",
+   "eliminates"
+  ]
+ },
+ {
+  "headword": "else",
+  "pos": "a",
+  "meaningZh": "a. 别的；其他的\nadv. 另外；否则；不然",
+  "inflections": []
+ },
+ {
+  "headword": "elsewhere",
+  "pos": "adv",
+  "meaningZh": "adv. 在别处",
+  "inflections": []
+ },
+ {
+  "headword": "email",
+  "pos": "n",
+  "meaningZh": "n. 电子信函",
+  "inflections": []
+ },
+ {
+  "headword": "embarrassed",
+  "pos": "a",
+  "meaningZh": "a. 尴尬的；窘迫的",
+  "inflections": [
+   "pd"
+  ]
+ },
+ {
+  "headword": "emerge",
+  "pos": "vi",
+  "meaningZh": "vi. 浮现；形成；出现；(事实)显露",
+  "inflections": [
+   "emerged",
+   "emerges",
+   "emerging"
+  ]
+ },
+ {
+  "headword": "emergency",
+  "pos": "n",
+  "meaningZh": "n. 紧急状况；紧急事件；紧急需要",
+  "inflections": [
+   "emergencies"
+  ]
+ },
+ {
+  "headword": "emotion",
+  "pos": "n",
+  "meaningZh": "n. 情绪；激动；强烈的情感",
+  "inflections": [
+   "emotions"
+  ]
+ },
+ {
+  "headword": "empathy",
+  "pos": "n",
+  "meaningZh": "n. 移情作用；共鸣",
+  "inflections": [
+   "empathies"
+  ]
+ },
+ {
+  "headword": "emperor",
+  "pos": "n",
+  "meaningZh": "n. 皇帝；君主",
+  "inflections": [
+   "emperors"
+  ]
+ },
+ {
+  "headword": "emphasis",
+  "pos": "n",
+  "meaningZh": "n. 强调；加强；重点；强语气",
+  "inflections": []
+ },
+ {
+  "headword": "employ",
+  "pos": "n",
+  "meaningZh": "n. 雇用\nvt. 雇用；使用；使从事于",
+  "inflections": [
+   "employed",
+   "employs",
+   "employing"
+  ]
+ },
+ {
+  "headword": "empty",
+  "pos": "a",
+  "meaningZh": "a. 空的；空虚的；空腹的；空洞的\nn. 空的东西；空车",
+  "inflections": [
+   "emptied",
+   "emptying",
+   "empties",
+   "emptier",
+   "emptiest"
+  ]
+ },
+ {
+  "headword": "enable",
+  "pos": "vt",
+  "meaningZh": "vt. 使能够",
+  "inflections": [
+   "enables",
+   "enabled",
+   "enabling"
+  ]
+ },
+ {
+  "headword": "encounter",
+  "pos": "n",
+  "meaningZh": "n. 相会；相遇；遭遇\nvt. 遇见；邂逅；会战",
+  "inflections": [
+   "encountered",
+   "encounters",
+   "encountering"
+  ]
+ },
+ {
+  "headword": "encourage",
+  "pos": "vt",
+  "meaningZh": "vt. 鼓励；支持；激励",
+  "inflections": [
+   "encouraged",
+   "encourages",
+   "encouraging"
+  ]
+ },
+ {
+  "headword": "end",
+  "pos": "n",
+  "meaningZh": "n. 结束；终点；目标；末端\nv. 结束；终结；终止",
+  "inflections": [
+   "ended",
+   "ends",
+   "ending"
+  ]
+ },
+ {
+  "headword": "endangered",
+  "pos": "a",
+  "meaningZh": "a. 有生命危险的；濒临灭绝的",
+  "inflections": [
+   "endanger",
+   "dp"
+  ]
+ },
+ {
+  "headword": "enemy",
+  "pos": "n",
+  "meaningZh": "n. 敌人；仇敌；敌军\na. 敌人的",
+  "inflections": [
+   "enemies"
+  ]
+ },
+ {
+  "headword": "energetic",
+  "pos": "a",
+  "meaningZh": "a. 精力充沛的；积极的",
+  "inflections": [
+   "energetics"
+  ]
+ },
+ {
+  "headword": "energy",
+  "pos": "n",
+  "meaningZh": "n. 精力；精神；活力；能量",
+  "inflections": [
+   "energies"
+  ]
+ },
+ {
+  "headword": "engage",
+  "pos": "vi",
+  "meaningZh": "vi. 答应；从事；交战\nvt. 使忙碌；雇佣；预定；使从事于",
+  "inflections": [
+   "engaged",
+   "engaging",
+   "engages"
+  ]
+ },
+ {
+  "headword": "engine",
+  "pos": "n",
+  "meaningZh": "n. 引擎；发动机；机车\nvt. 安装发动机于",
+  "inflections": [
+   "engines",
+   "engined"
+  ]
+ },
+ {
+  "headword": "engineer",
+  "pos": "n",
+  "meaningZh": "n. 工程师；工兵\nvt. 设计；监造；精明地处理；策划",
+  "inflections": [
+   "engineers",
+   "engineered",
+   "engineering"
+  ]
+ },
+ {
+  "headword": "English",
+  "pos": "n",
+  "meaningZh": "n. 英语\na. 英文的；英国人的",
+  "inflections": []
+ },
+ {
+  "headword": "enhance",
+  "pos": "vt",
+  "meaningZh": "vt. 提高；加强；增加",
+  "inflections": [
+   "enhanced",
+   "enhancing",
+   "enhances"
+  ]
+ },
+ {
+  "headword": "enjoy",
+  "pos": "vt",
+  "meaningZh": "vt. 享受；喜欢；欣赏",
+  "inflections": [
+   "enjoyed",
+   "enjoying",
+   "enjoys"
+  ]
+ },
+ {
+  "headword": "enormous",
+  "pos": "a",
+  "meaningZh": "a. 巨大的；庞大的",
+  "inflections": []
+ },
+ {
+  "headword": "enough",
+  "pos": "n",
+  "meaningZh": "n. 充足；够；很多\na. 充足的；足够",
+  "inflections": []
+ },
+ {
+  "headword": "ensure",
+  "pos": "vt",
+  "meaningZh": "vt. 确定；保证；担保；保护",
+  "inflections": [
+   "ensuring",
+   "ensures",
+   "ensured"
+  ]
+ },
+ {
+  "headword": "enter",
+  "pos": "vt",
+  "meaningZh": "vt. 进入；参加；开始；输入\nvi. 进去；参加",
+  "inflections": [
+   "entered",
+   "entering",
+   "enters"
+  ]
+ },
+ {
+  "headword": "enterprise",
+  "pos": "n",
+  "meaningZh": "n. 企业；事业心；进取心；干事业",
+  "inflections": [
+   "enterprises"
+  ]
+ },
+ {
+  "headword": "entertainment",
+  "pos": "n",
+  "meaningZh": "n. 娱乐；款待；娱乐表演",
+  "inflections": [
+   "entertainments"
+  ]
+ },
+ {
+  "headword": "enthusiastic",
+  "pos": "a",
+  "meaningZh": "a. 狂热的；热心的；热烈的",
+  "inflections": []
+ },
+ {
+  "headword": "entirely",
+  "pos": "adv",
+  "meaningZh": "adv. 完全；全然；一概",
+  "inflections": []
+ },
+ {
+  "headword": "entitle",
+  "pos": "vt",
+  "meaningZh": "vt. 给...权利；取名为；给予名称；叫做",
+  "inflections": [
+   "entitled",
+   "entitles",
+   "entitling"
+  ]
+ },
+ {
+  "headword": "entrance",
+  "pos": "n",
+  "meaningZh": "n. 入口；进入点；入场；入学\nvt. 使出神；使入迷",
+  "inflections": [
+   "entrances",
+   "entranced",
+   "entrancing"
+  ]
+ },
+ {
+  "headword": "entry",
+  "pos": "n",
+  "meaningZh": "n. 登录；条目；进入；入口",
+  "inflections": [
+   "entries"
+  ]
+ },
+ {
+  "headword": "envelope",
+  "pos": "n",
+  "meaningZh": "n. 信封；封套；封袋",
+  "inflections": [
+   "envelopes"
+  ]
+ },
+ {
+  "headword": "environment",
+  "pos": "n",
+  "meaningZh": "n. 环境；外界；围绕",
+  "inflections": [
+   "environments"
+  ]
+ },
+ {
+  "headword": "envy",
+  "pos": "n",
+  "meaningZh": "n. 羡慕；嫉妒\nvt. 羡慕；嫉妒",
+  "inflections": [
+   "envied",
+   "envying",
+   "envies"
+  ]
+ },
+ {
+  "headword": "episode",
+  "pos": "n",
+  "meaningZh": "n. 插曲；插话；有趣的事件；一段情节",
+  "inflections": [
+   "episodes"
+  ]
+ },
+ {
+  "headword": "equal",
+  "pos": "n",
+  "meaningZh": "n. 对手；匹敌；同辈\na. 相等的；平等的；胜任的；合适的",
+  "inflections": [
+   "equals",
+   "equalled",
+   "equalling"
+  ]
+ },
+ {
+  "headword": "equator",
+  "pos": "n",
+  "meaningZh": "n. 赤道",
+  "inflections": [
+   "equators"
+  ]
+ },
+ {
+  "headword": "equipment",
+  "pos": "n",
+  "meaningZh": "n. 装备；设备；才能",
+  "inflections": [
+   "equipments"
+  ]
+ },
+ {
+  "headword": "era",
+  "pos": "n",
+  "meaningZh": "n. 时代；纪元；时期",
+  "inflections": [
+   "eras"
+  ]
+ },
+ {
+  "headword": "eraser",
+  "pos": "n",
+  "meaningZh": "n. 擦子",
+  "inflections": [
+   "erasers"
+  ]
+ },
+ {
+  "headword": "error",
+  "pos": "n",
+  "meaningZh": "n. 错误；过失；失误；误差",
+  "inflections": [
+   "errors"
+  ]
+ },
+ {
+  "headword": "erupt",
+  "pos": "vi",
+  "meaningZh": "vi. 爆发\nvt. 喷出",
+  "inflections": [
+   "erupted",
+   "erupts",
+   "erupting"
+  ]
+ },
+ {
+  "headword": "escape",
+  "pos": "n",
+  "meaningZh": "n. 逃亡；避难设备；逃跑\nvi. 逃脱；避开；溜走",
+  "inflections": [
+   "escaped",
+   "escaping",
+   "escapes"
+  ]
+ },
+ {
+  "headword": "especially",
+  "pos": "adv",
+  "meaningZh": "adv. 尤其；特别；格外",
+  "inflections": []
+ },
+ {
+  "headword": "essay",
+  "pos": "n",
+  "meaningZh": "n. 随笔；短文；评论；企图\nvt. 试图",
+  "inflections": [
+   "essays",
+   "essayed",
+   "essaying"
+  ]
+ },
+ {
+  "headword": "essential",
+  "pos": "n",
+  "meaningZh": "n. 要素；要点；本质\na. 必要的；重要的；本质的",
+  "inflections": [
+   "essentials"
+  ]
+ },
+ {
+  "headword": "establish",
+  "pos": "vt",
+  "meaningZh": "vt. 建立；确立；制定\nvi. 移植生长",
+  "inflections": [
+   "established",
+   "establishing",
+   "establishes"
+  ]
+ },
+ {
+  "headword": "estate",
+  "pos": "n",
+  "meaningZh": "n. 不动产；(人生的)阶段；阶层；财产",
+  "inflections": [
+   "estates"
+  ]
+ },
+ {
+  "headword": "estimate",
+  "pos": "n",
+  "meaningZh": "n. 估计；判断\nvt. 估计；评价；判断",
+  "inflections": [
+   "estimated",
+   "estimates",
+   "estimating"
+  ]
+ },
+ {
+  "headword": "ethical",
+  "pos": "a",
+  "meaningZh": "a. 伦理的；民族的；民族特有的",
+  "inflections": []
+ },
+ {
+  "headword": "ethnic",
+  "pos": "a",
+  "meaningZh": "a. 人种的；种族的",
+  "inflections": []
+ },
+ {
+  "headword": "Europe",
+  "pos": "n",
+  "meaningZh": "n. 欧洲",
+  "inflections": []
+ },
+ {
+  "headword": "evaluate",
+  "pos": "vt",
+  "meaningZh": "vt. 评估；评价；赋值",
+  "inflections": [
+   "evaluated",
+   "evaluating",
+   "evaluates"
+  ]
+ },
+ {
+  "headword": "eve",
+  "pos": "n",
+  "meaningZh": "n. 前夕；前夜",
+  "inflections": [
+   "eves"
+  ]
+ },
+ {
+  "headword": "even",
+  "pos": "a",
+  "meaningZh": "a. 平坦的；相等的；连贯的；均等的\nvt. 使平坦；使相等",
+  "inflections": [
+   "evening",
+   "evened",
+   "evens"
+  ]
+ },
+ {
+  "headword": "evening",
+  "pos": "n",
+  "meaningZh": "n. 傍晚；晚间；末期",
+  "inflections": [
+   "i",
+   "even",
+   "evenings"
+  ]
+ },
+ {
+  "headword": "event",
+  "pos": "n",
+  "meaningZh": "n. 事件；结果；事情的进程；竞赛项目",
+  "inflections": [
+   "events"
+  ]
+ },
+ {
+  "headword": "eventually",
+  "pos": "adv",
+  "meaningZh": "adv. 最后；终于",
+  "inflections": []
+ },
+ {
+  "headword": "ever",
+  "pos": "adv",
+  "meaningZh": "adv. 曾经；究竟；永远",
+  "inflections": []
+ },
+ {
+  "headword": "every",
+  "pos": "a",
+  "meaningZh": "a. 每一；所有的",
+  "inflections": []
+ },
+ {
+  "headword": "everybody",
+  "pos": "pron",
+  "meaningZh": "pron. 每个人；人人",
+  "inflections": []
+ },
+ {
+  "headword": "everyday",
+  "pos": "a",
+  "meaningZh": "a. 每天的；日常的；平常的",
+  "inflections": []
+ },
+ {
+  "headword": "everything",
+  "pos": "pron",
+  "meaningZh": "pron. 每件事物；所有事物",
+  "inflections": []
+ },
+ {
+  "headword": "everywhere",
+  "pos": "adv",
+  "meaningZh": "adv. 各处；到处",
+  "inflections": []
+ },
+ {
+  "headword": "evidence",
+  "pos": "n",
+  "meaningZh": "n. 根据；证据；迹象",
+  "inflections": [
+   "evidenced",
+   "evidences",
+   "evidencing"
+  ]
+ },
+ {
+  "headword": "evolve",
+  "pos": "vi",
+  "meaningZh": "vi. 进展；进化；展开\nvt. 使发展；使推断出；使进化",
+  "inflections": [
+   "evolved",
+   "evolving",
+   "evolves"
+  ]
+ },
+ {
+  "headword": "exactly",
+  "pos": "adv",
+  "meaningZh": "adv. 确切地；精确地；恰好；完全地",
+  "inflections": []
+ },
+ {
+  "headword": "exam",
+  "pos": "n",
+  "meaningZh": "n. 考试；测验",
+  "inflections": [
+   "exams"
+  ]
+ },
+ {
+  "headword": "examine",
+  "pos": "v",
+  "meaningZh": "v. 检查；调查；考试",
+  "inflections": [
+   "examined",
+   "examining",
+   "examines"
+  ]
+ },
+ {
+  "headword": "example",
+  "pos": "n",
+  "meaningZh": "n. 例子；样本；实例",
+  "inflections": [
+   "examples"
+  ]
+ },
+ {
+  "headword": "exceed",
+  "pos": "vt",
+  "meaningZh": "vt. 超过；超越；胜过\nvi. 超过其他",
+  "inflections": [
+   "exceeds",
+   "exceeding",
+   "exceeded"
+  ]
+ },
+ {
+  "headword": "excellent",
+  "pos": "a",
+  "meaningZh": "a. 优良的；杰出的；出色的",
+  "inflections": []
+ },
+ {
+  "headword": "except",
+  "pos": "vt",
+  "meaningZh": "vt. 除；除外\nvi. 反对",
+  "inflections": [
+   "excepting",
+   "excepted",
+   "excepts"
+  ]
+ },
+ {
+  "headword": "exceptional",
+  "pos": "a",
+  "meaningZh": "a. 例外的；异常的；特别的",
+  "inflections": [
+   "exceptionals"
+  ]
+ },
+ {
+  "headword": "exchange",
+  "pos": "n",
+  "meaningZh": "n. 交换；(电话)交换局；交换机；汇兑\nv. 交换；交易；兑换",
+  "inflections": [
+   "exchanges",
+   "exchanged",
+   "exchanging"
+  ]
+ },
+ {
+  "headword": "excited",
+  "pos": "a",
+  "meaningZh": "a. 兴奋的；已励磁的；已激发的；激昂的",
+  "inflections": [
+   "dp"
+  ]
+ },
+ {
+  "headword": "exciting",
+  "pos": "a",
+  "meaningZh": "a. 令人兴奋的；刺激的",
+  "inflections": [
+   "i"
+  ]
+ },
+ {
+  "headword": "excuse",
+  "pos": "vt",
+  "meaningZh": "vt. 原谅；申辩；做为...的托辞\nn. 致歉；理由；饶恕；借口",
+  "inflections": [
+   "excuses",
+   "excused",
+   "excusing"
+  ]
+ },
+ {
+  "headword": "exercise",
+  "pos": "n",
+  "meaningZh": "n. 行使；执行；运动；练习\nvt. 运用；练习；运动",
+  "inflections": [
+   "exercised",
+   "exercises",
+   "exercising"
+  ]
+ },
+ {
+  "headword": "exhaust",
+  "pos": "n",
+  "meaningZh": "n. 排气；排气装置；废气\nvt. 抽完；用尽；耗尽；使精疲力尽",
+  "inflections": [
+   "exhausted",
+   "exhausting",
+   "exhausts"
+  ]
+ },
+ {
+  "headword": "exhibition",
+  "pos": "n",
+  "meaningZh": "n. 表现；展览会；展览品",
+  "inflections": [
+   "exhibitions"
+  ]
+ },
+ {
+  "headword": "exist",
+  "pos": "vi",
+  "meaningZh": "vi. 存在；生存；发生",
+  "inflections": [
+   "exists",
+   "existed",
+   "existing"
+  ]
+ },
+ {
+  "headword": "exit",
+  "pos": "n",
+  "meaningZh": "n. 出口；退场；离去；去世\nvi. 退出；脱离；去世",
+  "inflections": [
+   "exits",
+   "exiting",
+   "exited"
+  ]
+ },
+ {
+  "headword": "expand",
+  "pos": "vt",
+  "meaningZh": "vt. 使膨胀；详述；扩张\nvi. 张开；发展",
+  "inflections": [
+   "expanded",
+   "expanding",
+   "expands"
+  ]
+ },
+ {
+  "headword": "expansion",
+  "pos": "n",
+  "meaningZh": "n. 扩充；开展；膨胀",
+  "inflections": [
+   "expansions"
+  ]
+ },
+ {
+  "headword": "expect",
+  "pos": "vt",
+  "meaningZh": "vt. 预期；盼望；期待",
+  "inflections": [
+   "expected",
+   "expecting",
+   "expects"
+  ]
+ },
+ {
+  "headword": "expectation",
+  "pos": "n",
+  "meaningZh": "n. 期待；指望；展望",
+  "inflections": [
+   "expectations"
+  ]
+ },
+ {
+  "headword": "expense",
+  "pos": "n",
+  "meaningZh": "n. 费用；代价；开支；损失",
+  "inflections": [
+   "expenses"
+  ]
+ },
+ {
+  "headword": "expensive",
+  "pos": "a",
+  "meaningZh": "a. 贵的；奢华的；费用浩大的；乱化钱的",
+  "inflections": []
+ },
+ {
+  "headword": "experience",
+  "pos": "n",
+  "meaningZh": "n. 经历；经验；体验\nvt. 经历；经验；体验",
+  "inflections": [
+   "experiences",
+   "experienced",
+   "experiencing"
+  ]
+ },
+ {
+  "headword": "experiment",
+  "pos": "n",
+  "meaningZh": "n. 实验；试验；实验仪器\nvi. 实验；尝试",
+  "inflections": [
+   "experiments",
+   "experimenting",
+   "experimented"
+  ]
+ },
+ {
+  "headword": "expert",
+  "pos": "n",
+  "meaningZh": "n. 专家；行家\na. 老练的；内行的；专门的",
+  "inflections": [
+   "experts"
+  ]
+ },
+ {
+  "headword": "explain",
+  "pos": "v",
+  "meaningZh": "v. 解释；说明",
+  "inflections": [
+   "explained",
+   "explains",
+   "explaining"
+  ]
+ },
+ {
+  "headword": "explode",
+  "pos": "vi",
+  "meaningZh": "vi. 爆炸；爆发；激增\nvt. 使爆炸",
+  "inflections": [
+   "exploded",
+   "exploding",
+   "explodes"
+  ]
+ },
+ {
+  "headword": "explore",
+  "pos": "v",
+  "meaningZh": "v. 探险；探测；探究",
+  "inflections": [
+   "exploring",
+   "explored",
+   "explores"
+  ]
+ },
+ {
+  "headword": "export",
+  "pos": "n",
+  "meaningZh": "n. 输出品；输出\nvt. 输出；出口",
+  "inflections": [
+   "exports",
+   "exported",
+   "exporting"
+  ]
+ },
+ {
+  "headword": "expose",
+  "pos": "vt",
+  "meaningZh": "vt. 使暴露；使曝光；揭穿；陈列",
+  "inflections": [
+   "exposed",
+   "exposing",
+   "exposes"
+  ]
+ },
+ {
+  "headword": "exposure",
+  "pos": "n",
+  "meaningZh": "n. 暴露；揭发；揭露",
+  "inflections": [
+   "exposures"
+  ]
+ },
+ {
+  "headword": "express",
+  "pos": "n",
+  "meaningZh": "n. 快车；快递；专使\na. 明确的；丝毫不差的；专门的；快的",
+  "inflections": [
+   "expressed",
+   "expressing",
+   "expresses"
+  ]
+ },
+ {
+  "headword": "extend",
+  "pos": "v",
+  "meaningZh": "v. 扩充；延伸；伸展；扩大",
+  "inflections": [
+   "extended",
+   "extending",
+   "extends"
+  ]
+ }
+]

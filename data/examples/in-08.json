@@ -1,0 +1,2202 @@
+[
+ {
+  "headword": "nearby",
+  "pos": "a",
+  "meaningZh": "a. 附近的；近旁的\nadv. 在附近；近旁地",
+  "inflections": []
+ },
+ {
+  "headword": "nearly",
+  "pos": "adv",
+  "meaningZh": "adv. 几乎；密切地",
+  "inflections": []
+ },
+ {
+  "headword": "neat",
+  "pos": "a",
+  "meaningZh": "a. 整洁的；巧妙的；匀称的；简洁的\nn. 牛",
+  "inflections": [
+   "neater",
+   "neatest"
+  ]
+ },
+ {
+  "headword": "necessary",
+  "pos": "a",
+  "meaningZh": "a. 必要的；必然的；必需的",
+  "inflections": [
+   "necessaries"
+  ]
+ },
+ {
+  "headword": "neck",
+  "pos": "n",
+  "meaningZh": "n. 脖子；衣领；颈\nvi. 拥抱；拥吻；收缩",
+  "inflections": [
+   "necks",
+   "necking",
+   "necked"
+  ]
+ },
+ {
+  "headword": "need",
+  "pos": "n",
+  "meaningZh": "n. 需要；必须；缺乏\nvt. 需要；必需",
+  "inflections": [
+   "needs",
+   "needed",
+   "needing"
+  ]
+ },
+ {
+  "headword": "needle",
+  "pos": "n",
+  "meaningZh": "n. 针；尖\nvt. 用针缝",
+  "inflections": [
+   "needles",
+   "needling",
+   "needled"
+  ]
+ },
+ {
+  "headword": "negative",
+  "pos": "n",
+  "meaningZh": "n. 否定；否定语；负数；底片\na. 否定的；消极的；负的；阴性的",
+  "inflections": [
+   "negatives",
+   "negatived",
+   "negativing"
+  ]
+ },
+ {
+  "headword": "negotiate",
+  "pos": "vi",
+  "meaningZh": "vi. 商议；谈判；交涉\nvt. 谈妥；转让；处理",
+  "inflections": [
+   "negotiating",
+   "negotiated",
+   "negotiates"
+  ]
+ },
+ {
+  "headword": "neighbour",
+  "pos": "n",
+  "meaningZh": "n. 邻居；邻接的东西；邻国；邻座\na. 邻接的；邻近的",
+  "inflections": [
+   "neighbours",
+   "neighbouring",
+   "neighboured"
+  ]
+ },
+ {
+  "headword": "neighbourhood",
+  "pos": "n",
+  "meaningZh": "n. 邻接；周围；附近一带；邻近",
+  "inflections": [
+   "neighbourhoods"
+  ]
+ },
+ {
+  "headword": "neither",
+  "pos": "adv",
+  "meaningZh": "adv. 皆不；两个都不\na. (两者)都不的",
+  "inflections": []
+ },
+ {
+  "headword": "nephew",
+  "pos": "n",
+  "meaningZh": "n. 侄子；外甥",
+  "inflections": [
+   "nephews"
+  ]
+ },
+ {
+  "headword": "nervous",
+  "pos": "a",
+  "meaningZh": "a. 神经紧张的；不安的；神经的",
+  "inflections": []
+ },
+ {
+  "headword": "nest",
+  "pos": "n",
+  "meaningZh": "n. 巢；窝；休息所；隐匿处\nvi. 筑巢；找鸟巢",
+  "inflections": [
+   "nests",
+   "nesting",
+   "nested"
+  ]
+ },
+ {
+  "headword": "net",
+  "pos": "n",
+  "meaningZh": "n. 网；网状物；罗网；净利\na. 净的；最终的",
+  "inflections": [
+   "nets",
+   "netted",
+   "netting"
+  ]
+ },
+ {
+  "headword": "network",
+  "pos": "n",
+  "meaningZh": "n. 网络；广播网；网状物",
+  "inflections": [
+   "networks",
+   "networking",
+   "networked"
+  ]
+ },
+ {
+  "headword": "neutral",
+  "pos": "n",
+  "meaningZh": "n. 中立者；中立国；非彩色；空档\na. 中立的；中性的；无色的",
+  "inflections": [
+   "neutrals"
+  ]
+ },
+ {
+  "headword": "never",
+  "pos": "adv",
+  "meaningZh": "adv. 从不；决不；不曾",
+  "inflections": []
+ },
+ {
+  "headword": "nevertheless",
+  "pos": "adv",
+  "meaningZh": "adv. 然而；虽然如此\nconj. 然而",
+  "inflections": []
+ },
+ {
+  "headword": "new",
+  "pos": "a",
+  "meaningZh": "a. 新的；陌生的；最近的；不熟悉的",
+  "inflections": [
+   "newer",
+   "newest"
+  ]
+ },
+ {
+  "headword": "news",
+  "pos": "n",
+  "meaningZh": "n. 新闻；消息；报导",
+  "inflections": []
+ },
+ {
+  "headword": "newspaper",
+  "pos": "n",
+  "meaningZh": "n. 报纸",
+  "inflections": [
+   "newspapers"
+  ]
+ },
+ {
+  "headword": "next",
+  "pos": "n",
+  "meaningZh": "n. 下一个\na. 下一个的；其次的；贴近的",
+  "inflections": []
+ },
+ {
+  "headword": "nice",
+  "pos": "a",
+  "meaningZh": "a. 美好的；和蔼的；正派的；做得好的",
+  "inflections": [
+   "nicer",
+   "nicest"
+  ]
+ },
+ {
+  "headword": "niece",
+  "pos": "n",
+  "meaningZh": "n. 侄女；甥女",
+  "inflections": [
+   "nieces"
+  ]
+ },
+ {
+  "headword": "night",
+  "pos": "n",
+  "meaningZh": "n. 夜；夜晚；晚上；黑暗",
+  "inflections": [
+   "nights"
+  ]
+ },
+ {
+  "headword": "no",
+  "pos": "n",
+  "meaningZh": "n. 不；拒绝；否决票\na. 没有；不是；绝非",
+  "inflections": []
+ },
+ {
+  "headword": "noble",
+  "pos": "n",
+  "meaningZh": "n. 贵族\na. 高贵的；高尚的；贵族的；辉煌的",
+  "inflections": [
+   "nobles"
+  ]
+ },
+ {
+  "headword": "nobody",
+  "pos": "n",
+  "meaningZh": "n. 小人物；无名小卒\npron. 无人；没有人",
+  "inflections": [
+   "nobodies"
+  ]
+ },
+ {
+  "headword": "nod",
+  "pos": "n",
+  "meaningZh": "n. 点头；打盹；晃动\nvi. 点头；打盹",
+  "inflections": [
+   "nodded",
+   "nodding",
+   "nods"
+  ]
+ },
+ {
+  "headword": "noise",
+  "pos": "n",
+  "meaningZh": "n. 噪音；杂音；响声；喧闹\nvt. 谣传",
+  "inflections": [
+   "noises",
+   "noising",
+   "noised"
+  ]
+ },
+ {
+  "headword": "noisy",
+  "pos": "a",
+  "meaningZh": "a. 嘈杂的；喧闹的",
+  "inflections": [
+   "noisier",
+   "noisiest"
+  ]
+ },
+ {
+  "headword": "none",
+  "pos": "adv",
+  "meaningZh": "adv. 一点也不；毫不\npron. 没有人；无一物；并无一个",
+  "inflections": []
+ },
+ {
+  "headword": "noodle",
+  "pos": "n",
+  "meaningZh": "n. 面条；笨蛋",
+  "inflections": [
+   "noodles",
+   "noodling",
+   "noodled"
+  ]
+ },
+ {
+  "headword": "noon",
+  "pos": "n",
+  "meaningZh": "n. 正午；中午；全盛期",
+  "inflections": [
+   "noons"
+  ]
+ },
+ {
+  "headword": "nor",
+  "pos": "conj",
+  "meaningZh": "conj. 也不；也没有",
+  "inflections": []
+ },
+ {
+  "headword": "normal",
+  "pos": "n",
+  "meaningZh": "n. 常态；标准；正常；普通\na. 正常的；正规的；标准的；师范的",
+  "inflections": [
+   "normals"
+  ]
+ },
+ {
+  "headword": "north",
+  "pos": "n",
+  "meaningZh": "n. 北方；北\na. 北的；北方的",
+  "inflections": []
+ },
+ {
+  "headword": "northern",
+  "pos": "n",
+  "meaningZh": "n. 北方人\na. 北方的；向北的；自北方来的",
+  "inflections": []
+ },
+ {
+  "headword": "nose",
+  "pos": "n",
+  "meaningZh": "n. 鼻子；突出部分；嗅觉\nvt. 嗅到；探出；用鼻子触",
+  "inflections": [
+   "noses",
+   "nosing",
+   "nosed"
+  ]
+ },
+ {
+  "headword": "not",
+  "pos": "adv",
+  "meaningZh": "adv. 不；非；未",
+  "inflections": []
+ },
+ {
+  "headword": "note",
+  "pos": "n",
+  "meaningZh": "n. 笔记；记录；注解；票据\nvt. 记录；注解；注意",
+  "inflections": [
+   "notes",
+   "noted",
+   "noting"
+  ]
+ },
+ {
+  "headword": "notebook",
+  "pos": "n",
+  "meaningZh": "n. 笔记本；手册；期票簿",
+  "inflections": [
+   "notebooks"
+  ]
+ },
+ {
+  "headword": "nothing",
+  "pos": "n",
+  "meaningZh": "n. 无；不关紧要之事；零\nadv. 毫不；决不",
+  "inflections": []
+ },
+ {
+  "headword": "notice",
+  "pos": "n",
+  "meaningZh": "n. 注意；布告；通知；预告\nvt. 注意；通知；评论；提及",
+  "inflections": [
+   "noticed",
+   "noticing",
+   "notices"
+  ]
+ },
+ {
+  "headword": "novel",
+  "pos": "n",
+  "meaningZh": "n. 小说；长篇故事\na. 新奇的；异常的",
+  "inflections": [
+   "novels"
+  ]
+ },
+ {
+  "headword": "novelist",
+  "pos": "n",
+  "meaningZh": "n. 小说家",
+  "inflections": [
+   "novelists"
+  ]
+ },
+ {
+  "headword": "now",
+  "pos": "adv",
+  "meaningZh": "adv. 现在；刚才；目前\nn. 现在",
+  "inflections": []
+ },
+ {
+  "headword": "nowadays",
+  "pos": "n",
+  "meaningZh": "n. 现在；现时；当今\nadv. 时下；现今",
+  "inflections": []
+ },
+ {
+  "headword": "nowhere",
+  "pos": "adv",
+  "meaningZh": "adv. 无处；到处都无",
+  "inflections": []
+ },
+ {
+  "headword": "nuclear",
+  "pos": "a",
+  "meaningZh": "a. 核子的；原子能的；核的；中心的",
+  "inflections": []
+ },
+ {
+  "headword": "number",
+  "pos": "n",
+  "meaningZh": "n. 数；数字；数目；号码\nvt. 数；计算；共计",
+  "inflections": [
+   "numbers",
+   "numbered",
+   "numbering",
+   "numb",
+   "r",
+   "numbs"
+  ]
+ },
+ {
+  "headword": "numerous",
+  "pos": "a",
+  "meaningZh": "a. 很多的；数目众多的；多数的",
+  "inflections": []
+ },
+ {
+  "headword": "nurse",
+  "pos": "n",
+  "meaningZh": "n. 护士；保姆；奶妈\nvt. 看护；照顾；培养",
+  "inflections": [
+   "nurses",
+   "nursing",
+   "nursed"
+  ]
+ },
+ {
+  "headword": "nut",
+  "pos": "n",
+  "meaningZh": "n. 坚果；核心；螺帽",
+  "inflections": [
+   "nuts",
+   "nutting",
+   "nutted"
+  ]
+ },
+ {
+  "headword": "nutrition",
+  "pos": "n",
+  "meaningZh": "n. 营养；营养学",
+  "inflections": []
+ },
+ {
+  "headword": "obey",
+  "pos": "vt",
+  "meaningZh": "vt. 服从；遵从；顺从\nvi. 服从",
+  "inflections": [
+   "obeyed",
+   "obeying",
+   "obeys"
+  ]
+ },
+ {
+  "headword": "object",
+  "pos": "n",
+  "meaningZh": "n. 物体；目标；目的；对象\nvi. 反对；抱反感",
+  "inflections": [
+   "objects",
+   "objected",
+   "objecting"
+  ]
+ },
+ {
+  "headword": "objective",
+  "pos": "n",
+  "meaningZh": "n. 目的；目标；宗旨；宾格\na. 客观的；如实的；无偏见的；宾格的",
+  "inflections": [
+   "objectives"
+  ]
+ },
+ {
+  "headword": "observe",
+  "pos": "vt",
+  "meaningZh": "vt. 觉察到；遵守；注意到；庆祝\nvi. 注意；评论",
+  "inflections": [
+   "observed",
+   "observing",
+   "observes"
+  ]
+ },
+ {
+  "headword": "obstacle",
+  "pos": "n",
+  "meaningZh": "n. 障碍；妨害物；阻碍",
+  "inflections": [
+   "obstacles"
+  ]
+ },
+ {
+  "headword": "obtain",
+  "pos": "vt",
+  "meaningZh": "vt. 获得；达到\nvi. 流行；得到公认",
+  "inflections": [
+   "obtained",
+   "obtaining",
+   "obtains"
+  ]
+ },
+ {
+  "headword": "obviously",
+  "pos": "adv",
+  "meaningZh": "adv. 显而易见地；明显地",
+  "inflections": []
+ },
+ {
+  "headword": "occasion",
+  "pos": "n",
+  "meaningZh": "n. 场合；时机；机会；诱因\nvt. 惹起；引起",
+  "inflections": [
+   "occasions",
+   "occasioned",
+   "occasioning"
+  ]
+ },
+ {
+  "headword": "occupation",
+  "pos": "n",
+  "meaningZh": "n. 职业；占有；占有期；占领",
+  "inflections": [
+   "occupations"
+  ]
+ },
+ {
+  "headword": "occupy",
+  "pos": "vt",
+  "meaningZh": "vt. 占领；占(时间、空间等)；住进；担任",
+  "inflections": [
+   "occupied",
+   "occupies",
+   "occupying"
+  ]
+ },
+ {
+  "headword": "occur",
+  "pos": "vi",
+  "meaningZh": "vi. 发生；被想到；存在",
+  "inflections": [
+   "occurs",
+   "occurred",
+   "occurring"
+  ]
+ },
+ {
+  "headword": "ocean",
+  "pos": "n",
+  "meaningZh": "n. 海洋；广阔；许多；一大片",
+  "inflections": [
+   "oceans"
+  ]
+ },
+ {
+  "headword": "o'clock",
+  "pos": "n",
+  "meaningZh": "n. ...点钟；钟头",
+  "inflections": []
+ },
+ {
+  "headword": "odd",
+  "pos": "a",
+  "meaningZh": "a. 奇数的；古怪的；剩余的；零散的\nn. 奇特的事物；怪人",
+  "inflections": []
+ },
+ {
+  "headword": "of",
+  "pos": "prep",
+  "meaningZh": "prep. 的；属于",
+  "inflections": []
+ },
+ {
+  "headword": "off",
+  "pos": "a",
+  "meaningZh": "a. 关着的；不再生效的；处于...境况的；休假的\nadv. 走开；...掉；...下；休息",
+  "inflections": [
+   "offing",
+   "offed",
+   "offs"
+  ]
+ },
+ {
+  "headword": "offend",
+  "pos": "v",
+  "meaningZh": "v. 犯罪；冒犯；违反；进攻",
+  "inflections": [
+   "offended",
+   "offends",
+   "offending"
+  ]
+ },
+ {
+  "headword": "offer",
+  "pos": "n",
+  "meaningZh": "n. 给予(物)；出价；提议；意图\nvt. 提供；出价；奉献；试图",
+  "inflections": [
+   "offered",
+   "offers",
+   "offering"
+  ]
+ },
+ {
+  "headword": "office",
+  "pos": "n",
+  "meaningZh": "n. 办公室；部；公职；职责",
+  "inflections": [
+   "offices"
+  ]
+ },
+ {
+  "headword": "officer",
+  "pos": "n",
+  "meaningZh": "n. 军官；主管；官员；公务员\nvt. 指挥",
+  "inflections": [
+   "officers",
+   "officering",
+   "officered"
+  ]
+ },
+ {
+  "headword": "official",
+  "pos": "n",
+  "meaningZh": "n. 官员；公务员；职员\na. 公务的；官方的；正式的",
+  "inflections": [
+   "officials"
+  ]
+ },
+ {
+  "headword": "often",
+  "pos": "adv",
+  "meaningZh": "adv. 时常；常常",
+  "inflections": []
+ },
+ {
+  "headword": "oil",
+  "pos": "n",
+  "meaningZh": "n. 油；石油；油画颜料\nvt. 涂油于；使融化成油状；加油于",
+  "inflections": [
+   "oils",
+   "oiled",
+   "oiling"
+  ]
+ },
+ {
+  "headword": "OK",
+  "pos": "a",
+  "meaningZh": "a. 好；不错；可以\nadv. 好；不错；可以",
+  "inflections": []
+ },
+ {
+  "headword": "old",
+  "pos": "n",
+  "meaningZh": "n. 以前；往昔\na. 老的；旧的；古老的；年长的",
+  "inflections": [
+   "older",
+   "oldest",
+   "olds"
+  ]
+ },
+ {
+  "headword": "Olympic",
+  "pos": "a",
+  "meaningZh": "a. 奥林匹亚的；奥林匹斯山的；强有力的；巨大的",
+  "inflections": [
+   "olympics"
+  ]
+ },
+ {
+  "headword": "on",
+  "pos": "prep",
+  "meaningZh": "prep. 在...之上\nadv. ...上去",
+  "inflections": []
+ },
+ {
+  "headword": "once",
+  "pos": "adv",
+  "meaningZh": "adv. 一次；曾经；一旦\nconj. 一旦；一经",
+  "inflections": []
+ },
+ {
+  "headword": "onion",
+  "pos": "n",
+  "meaningZh": "n. 洋葱\nvt. 因洋葱使掉泪",
+  "inflections": [
+   "onions"
+  ]
+ },
+ {
+  "headword": "online",
+  "pos": null,
+  "meaningZh": null,
+  "inflections": []
+ },
+ {
+  "headword": "only",
+  "pos": "a",
+  "meaningZh": "a. 唯一的；仅有的；最佳的\nadv. 只有；仅仅；只能",
+  "inflections": []
+ },
+ {
+  "headword": "onto",
+  "pos": "prep",
+  "meaningZh": "prep. 在...之上",
+  "inflections": [
+   "ontos"
+  ]
+ },
+ {
+  "headword": "open",
+  "pos": "n",
+  "meaningZh": "n. 公开；户外；空旷\na. 开着的；开放的；开阔的；营业着的",
+  "inflections": [
+   "opened",
+   "opening",
+   "opens"
+  ]
+ },
+ {
+  "headword": "opera",
+  "pos": "n",
+  "meaningZh": "n. 歌剧",
+  "inflections": [
+   "operas"
+  ]
+ },
+ {
+  "headword": "operate",
+  "pos": "v",
+  "meaningZh": "v. 操作；运转；动手术；活动",
+  "inflections": [
+   "operating",
+   "operated",
+   "operates"
+  ]
+ },
+ {
+  "headword": "operation",
+  "pos": "n",
+  "meaningZh": "n. 操作；动作；手术；运算",
+  "inflections": [
+   "operations"
+  ]
+ },
+ {
+  "headword": "operator",
+  "pos": "n",
+  "meaningZh": "n. 操作员；行家；经纪人；算子",
+  "inflections": [
+   "operators"
+  ]
+ },
+ {
+  "headword": "opinion",
+  "pos": "n",
+  "meaningZh": "n. 意见；评价；主张",
+  "inflections": [
+   "opinions"
+  ]
+ },
+ {
+  "headword": "opponent",
+  "pos": "n",
+  "meaningZh": "n. 对手；敌手；反对者\na. 敌对的；反对的；对面的",
+  "inflections": [
+   "opponents"
+  ]
+ },
+ {
+  "headword": "opportunity",
+  "pos": "n",
+  "meaningZh": "n. 机会；时机",
+  "inflections": [
+   "opportunities"
+  ]
+ },
+ {
+  "headword": "oppose",
+  "pos": "vt",
+  "meaningZh": "vt. 反对；以...对抗；抗争\nvi. 反对",
+  "inflections": [
+   "opposed",
+   "opposing",
+   "opposes"
+  ]
+ },
+ {
+  "headword": "opposite",
+  "pos": "a",
+  "meaningZh": "a. 相对的；相反的；对面的\nprep. 对面",
+  "inflections": [
+   "opposites"
+  ]
+ },
+ {
+  "headword": "optimistic",
+  "pos": "a",
+  "meaningZh": "a. 乐观的；乐观主义的；乐天的",
+  "inflections": []
+ },
+ {
+  "headword": "option",
+  "pos": "n",
+  "meaningZh": "n. 选择权；挑选；选项",
+  "inflections": [
+   "options"
+  ]
+ },
+ {
+  "headword": "or",
+  "pos": "conj",
+  "meaningZh": "conj. 或；或者",
+  "inflections": []
+ },
+ {
+  "headword": "orange",
+  "pos": "n",
+  "meaningZh": "n. 柑橘；桔子；橘色\na. 橘色的",
+  "inflections": [
+   "oranges"
+  ]
+ },
+ {
+  "headword": "orbit",
+  "pos": "n",
+  "meaningZh": "n. 轨道；常轨；眼眶\nvt. 绕...轨道而行",
+  "inflections": [
+   "orbits",
+   "orbiting",
+   "orbited"
+  ]
+ },
+ {
+  "headword": "orchestra",
+  "pos": "n",
+  "meaningZh": "n. 管弦乐队；乐队演奏处",
+  "inflections": [
+   "orchestras"
+  ]
+ },
+ {
+  "headword": "order",
+  "pos": "n",
+  "meaningZh": "n. 次序；规则；命令\nvi. 命令；定货",
+  "inflections": [
+   "orders",
+   "ordered",
+   "ordering"
+  ]
+ },
+ {
+  "headword": "ordinary",
+  "pos": "a",
+  "meaningZh": "a. 平常的；普通的；平凡的\nn. 平常的人(或事)",
+  "inflections": [
+   "ordinaries"
+  ]
+ },
+ {
+  "headword": "organ",
+  "pos": "n",
+  "meaningZh": "n. 风琴；器官；元件；机构",
+  "inflections": [
+   "organs"
+  ]
+ },
+ {
+  "headword": "organic",
+  "pos": "a",
+  "meaningZh": "a. 器官的；有机的；组织的；根本的",
+  "inflections": [
+   "organics"
+  ]
+ },
+ {
+  "headword": "organisation",
+  "pos": "n",
+  "meaningZh": "n. 组织；团体；体制；编制",
+  "inflections": [
+   "organisations"
+  ]
+ },
+ {
+  "headword": "organise",
+  "pos": "vt",
+  "meaningZh": "vt. 组织；有机化；给予生机",
+  "inflections": [
+   "organised",
+   "organising",
+   "organises"
+  ]
+ },
+ {
+  "headword": "origin",
+  "pos": "n",
+  "meaningZh": "n. 起源；起因；出身；开端",
+  "inflections": [
+   "origins"
+  ]
+ },
+ {
+  "headword": "original",
+  "pos": "a",
+  "meaningZh": "a. 最初的；原始的；有创意的\nn. 原物；原作",
+  "inflections": [
+   "originals"
+  ]
+ },
+ {
+  "headword": "other",
+  "pos": "a",
+  "meaningZh": "a. 其他的；另外的；从前的\npron. 其他的；他人；另外一个",
+  "inflections": [
+   "others"
+  ]
+ },
+ {
+  "headword": "otherwise",
+  "pos": "adv",
+  "meaningZh": "adv. 否则；不同地；别的方式",
+  "inflections": []
+ },
+ {
+  "headword": "ought to",
+  "pos": null,
+  "meaningZh": "应该",
+  "inflections": []
+ },
+ {
+  "headword": "our",
+  "pos": "pron",
+  "meaningZh": "pron. 我们的",
+  "inflections": []
+ },
+ {
+  "headword": "ours",
+  "pos": "pron",
+  "meaningZh": "pron. 我们的",
+  "inflections": []
+ },
+ {
+  "headword": "ourselves",
+  "pos": "pron",
+  "meaningZh": "pron. 我们自己",
+  "inflections": []
+ },
+ {
+  "headword": "out",
+  "pos": "a",
+  "meaningZh": "a. 外面的；熄灭的；结束的\nadv. 在外；熄灭；出现",
+  "inflections": [
+   "outing",
+   "outed",
+   "outs"
+  ]
+ },
+ {
+  "headword": "outcome",
+  "pos": "n",
+  "meaningZh": "n. 结果；出口",
+  "inflections": [
+   "outcomes"
+  ]
+ },
+ {
+  "headword": "outgoing",
+  "pos": "n",
+  "meaningZh": "n. 外出；开支；流出\na. 喜欢外出的；即将离职的；乐于助人的",
+  "inflections": [
+   "outgoings",
+   "i"
+  ]
+ },
+ {
+  "headword": "outline",
+  "pos": "n",
+  "meaningZh": "n. 大纲；轮廓；概要\nvt. 描画轮廓；描述要点",
+  "inflections": [
+   "outlined",
+   "outlines",
+   "outlining"
+  ]
+ },
+ {
+  "headword": "output",
+  "pos": "n",
+  "meaningZh": "n. 输出；产品；产量",
+  "inflections": [
+   "outputs",
+   "d",
+   "outputting"
+  ]
+ },
+ {
+  "headword": "outside",
+  "pos": "n",
+  "meaningZh": "n. 外面；外表；外界\na. 外面的；外表的；外界的",
+  "inflections": []
+ },
+ {
+  "headword": "outstanding",
+  "pos": "a",
+  "meaningZh": "a. 杰出的；突出的；未偿付的；未决定的",
+  "inflections": []
+ },
+ {
+  "headword": "oven",
+  "pos": "n",
+  "meaningZh": "n. 烤箱；灶；子宫",
+  "inflections": [
+   "ovens"
+  ]
+ },
+ {
+  "headword": "over",
+  "pos": "adv",
+  "meaningZh": "adv. 结束；越过；从头到尾\nprep. 在...之上；遍于...之上；越过",
+  "inflections": [
+   "overs"
+  ]
+ },
+ {
+  "headword": "overall",
+  "pos": "a",
+  "meaningZh": "a. 全部的；全体的；从头至尾的；一切在内的\nadv. 从头到尾；总的说来",
+  "inflections": [
+   "overalls"
+  ]
+ },
+ {
+  "headword": "overcome",
+  "pos": "vt",
+  "meaningZh": "vt. 战胜；克服；胜过\nvi. 得胜",
+  "inflections": [
+   "d",
+   "overcoming",
+   "overcame",
+   "overcomes"
+  ]
+ },
+ {
+  "headword": "overseas",
+  "pos": "a",
+  "meaningZh": "a. 海外的；国外的\nadv. 在海外；在国外",
+  "inflections": []
+ },
+ {
+  "headword": "owe",
+  "pos": "vt",
+  "meaningZh": "vt. 亏欠；负...债；归功于；怀有\nvi. 欠钱",
+  "inflections": [
+   "owing",
+   "owed",
+   "owes"
+  ]
+ },
+ {
+  "headword": "own",
+  "pos": "n",
+  "meaningZh": "n. 自己的\na. 自己的；嫡亲的；同胞的",
+  "inflections": [
+   "owned",
+   "owns",
+   "owning"
+  ]
+ },
+ {
+  "headword": "oxygen",
+  "pos": "n",
+  "meaningZh": "n. 氧",
+  "inflections": [
+   "oxygens"
+  ]
+ },
+ {
+  "headword": "pace",
+  "pos": "n",
+  "meaningZh": "n. 速度；步调；步法\nvi. 踱步；缓慢走",
+  "inflections": [
+   "paces",
+   "pacing",
+   "paced"
+  ]
+ },
+ {
+  "headword": "Pacific",
+  "pos": "n",
+  "meaningZh": "n. 太平洋\na. 太平洋的；太平洋沿岸的；爱好和平的；安静的",
+  "inflections": []
+ },
+ {
+  "headword": "pack",
+  "pos": "n",
+  "meaningZh": "n. 包裹；一伙；一副；背包\nvt. 包装；捆扎；塞满；压紧",
+  "inflections": [
+   "packed",
+   "packs",
+   "packing"
+  ]
+ },
+ {
+  "headword": "package",
+  "pos": "n",
+  "meaningZh": "n. 包裹；套装软件；包；包装用物\nvt. 包装；打包",
+  "inflections": [
+   "packages",
+   "packaged",
+   "packaging"
+  ]
+ },
+ {
+  "headword": "packet",
+  "pos": "n",
+  "meaningZh": "n. 小包；一批信件；大量；信息包\nvt. 打包；装进小包",
+  "inflections": [
+   "packets"
+  ]
+ },
+ {
+  "headword": "page",
+  "pos": "n",
+  "meaningZh": "n. 页；记录；事件；专栏\nvt. 标明...的页数；翻...的书页；分页排版；呼叫",
+  "inflections": [
+   "pages",
+   "paging",
+   "paged"
+  ]
+ },
+ {
+  "headword": "pagoda",
+  "pos": "n",
+  "meaningZh": "n. 宝塔",
+  "inflections": [
+   "pagodas"
+  ]
+ },
+ {
+  "headword": "pain",
+  "pos": "n",
+  "meaningZh": "n. 痛苦；疼痛；辛苦\nvt. 使痛苦；痛苦",
+  "inflections": [
+   "pains",
+   "pained",
+   "paining"
+  ]
+ },
+ {
+  "headword": "paint",
+  "pos": "n",
+  "meaningZh": "n. 油漆；颜料；绘画作品；涂漆\nvt. 油漆；绘；画；描绘",
+  "inflections": [
+   "painted",
+   "painting",
+   "paints"
+  ]
+ },
+ {
+  "headword": "pair",
+  "pos": "n",
+  "meaningZh": "n. 一双；一对；一副\nv. (使)成对",
+  "inflections": [
+   "pairs",
+   "paired",
+   "pairing"
+  ]
+ },
+ {
+  "headword": "palace",
+  "pos": "n",
+  "meaningZh": "n. 宫；宫殿；华丽大厦",
+  "inflections": [
+   "palaces"
+  ]
+ },
+ {
+  "headword": "pale",
+  "pos": "n",
+  "meaningZh": "n. 栅栏；界线；范围\na. 苍白的；暗淡的；无力的",
+  "inflections": [
+   "paler",
+   "paled",
+   "palest",
+   "pales",
+   "paling"
+  ]
+ },
+ {
+  "headword": "pan",
+  "pos": "n",
+  "meaningZh": "n. 平锅；浅盘；盆地；硬土层\nv. 上下左右移动；摇镜头；淘洗；淘金",
+  "inflections": [
+   "pans",
+   "panned",
+   "panning"
+  ]
+ },
+ {
+  "headword": "pancake",
+  "pos": "n",
+  "meaningZh": "n. 薄烤饼；薄煎饼；烙饼",
+  "inflections": [
+   "pancakes",
+   "pancaked"
+  ]
+ },
+ {
+  "headword": "panda",
+  "pos": "n",
+  "meaningZh": "n. 大熊猫；小熊猫",
+  "inflections": [
+   "pandas"
+  ]
+ },
+ {
+  "headword": "panel",
+  "pos": "n",
+  "meaningZh": "n. 嵌板；仪表板；专题讨论小组；全体陪审员\nvt. 嵌镶板",
+  "inflections": [
+   "panels",
+   "panelled",
+   "panelling"
+  ]
+ },
+ {
+  "headword": "panic",
+  "pos": "n",
+  "meaningZh": "n. 恐慌；惊慌\na. 惊慌的；没有理由的；恐慌的",
+  "inflections": [
+   "panicking",
+   "panics",
+   "panicked"
+  ]
+ },
+ {
+  "headword": "pants",
+  "pos": "n",
+  "meaningZh": "n. 裤子；长裤；短衬裤；女式运动短裤",
+  "inflections": [
+   "s"
+  ]
+ },
+ {
+  "headword": "paper",
+  "pos": "n",
+  "meaningZh": "n. 纸；文件；文章；报纸\nvt. 用纸糊；贴壁纸于；用纸包装",
+  "inflections": [
+   "papers",
+   "papered",
+   "papering"
+  ]
+ },
+ {
+  "headword": "paragraph",
+  "pos": "n",
+  "meaningZh": "n. 段落；短评\nvt. 将...分段；分段落",
+  "inflections": [
+   "paragraphs",
+   "paragraphing",
+   "paragraphed"
+  ]
+ },
+ {
+  "headword": "parcel",
+  "pos": "n",
+  "meaningZh": "n. 包裹；部分；片\nvt. 分配；打包",
+  "inflections": [
+   "parcels",
+   "parcelled",
+   "parcelling"
+  ]
+ },
+ {
+  "headword": "pardon",
+  "pos": "n",
+  "meaningZh": "n. 原谅；赦免\nvt. 宽恕；原谅",
+  "inflections": [
+   "pardoned",
+   "pardons",
+   "pardoning"
+  ]
+ },
+ {
+  "headword": "parent",
+  "pos": "n",
+  "meaningZh": "n. 父母；父母亲；根源",
+  "inflections": [
+   "parents"
+  ]
+ },
+ {
+  "headword": "park",
+  "pos": "n",
+  "meaningZh": "n. 公园；停车处\nvt. 停车；置于",
+  "inflections": [
+   "parks",
+   "parked",
+   "parking"
+  ]
+ },
+ {
+  "headword": "parking",
+  "pos": "n",
+  "meaningZh": "n. 停车\na. 停车的",
+  "inflections": [
+   "park",
+   "i"
+  ]
+ },
+ {
+  "headword": "part",
+  "pos": "n",
+  "meaningZh": "n. 部分；局部；零件；要素\nvt. 分开；分离；断绝；区别",
+  "inflections": [
+   "parts",
+   "parted",
+   "parting"
+  ]
+ },
+ {
+  "headword": "participate",
+  "pos": "vi",
+  "meaningZh": "vi. 参加；分享；参与；带有\nvt. 分享；分担",
+  "inflections": [
+   "participating",
+   "participated",
+   "participates"
+  ]
+ },
+ {
+  "headword": "particular",
+  "pos": "n",
+  "meaningZh": "n. 一项(或条、点)；个别项目；详细说明\na. 特别的；独有的；挑剔的；详尽的",
+  "inflections": []
+ },
+ {
+  "headword": "partner",
+  "pos": "n",
+  "meaningZh": "n. 合伙人；股东；伙伴；伴侣\nvt. 与...合伙；组成一对",
+  "inflections": [
+   "partners",
+   "partnering",
+   "partnered"
+  ]
+ },
+ {
+  "headword": "party",
+  "pos": "n",
+  "meaningZh": "n. 宴会；党；政党；团体\nv. 举办聚会",
+  "inflections": [
+   "parties",
+   "partying",
+   "partied"
+  ]
+ },
+ {
+  "headword": "pass",
+  "pos": "n",
+  "meaningZh": "n. 经过；要隘；途径；通行\nvt. 经过；越过；通过；批准",
+  "inflections": [
+   "passed",
+   "passing",
+   "passes"
+  ]
+ },
+ {
+  "headword": "passage",
+  "pos": "n",
+  "meaningZh": "n. 通道；通过；移居；航行\nvi. 通过；经过；航行；横渡",
+  "inflections": [
+   "passages"
+  ]
+ },
+ {
+  "headword": "passenger",
+  "pos": "n",
+  "meaningZh": "n. 乘客；旅客",
+  "inflections": [
+   "passengers"
+  ]
+ },
+ {
+  "headword": "passion",
+  "pos": "n",
+  "meaningZh": "n. 激情；酷爱；热爱；强烈感情",
+  "inflections": [
+   "passions"
+  ]
+ },
+ {
+  "headword": "passive",
+  "pos": "a",
+  "meaningZh": "a. 消极的；被动的；冷漠的；顺从的",
+  "inflections": [
+   "passives"
+  ]
+ },
+ {
+  "headword": "passport",
+  "pos": "n",
+  "meaningZh": "n. 护照；手段；通行证",
+  "inflections": [
+   "passports"
+  ]
+ },
+ {
+  "headword": "past",
+  "pos": "n",
+  "meaningZh": "n. 过去；昔时；往事；早年经历\na. 过去的；结束的；卸任的；过去时的",
+  "inflections": []
+ },
+ {
+  "headword": "patent",
+  "pos": "n",
+  "meaningZh": "n. 专利权；许可证；执照；专利品\na. 专利的；特许的；显著的；新奇的",
+  "inflections": [
+   "patents",
+   "patented",
+   "patenting"
+  ]
+ },
+ {
+  "headword": "path",
+  "pos": "n",
+  "meaningZh": "n. 路径；小路；道路；途径",
+  "inflections": [
+   "paths"
+  ]
+ },
+ {
+  "headword": "patience",
+  "pos": "n",
+  "meaningZh": "n. 耐性；忍耐",
+  "inflections": []
+ },
+ {
+  "headword": "patient",
+  "pos": "n",
+  "meaningZh": "n. 病人；承受者\na. 忍耐的；容忍的；有耐性的；坚忍的",
+  "inflections": [
+   "patients"
+  ]
+ },
+ {
+  "headword": "patriotism",
+  "pos": "n",
+  "meaningZh": "n. 爱国心；爱国精神；爱国主义",
+  "inflections": []
+ },
+ {
+  "headword": "pattern",
+  "pos": "n",
+  "meaningZh": "n. 模范；典型；式样；样品\nvt. 模仿；仿造；以图案装饰",
+  "inflections": [
+   "patterns",
+   "patterning",
+   "patterned"
+  ]
+ },
+ {
+  "headword": "pay",
+  "pos": "n",
+  "meaningZh": "n. 薪资；付款；补偿\nvt. 支付；付清；补偿；偿还",
+  "inflections": [
+   "paid",
+   "paying",
+   "pays"
+  ]
+ },
+ {
+  "headword": "PE",
+  "pos": null,
+  "meaningZh": null,
+  "inflections": [
+   "pes"
+  ]
+ },
+ {
+  "headword": "peace",
+  "pos": "n",
+  "meaningZh": "n. 和平；和约；治安；和睦\nvi. 安静下来；不作声",
+  "inflections": []
+ },
+ {
+  "headword": "peak",
+  "pos": "n",
+  "meaningZh": "n. 山峰；巅；山顶；顶点\na. 最高的；最大值的",
+  "inflections": [
+   "peaks",
+   "peaked",
+   "peaking"
+  ]
+ },
+ {
+  "headword": "pear",
+  "pos": "n",
+  "meaningZh": "n. 梨子；梨树；梨木",
+  "inflections": [
+   "pears"
+  ]
+ },
+ {
+  "headword": "pen",
+  "pos": "n",
+  "meaningZh": "n. 钢笔；笔；笔调；笔杆子\nvt. 写；关入栏中；囚禁",
+  "inflections": [
+   "pens",
+   "penned",
+   "penning"
+  ]
+ },
+ {
+  "headword": "pencil",
+  "pos": "n",
+  "meaningZh": "n. 铅笔；色笔；眉笔；画笔\nvt. 用铅笔写或涂；草拟",
+  "inflections": [
+   "pencils",
+   "pencilled",
+   "pencilling"
+  ]
+ },
+ {
+  "headword": "penguin",
+  "pos": "n",
+  "meaningZh": "n. 企鹅；空军地勤人员",
+  "inflections": [
+   "penguins"
+  ]
+ },
+ {
+  "headword": "people",
+  "pos": "n",
+  "meaningZh": "n. 人；人民；民族；平民\nvt. 使住满人；居住于",
+  "inflections": [
+   "peoples",
+   "peopling",
+   "peopled"
+  ]
+ },
+ {
+  "headword": "pepper",
+  "pos": "n",
+  "meaningZh": "n. 胡椒粉；胡椒；辣椒",
+  "inflections": [
+   "peppers",
+   "peppered",
+   "peppering"
+  ]
+ },
+ {
+  "headword": "per cent",
+  "pos": "n",
+  "meaningZh": "n. 每百中；百分之...；(英)利息...厘的证券；(非正式)百分率",
+  "inflections": []
+ },
+ {
+  "headword": "per",
+  "pos": "prep",
+  "meaningZh": "prep. 每一；通过；经；按照",
+  "inflections": [
+   "pers"
+  ]
+ },
+ {
+  "headword": "perceive",
+  "pos": "vt",
+  "meaningZh": "vt. 感觉；认知；理解；意识到",
+  "inflections": [
+   "perceived",
+   "perceives",
+   "perceiving"
+  ]
+ },
+ {
+  "headword": "percentage",
+  "pos": "n",
+  "meaningZh": "n. 百分比；比率；部分；可能性",
+  "inflections": [
+   "percentages"
+  ]
+ },
+ {
+  "headword": "perfect",
+  "pos": "n",
+  "meaningZh": "n. 完成时\na. 完美的；完好的；理想的；熟练的",
+  "inflections": [
+   "perfected",
+   "perfecting",
+   "perfects"
+  ]
+ },
+ {
+  "headword": "perform",
+  "pos": "vt",
+  "meaningZh": "vt. 进行；履行；完成；执行\nvi. 行动；工作；执行；演出",
+  "inflections": [
+   "performed",
+   "performing",
+   "performs"
+  ]
+ },
+ {
+  "headword": "performance",
+  "pos": "n",
+  "meaningZh": "n. 施行；工作情况；成绩；行为",
+  "inflections": [
+   "performances"
+  ]
+ },
+ {
+  "headword": "perhaps",
+  "pos": "adv",
+  "meaningZh": "adv. 也许；大概",
+  "inflections": []
+ },
+ {
+  "headword": "period",
+  "pos": "n",
+  "meaningZh": "n. 时期；节段；节；句点\na. 当时特有的；过去某段时期的",
+  "inflections": [
+   "periods"
+  ]
+ },
+ {
+  "headword": "permanent",
+  "pos": "a",
+  "meaningZh": "a. 永久的；不变的；固定的；持久的\nn. 烫发",
+  "inflections": []
+ },
+ {
+  "headword": "permit",
+  "pos": "n",
+  "meaningZh": "n. 许可证；许可；执照；通行证\nvt. 允许；容许；可能；使放手做",
+  "inflections": [
+   "permitted",
+   "permits",
+   "permitting"
+  ]
+ },
+ {
+  "headword": "person",
+  "pos": "n",
+  "meaningZh": "n. 人；人身；人称",
+  "inflections": [
+   "persons"
+  ]
+ },
+ {
+  "headword": "personal",
+  "pos": "a",
+  "meaningZh": "a. 私人的；涉及隐私的；有人性的；人称的",
+  "inflections": []
+ },
+ {
+  "headword": "personality",
+  "pos": "n",
+  "meaningZh": "n. 个性；人格；(团体、地方、国家)特有特性；名人",
+  "inflections": [
+   "personalities"
+  ]
+ },
+ {
+  "headword": "perspective",
+  "pos": "n",
+  "meaningZh": "n. 远景；透视感；(观察问题的)视角；透视法\na. 透视的；透视法的",
+  "inflections": [
+   "perspectives"
+  ]
+ },
+ {
+  "headword": "persuade",
+  "pos": "vt",
+  "meaningZh": "vt. 劝；使相信；恳求；敦促\nvi. 劝服；被说服",
+  "inflections": [
+   "persuaded",
+   "persuading",
+   "persuades"
+  ]
+ },
+ {
+  "headword": "pessimistic",
+  "pos": "a",
+  "meaningZh": "a. 悲观的；厌世的；悲观主义的",
+  "inflections": []
+ },
+ {
+  "headword": "pet",
+  "pos": "n",
+  "meaningZh": "n. 宠物；受宠爱的人；宠坏的孩子；不悦\na. 宠爱的；表示亲昵的；养着观赏的；特别珍爱的",
+  "inflections": [
+   "pets",
+   "petting",
+   "petted"
+  ]
+ },
+ {
+  "headword": "petrol",
+  "pos": "n",
+  "meaningZh": "n. 汽油",
+  "inflections": [
+   "petrols"
+  ]
+ },
+ {
+  "headword": "phase",
+  "pos": "n",
+  "meaningZh": "n. 时期；局面；方面；位相\nvt. 使调整相位；使定相；使一致；逐步执行",
+  "inflections": [
+   "phases",
+   "phased",
+   "phasing"
+  ]
+ },
+ {
+  "headword": "phenomenon",
+  "pos": "n",
+  "meaningZh": "n. 现象；迹象；表现；奇迹",
+  "inflections": [
+   "phenomena"
+  ]
+ },
+ {
+  "headword": "philosophy",
+  "pos": "n",
+  "meaningZh": "n. 哲学；人生观；哲学思想；哲理",
+  "inflections": [
+   "philosophies"
+  ]
+ },
+ {
+  "headword": "phone",
+  "pos": "n",
+  "meaningZh": "n. 电话；受话器；耳机\nvt. 打电话给",
+  "inflections": [
+   "phoned",
+   "phones",
+   "phoning"
+  ]
+ },
+ {
+  "headword": "photo",
+  "pos": "n",
+  "meaningZh": "n. 相片；照片；逼真的描绘\nv. 照相",
+  "inflections": [
+   "photos"
+  ]
+ },
+ {
+  "headword": "photographer",
+  "pos": "n",
+  "meaningZh": "n. 摄影师；摄影者",
+  "inflections": [
+   "photographers"
+  ]
+ },
+ {
+  "headword": "phrase",
+  "pos": "n",
+  "meaningZh": "n. 惯用语；词组；成语；措词\nvt. 用短语表达；把(乐曲)分成短句",
+  "inflections": [
+   "phrases",
+   "phrased",
+   "phrasing"
+  ]
+ },
+ {
+  "headword": "physician",
+  "pos": "n",
+  "meaningZh": "n. 医师；内科医师；解除痛苦者",
+  "inflections": [
+   "physicians"
+  ]
+ },
+ {
+  "headword": "physics",
+  "pos": "n",
+  "meaningZh": "n. 物理学；物理过程；物理现象",
+  "inflections": []
+ },
+ {
+  "headword": "piano",
+  "pos": "n",
+  "meaningZh": "n. 钢琴",
+  "inflections": [
+   "pianos"
+  ]
+ },
+ {
+  "headword": "pick",
+  "pos": "n",
+  "meaningZh": "n. 精选；选择；掘；精华\nv. 摘；掘；凿；挖",
+  "inflections": [
+   "picked",
+   "picking",
+   "picks"
+  ]
+ },
+ {
+  "headword": "picnic",
+  "pos": "n",
+  "meaningZh": "n. 野餐；远足；愉快的经历\nvi. 去野餐；远足",
+  "inflections": [
+   "picnicked",
+   "picnicking",
+   "3",
+   "picnics"
+  ]
+ },
+ {
+  "headword": "picture",
+  "pos": "n",
+  "meaningZh": "n. 图画；照片；景色；美丽如画的人(或物)\nvt. 画；拍摄；用图说明；描写",
+  "inflections": [
+   "pictures",
+   "pictured",
+   "picturing"
+  ]
+ },
+ {
+  "headword": "pie",
+  "pos": "n",
+  "meaningZh": "n. 馅饼；财富；总额；贪污受贿",
+  "inflections": [
+   "pies"
+  ]
+ },
+ {
+  "headword": "piece",
+  "pos": "n",
+  "meaningZh": "n. 块；片；篇；碎片\nvt. 修补；修理；拼合；接线头",
+  "inflections": [
+   "pieces",
+   "piecing",
+   "pieced"
+  ]
+ },
+ {
+  "headword": "pig",
+  "pos": "n",
+  "meaningZh": "n. 猪；猪肉；贪婪的人；猪一样的人\nv. 生小猪；象猪般地生活",
+  "inflections": [
+   "pigs",
+   "pigging",
+   "pigged"
+  ]
+ },
+ {
+  "headword": "pile",
+  "pos": "n",
+  "meaningZh": "n. 堆；大堆；大厦；建筑群\nvi. 堆起；堆积；积累；挤",
+  "inflections": [
+   "piles",
+   "piled",
+   "piling"
+  ]
+ },
+ {
+  "headword": "pill",
+  "pos": "n",
+  "meaningZh": "n. 药丸；弹丸；屈辱；胡说\nv. 做成药丸；形成丸状；服药丸；挫败",
+  "inflections": [
+   "pills"
+  ]
+ },
+ {
+  "headword": "pilot",
+  "pos": "n",
+  "meaningZh": "n. 飞行员；领航员；航船者；导向器\nvt. 领航；驾驶；引导；试用",
+  "inflections": [
+   "pilots",
+   "piloting",
+   "piloted"
+  ]
+ },
+ {
+  "headword": "ping-pong",
+  "pos": "n",
+  "meaningZh": "n. 乒乓；乒乓球运动；桌球；\"踢皮球\"",
+  "inflections": []
+ },
+ {
+  "headword": "pink",
+  "pos": "n",
+  "meaningZh": "n. 粉红色；石竹花；化身；典范\na. 粉红的；石竹科的；比较激进的；脸色发红的",
+  "inflections": [
+   "pinks",
+   "pinker",
+   "pinking",
+   "pinked"
+  ]
+ },
+ {
+  "headword": "pioneer",
+  "pos": "n",
+  "meaningZh": "n. 先锋；拓荒者；创始人\nvt. 提倡；开辟；开创；倡导",
+  "inflections": [
+   "pioneers",
+   "pioneered",
+   "pioneering"
+  ]
+ },
+ {
+  "headword": "pipe",
+  "pos": "n",
+  "meaningZh": "n. 管；导管；输送管；管状器官\nvt. 以管输送；吹哨子；吹奏；尖声唱",
+  "inflections": [
+   "pipes",
+   "piped",
+   "piping"
+  ]
+ },
+ {
+  "headword": "pity",
+  "pos": "n",
+  "meaningZh": "n. 遗憾；同情；怜悯；憾事\nvt. 同情；怜悯",
+  "inflections": [
+   "pitied",
+   "pitying",
+   "pities"
+  ]
+ },
+ {
+  "headword": "pizza",
+  "pos": "n",
+  "meaningZh": "n. 比萨饼",
+  "inflections": [
+   "pizzas"
+  ]
+ },
+ {
+  "headword": "place",
+  "pos": "n",
+  "meaningZh": "n. 地方；地点；位置；住所\nvt. 放置；寄予；认出；评定",
+  "inflections": [
+   "places",
+   "placed",
+   "placing"
+  ]
+ },
+ {
+  "headword": "plain",
+  "pos": "n",
+  "meaningZh": "n. 平原；草原；朴实无华的东西；无格式\na. 简单的；明白的；平常的；不好看的",
+  "inflections": [
+   "plains",
+   "plainer",
+   "plainest",
+   "plaining",
+   "plained"
+  ]
+ },
+ {
+  "headword": "plan",
+  "pos": "n",
+  "meaningZh": "n. 计划；方案；策略；方法\nvt. 计划；设计；意欲",
+  "inflections": [
+   "plans",
+   "planning",
+   "planned"
+  ]
+ },
+ {
+  "headword": "plane",
+  "pos": "n",
+  "meaningZh": "n. 平面；扁平物；机翼；飞机\na. 平的；平面的",
+  "inflections": [
+   "planes",
+   "planing",
+   "planed"
+  ]
+ },
+ {
+  "headword": "planet",
+  "pos": "n",
+  "meaningZh": "n. 行星；命运星辰；杰出的人；重大影响的事",
+  "inflections": [
+   "planets"
+  ]
+ },
+ {
+  "headword": "plant",
+  "pos": "n",
+  "meaningZh": "n. 植物；作物；工厂；树枝\nvt. 种植；栽培；播种；培养",
+  "inflections": [
+   "plants",
+   "planted",
+   "planting"
+  ]
+ },
+ {
+  "headword": "plastic",
+  "pos": "n",
+  "meaningZh": "n. 塑料；可塑体；可塑性物质\na. 塑料的；塑造的；有可塑性的；造型的",
+  "inflections": [
+   "plastics"
+  ]
+ },
+ {
+  "headword": "plate",
+  "pos": "n",
+  "meaningZh": "n. 碟；盘子；盆中物；金属板\nvt. 镀金；电镀；用金属板固定；给...装钢板",
+  "inflections": [
+   "plates",
+   "plated",
+   "plating"
+  ]
+ },
+ {
+  "headword": "platform",
+  "pos": "n",
+  "meaningZh": "n. 站台；月台；讲台；论坛",
+  "inflections": [
+   "platforms"
+  ]
+ },
+ {
+  "headword": "play",
+  "pos": "n",
+  "meaningZh": "n. 游戏；游玩；玩笑；运动\nv. 玩；游戏；假装；开玩笑",
+  "inflections": [
+   "playing",
+   "played",
+   "plays"
+  ]
+ },
+ {
+  "headword": "player",
+  "pos": "n",
+  "meaningZh": "n. 竞赛者；上场队员；游戏者；演员",
+  "inflections": [
+   "players"
+  ]
+ },
+ {
+  "headword": "playground",
+  "pos": "n",
+  "meaningZh": "n. 运动场；操场；度假胜地；活动场所",
+  "inflections": [
+   "playgrounds"
+  ]
+ },
+ {
+  "headword": "pleasant",
+  "pos": "a",
+  "meaningZh": "a. 愉快的；可爱的；活泼的；亲切的",
+  "inflections": [
+   "pleasanter",
+   "pleasantest"
+  ]
+ },
+ {
+  "headword": "please",
+  "pos": "adv",
+  "meaningZh": "adv. 请\nvt. 使高兴；合...的心意；取悦",
+  "inflections": [
+   "pleased",
+   "pleases",
+   "pleasing"
+  ]
+ },
+ {
+  "headword": "pleasure",
+  "pos": "n",
+  "meaningZh": "n. 快乐；愉快；令人高兴的事；娱乐\nv. (使)高兴",
+  "inflections": [
+   "pleasures",
+   "pleasuring"
+  ]
+ },
+ {
+  "headword": "plenty",
+  "pos": "n",
+  "meaningZh": "n. 充分；很多；丰富\na. 很多的；足够的；丰富的",
+  "inflections": []
+ },
+ {
+  "headword": "plot",
+  "pos": "n",
+  "meaningZh": "n. 小块土地；地区图；图；阴谋\nvt. 划分；绘图；密谋",
+  "inflections": [
+   "plots",
+   "plotting",
+   "plotted"
+  ]
+ },
+ {
+  "headword": "plug",
+  "pos": "n",
+  "meaningZh": "n. 塞子；栓；插头\nvt. 插入；塞住；接插头",
+  "inflections": [
+   "plugged",
+   "plugs",
+   "plugging"
+  ]
+ },
+ {
+  "headword": "plus",
+  "pos": "prep",
+  "meaningZh": "prep. 加上；加；外加\na. 正的；附加的",
+  "inflections": [
+   "pluses"
+  ]
+ },
+ {
+  "headword": "p.m.",
+  "pos": null,
+  "meaningZh": "下午；午后",
+  "inflections": []
+ },
+ {
+  "headword": "pocket",
+  "pos": "n",
+  "meaningZh": "n. 口袋；钱袋；钱；容器\nvt. 装...在口袋里；隐藏；抑制；私吞",
+  "inflections": [
+   "pockets",
+   "pocketing",
+   "pocketed"
+  ]
+ },
+ {
+  "headword": "poem",
+  "pos": "n",
+  "meaningZh": "n. 诗；诗般美的事物",
+  "inflections": [
+   "poems"
+  ]
+ },
+ {
+  "headword": "poet",
+  "pos": "n",
+  "meaningZh": "n. 诗人",
+  "inflections": [
+   "poets"
+  ]
+ },
+ {
+  "headword": "poetry",
+  "pos": "n",
+  "meaningZh": "n. 诗；韵文；诗歌艺术",
+  "inflections": []
+ },
+ {
+  "headword": "point",
+  "pos": "n",
+  "meaningZh": "n. 点；小数点；标点；地点\nvt. 弄尖；强调；指出；加标点于",
+  "inflections": [
+   "points",
+   "pointed",
+   "pointing"
+  ]
+ },
+ {
+  "headword": "poison",
+  "pos": "n",
+  "meaningZh": "n. 毒药；毒；毒物；有毒害的事物\nvt. 毒害；毒杀；使中毒",
+  "inflections": [
+   "poisons",
+   "poisoned",
+   "poisoning"
+  ]
+ },
+ {
+  "headword": "polar",
+  "pos": "a",
+  "meaningZh": "a. 两极的；极地的；正好相反的；极性的\nn. 极线；极面",
+  "inflections": [
+   "polars"
+  ]
+ },
+ {
+  "headword": "pole",
+  "pos": "n",
+  "meaningZh": "n. 波兰人；极点；磁极；电极\nvt. 用竿支撑",
+  "inflections": [
+   "poles",
+   "poling",
+   "poled"
+  ]
+ },
+ {
+  "headword": "police",
+  "pos": "n",
+  "meaningZh": "n. 警察；警察当局；治安\nvt. 维持治安；管辖",
+  "inflections": [
+   "s",
+   "policing",
+   "policed",
+   "polices"
+  ]
+ }
+]

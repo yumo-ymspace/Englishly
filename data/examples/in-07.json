@@ -1,0 +1,2253 @@
+[
+ {
+  "headword": "large",
+  "pos": "a",
+  "meaningZh": "a. 大的；大量的；宽大的；广博的\nadv. 大大地；夸大地",
+  "inflections": [
+   "larger",
+   "largest"
+  ]
+ },
+ {
+  "headword": "last",
+  "pos": "a",
+  "meaningZh": "a. 最后的；末尾的；最近的\nvi. 持续；支持；维持",
+  "inflections": [
+   "lasted",
+   "lasts",
+   "lasting"
+  ]
+ },
+ {
+  "headword": "late",
+  "pos": "a",
+  "meaningZh": "a. 迟的；晚的；已故的\nadv. 很晚；很迟；晚",
+  "inflections": [
+   "later",
+   "latest"
+  ]
+ },
+ {
+  "headword": "later",
+  "pos": "adv",
+  "meaningZh": "adv. 以后；随后",
+  "inflections": [
+   "late",
+   "r"
+  ]
+ },
+ {
+  "headword": "laugh",
+  "pos": "n",
+  "meaningZh": "n. 笑；笑声\nvi. 笑；大笑",
+  "inflections": [
+   "laughed",
+   "laughing",
+   "laughs"
+  ]
+ },
+ {
+  "headword": "launch",
+  "pos": "n",
+  "meaningZh": "n. 下水；汽艇；发射\nvt. 使下水；发射；发动",
+  "inflections": [
+   "launched",
+   "launching",
+   "launches"
+  ]
+ },
+ {
+  "headword": "law",
+  "pos": "n",
+  "meaningZh": "n. 法律；法则；定律；法律的制约\nv. 起诉",
+  "inflections": [
+   "laws"
+  ]
+ },
+ {
+  "headword": "lawyer",
+  "pos": "n",
+  "meaningZh": "n. 律师",
+  "inflections": [
+   "lawyers"
+  ]
+ },
+ {
+  "headword": "lay",
+  "pos": "vt",
+  "meaningZh": "vt. 放置；产；铺设；布置\nvi. 下蛋；打赌",
+  "inflections": [
+   "lie",
+   "p",
+   "laid",
+   "laying",
+   "lays"
+  ]
+ },
+ {
+  "headword": "lazy",
+  "pos": "a",
+  "meaningZh": "a. 懒惰的；怠惰的；缓慢的\nvi. 懒散",
+  "inflections": [
+   "laziest",
+   "lazier"
+  ]
+ },
+ {
+  "headword": "lead",
+  "pos": "n",
+  "meaningZh": "n. 铅；铅条；领导；超前量\nvt. 引导；带领；领导；指挥",
+  "inflections": [
+   "led",
+   "leading",
+   "leads",
+   "d"
+  ]
+ },
+ {
+  "headword": "leader",
+  "pos": "n",
+  "meaningZh": "n. 领导者；社论；指挥；领袖",
+  "inflections": [
+   "leaders"
+  ]
+ },
+ {
+  "headword": "leadership",
+  "pos": "n",
+  "meaningZh": "n. 领导能力；领导阶层",
+  "inflections": [
+   "leaderships"
+  ]
+ },
+ {
+  "headword": "leaf",
+  "pos": "n",
+  "meaningZh": "n. 叶；树叶；花瓣；页\nvi. 生叶；翻书页",
+  "inflections": [
+   "leaves",
+   "leafing",
+   "leafed",
+   "leafs"
+  ]
+ },
+ {
+  "headword": "league",
+  "pos": "n",
+  "meaningZh": "n. 同盟；联盟；盟约\nv. 组联盟；(使)加盟",
+  "inflections": [
+   "leagues",
+   "leaguing",
+   "leagued"
+  ]
+ },
+ {
+  "headword": "leak",
+  "pos": "n",
+  "meaningZh": "n. 漏洞；漏处；漏出；泄漏\nvi. 漏；泄漏",
+  "inflections": [
+   "leaked",
+   "leaks",
+   "leaking"
+  ]
+ },
+ {
+  "headword": "lean",
+  "pos": "n",
+  "meaningZh": "n. 瘦肉；倾斜；倾斜度\na. 瘦的；贫乏的；歉收的",
+  "inflections": [
+   "leaned",
+   "leaning",
+   "leans",
+   "leaner"
+  ]
+ },
+ {
+  "headword": "leap",
+  "pos": "n",
+  "meaningZh": "n. 跳跃；剧增；急变；被越过之物\nvi. 跳跃；突然经过",
+  "inflections": [
+   "leapt",
+   "leaping",
+   "leaps"
+  ]
+ },
+ {
+  "headword": "learn",
+  "pos": "vt",
+  "meaningZh": "vt. 学习；认识到；得知",
+  "inflections": [
+   "learned",
+   "learning",
+   "learns"
+  ]
+ },
+ {
+  "headword": "least",
+  "pos": "n",
+  "meaningZh": "n. 最少；最小；最小限度\na. 最少的；最小的",
+  "inflections": []
+ },
+ {
+  "headword": "leather",
+  "pos": "n",
+  "meaningZh": "n. 皮革；皮制品；马镫的皮带\nvt. 覆以皮革；鞭苔；抽打",
+  "inflections": [
+   "leathers",
+   "leathering",
+   "leathered"
+  ]
+ },
+ {
+  "headword": "leave",
+  "pos": "n",
+  "meaningZh": "n. 许可；告别；请假；休假\nvt. 离开；剩下；遗忘；委托",
+  "inflections": [
+   "left",
+   "leaving",
+   "leaves"
+  ]
+ },
+ {
+  "headword": "lecture",
+  "pos": "n",
+  "meaningZh": "n. 演讲；谴责；讲稿\nvt. 演讲；训诫；说教",
+  "inflections": [
+   "lectures",
+   "lecturing",
+   "lectured"
+  ]
+ },
+ {
+  "headword": "left",
+  "pos": "a",
+  "meaningZh": "a. 左边的；左倾的；左侧的；左派的\nadv. 在左面",
+  "inflections": [
+   "leave",
+   "dp"
+  ]
+ },
+ {
+  "headword": "leg",
+  "pos": "n",
+  "meaningZh": "n. 腿；假腿；路程\nvi. 走；跑",
+  "inflections": [
+   "legs"
+  ]
+ },
+ {
+  "headword": "legal",
+  "pos": "a",
+  "meaningZh": "a. 法律的；法定的；合法的",
+  "inflections": []
+ },
+ {
+  "headword": "legend",
+  "pos": "n",
+  "meaningZh": "n. 传说；传奇文学；图例",
+  "inflections": [
+   "legends"
+  ]
+ },
+ {
+  "headword": "leisure",
+  "pos": "n",
+  "meaningZh": "n. 空闲；闲暇；悠闲\na. 空闲的；有闲的",
+  "inflections": [
+   "leisured"
+  ]
+ },
+ {
+  "headword": "lemon",
+  "pos": "n",
+  "meaningZh": "n. 柠檬；柠檬树；柠檬色",
+  "inflections": [
+   "lemons"
+  ]
+ },
+ {
+  "headword": "lend",
+  "pos": "vt",
+  "meaningZh": "vt. 借；贷款给；增添；提供\nvi. 贷款",
+  "inflections": [
+   "lent",
+   "lends",
+   "lending"
+  ]
+ },
+ {
+  "headword": "length",
+  "pos": "n",
+  "meaningZh": "n. 长度；长；期间；一段",
+  "inflections": [
+   "lengths"
+  ]
+ },
+ {
+  "headword": "less",
+  "pos": "n",
+  "meaningZh": "n. 较少；较小\na. 少的；小的",
+  "inflections": []
+ },
+ {
+  "headword": "lesson",
+  "pos": "n",
+  "meaningZh": "n. 课；课业；教训",
+  "inflections": [
+   "lessons"
+  ]
+ },
+ {
+  "headword": "let",
+  "pos": "vt",
+  "meaningZh": "vt. 让；假设；出租；排放\nvi. 出租；被承包",
+  "inflections": [
+   "letting",
+   "dp",
+   "lets"
+  ]
+ },
+ {
+  "headword": "letter",
+  "pos": "n",
+  "meaningZh": "n. 信；字母；证书；字面意义\nvt. 写字母于；在...上刻字母；用字母标明",
+  "inflections": [
+   "letters",
+   "lettered",
+   "lettering"
+  ]
+ },
+ {
+  "headword": "level",
+  "pos": "n",
+  "meaningZh": "n. 水平；水准；平地\na. 同高的；平坦的；齐平的；水平的",
+  "inflections": [
+   "levels",
+   "levelled",
+   "levelling"
+  ]
+ },
+ {
+  "headword": "liberation",
+  "pos": "n",
+  "meaningZh": "n. 释放；解放",
+  "inflections": []
+ },
+ {
+  "headword": "liberty",
+  "pos": "n",
+  "meaningZh": "n. 自由；特权；许可；冒失",
+  "inflections": [
+   "liberties"
+  ]
+ },
+ {
+  "headword": "librarian",
+  "pos": "n",
+  "meaningZh": "n. 图书馆员；图书管理员",
+  "inflections": [
+   "librarians"
+  ]
+ },
+ {
+  "headword": "library",
+  "pos": "n",
+  "meaningZh": "n. 图书馆；藏书；库",
+  "inflections": [
+   "libraries"
+  ]
+ },
+ {
+  "headword": "license",
+  "pos": "n",
+  "meaningZh": "n. 执照；许可证；特许\nvt. 许可；特许",
+  "inflections": [
+   "licensed",
+   "licensing",
+   "licenses"
+  ]
+ },
+ {
+  "headword": "lie",
+  "pos": "n",
+  "meaningZh": "n. 谎言；假象；位置\nvi. 躺着；说谎；位于；展现",
+  "inflections": [
+   "lay",
+   "lying",
+   "lies",
+   "lain"
+  ]
+ },
+ {
+  "headword": "life",
+  "pos": "n",
+  "meaningZh": "n. 生活；生命；人生；世事",
+  "inflections": [
+   "lives"
+  ]
+ },
+ {
+  "headword": "lifestyle",
+  "pos": "n",
+  "meaningZh": "n. 生活方式",
+  "inflections": [
+   "lifestyles"
+  ]
+ },
+ {
+  "headword": "lift",
+  "pos": "n",
+  "meaningZh": "n. 举起；帮助；昂扬；电梯\nvt. 升高；提高；鼓舞；清偿",
+  "inflections": [
+   "lifted",
+   "lifting",
+   "lifts"
+  ]
+ },
+ {
+  "headword": "light",
+  "pos": "n",
+  "meaningZh": "n. 光；光亮；灯；日光\na. 轻的；少量的；轻微的；轻快的",
+  "inflections": [
+   "lights",
+   "lit",
+   "lighter",
+   "lighting",
+   "lightest"
+  ]
+ },
+ {
+  "headword": "lightning",
+  "pos": "n",
+  "meaningZh": "n. 闪电\nvi. 闪电",
+  "inflections": [
+   "lightnings"
+  ]
+ },
+ {
+  "headword": "like",
+  "pos": "a",
+  "meaningZh": "a. 相似的；同样的\nvt. 喜欢；愿意；想",
+  "inflections": [
+   "liked",
+   "likes",
+   "liking"
+  ]
+ },
+ {
+  "headword": "likely",
+  "pos": "a",
+  "meaningZh": "a. 有可能的；合适的；前途有望的\nadv. 或许；可能",
+  "inflections": [
+   "likeliest"
+  ]
+ },
+ {
+  "headword": "limit",
+  "pos": "n",
+  "meaningZh": "n. 界限；边界；限度；极限\nvt. 限制；限定",
+  "inflections": [
+   "limits",
+   "limited",
+   "limiting"
+  ]
+ },
+ {
+  "headword": "limited",
+  "pos": "a",
+  "meaningZh": "a. 有限制的；有限的；有限责任的\nn. 特别快车",
+  "inflections": [
+   "limit",
+   "dp"
+  ]
+ },
+ {
+  "headword": "line",
+  "pos": "n",
+  "meaningZh": "n. 列；线；绳；电线\nvt. 排成一行；顺...排列；划线于；加衬里",
+  "inflections": [
+   "lines",
+   "lined",
+   "lining"
+  ]
+ },
+ {
+  "headword": "link",
+  "pos": "n",
+  "meaningZh": "n. 环；连结物；链接；火把\nvt. 连结；联合；挽住",
+  "inflections": [
+   "linked",
+   "links",
+   "linking"
+  ]
+ },
+ {
+  "headword": "lion",
+  "pos": "n",
+  "meaningZh": "n. 狮子；狮子(星)座；国际狮子会会员",
+  "inflections": [
+   "lions"
+  ]
+ },
+ {
+  "headword": "lip",
+  "pos": "n",
+  "meaningZh": "n. 唇；口缘；唇状构造\nvt. 以嘴唇碰；轻轻说出",
+  "inflections": [
+   "lips",
+   "lipped"
+  ]
+ },
+ {
+  "headword": "liquid",
+  "pos": "n",
+  "meaningZh": "n. 液体；流体；流音\na. 液体的；透明的；明亮的；流动的",
+  "inflections": [
+   "liquids"
+  ]
+ },
+ {
+  "headword": "list",
+  "pos": "n",
+  "meaningZh": "n. 目录；名单；明细表；布条\nvt. 列出；列于表上；记入名单内；装布条",
+  "inflections": [
+   "lists",
+   "listed",
+   "listing"
+  ]
+ },
+ {
+  "headword": "listen",
+  "pos": "vi",
+  "meaningZh": "vi. 听；倾听；听从\nn. 听；倾听",
+  "inflections": [
+   "listened",
+   "listening",
+   "listens"
+  ]
+ },
+ {
+  "headword": "literally",
+  "pos": "adv",
+  "meaningZh": "adv. 逐字地；按照字面上地；不夸张地",
+  "inflections": []
+ },
+ {
+  "headword": "literary",
+  "pos": "a",
+  "meaningZh": "a. 文学的；文艺的；精通文学的",
+  "inflections": []
+ },
+ {
+  "headword": "literature",
+  "pos": "n",
+  "meaningZh": "n. 文学；文艺；著作",
+  "inflections": [
+   "literatures"
+  ]
+ },
+ {
+  "headword": "litter",
+  "pos": "n",
+  "meaningZh": "n. 垃圾；杂乱；轿；担架\nvt. 乱丢；铺草；弄乱",
+  "inflections": [
+   "littered",
+   "litters",
+   "littering"
+  ]
+ },
+ {
+  "headword": "little",
+  "pos": "n",
+  "meaningZh": "n. 一点点；少许；一会儿；短时间\na. 小的；很少的；幼小的；琐碎的",
+  "inflections": []
+ },
+ {
+  "headword": "live",
+  "pos": "a",
+  "meaningZh": "a. 活的；生动的；精力充沛的；实况转播的\nvi. 活；生存；居住",
+  "inflections": [
+   "lived",
+   "living",
+   "lives"
+  ]
+ },
+ {
+  "headword": "lively",
+  "pos": "a",
+  "meaningZh": "a. 活泼的；鲜明的；生动的",
+  "inflections": [
+   "livelier",
+   "liveliest"
+  ]
+ },
+ {
+  "headword": "livestock",
+  "pos": "n",
+  "meaningZh": "n. 家畜",
+  "inflections": []
+ },
+ {
+  "headword": "living",
+  "pos": "n",
+  "meaningZh": "n. 生活；生计；生存\na. 活的；逼真的；现存的",
+  "inflections": [
+   "live",
+   "i",
+   "livings"
+  ]
+ },
+ {
+  "headword": "load",
+  "pos": "n",
+  "meaningZh": "n. 负荷；担子；重担；装载量\nvt. 装载；装填；使担负",
+  "inflections": [
+   "loads",
+   "loaded",
+   "loading"
+  ]
+ },
+ {
+  "headword": "loan",
+  "pos": "n",
+  "meaningZh": "n. 贷款；借出\nv. 借；供应货款；借给",
+  "inflections": [
+   "loans",
+   "loaned",
+   "loaning"
+  ]
+ },
+ {
+  "headword": "local",
+  "pos": "a",
+  "meaningZh": "a. 地方性的；当地的；局部的；乡土的\nn. 当地居民；本地新闻；局部",
+  "inflections": [
+   "locals"
+  ]
+ },
+ {
+  "headword": "location",
+  "pos": "n",
+  "meaningZh": "n. 位置；场所；特定区域",
+  "inflections": [
+   "locations"
+  ]
+ },
+ {
+  "headword": "lock",
+  "pos": "n",
+  "meaningZh": "n. 锁；刹车；水闸；一缕头发\nvt. 锁；锁上；拘禁；隐藏",
+  "inflections": [
+   "locked",
+   "locks",
+   "locking"
+  ]
+ },
+ {
+  "headword": "log",
+  "pos": "n",
+  "meaningZh": "n. 记录；圆木；日志；计程仪\nvt. 伐木；切；航行",
+  "inflections": [
+   "logs",
+   "logged",
+   "logging"
+  ]
+ },
+ {
+  "headword": "logical",
+  "pos": "a",
+  "meaningZh": "a. 合乎逻辑的；合理的",
+  "inflections": [
+   "logicals"
+  ]
+ },
+ {
+  "headword": "lonely",
+  "pos": "a",
+  "meaningZh": "a. 孤单的；孤寂的；荒凉的",
+  "inflections": [
+   "loneliest",
+   "lonelier"
+  ]
+ },
+ {
+  "headword": "long",
+  "pos": "a",
+  "meaningZh": "a. 长的；长久的；冗长的；做多头的\nvi. 渴望；热望；极想",
+  "inflections": [
+   "longer",
+   "longest",
+   "longed",
+   "longing",
+   "longs"
+  ]
+ },
+ {
+  "headword": "look",
+  "pos": "n",
+  "meaningZh": "n. 一看；神色；样子；面容\nvi. 看；注意；朝着；显得",
+  "inflections": [
+   "looked",
+   "looking",
+   "looks"
+  ]
+ },
+ {
+  "headword": "loose",
+  "pos": "n",
+  "meaningZh": "n. 发射；放任；放纵\na. 宽松的；松的；宽的；不牢固的",
+  "inflections": [
+   "loosed",
+   "loosing",
+   "looses"
+  ]
+ },
+ {
+  "headword": "lose",
+  "pos": "vt",
+  "meaningZh": "vt. 遗失；损失；丢失；使失去\nvi. 受损失；失败",
+  "inflections": [
+   "lost",
+   "losing",
+   "loses"
+  ]
+ },
+ {
+  "headword": "loss",
+  "pos": "n",
+  "meaningZh": "n. 损失；遗失；失败；输",
+  "inflections": [
+   "losses"
+  ]
+ },
+ {
+  "headword": "lost",
+  "pos": "a",
+  "meaningZh": "a. 失去的；遗失的；迷惑的\nlose的过去式和过去分词",
+  "inflections": [
+   "lose",
+   "dp"
+  ]
+ },
+ {
+  "headword": "lot",
+  "pos": "n",
+  "meaningZh": "n. 运气；签；抽签；份额\nvt. 划分",
+  "inflections": [
+   "lotting",
+   "lotted",
+   "lots"
+  ]
+ },
+ {
+  "headword": "loud",
+  "pos": "a",
+  "meaningZh": "a. 大声的；不断的；喧吵的\nadv. 高声地；大声地",
+  "inflections": [
+   "louder",
+   "loudest"
+  ]
+ },
+ {
+  "headword": "love",
+  "pos": "n",
+  "meaningZh": "n. 爱；恋爱；爱情；爱好\nvt. 爱；爱好；爱慕",
+  "inflections": [
+   "loved",
+   "loves",
+   "loving"
+  ]
+ },
+ {
+  "headword": "lovely",
+  "pos": "a",
+  "meaningZh": "a. 可爱的；有趣的",
+  "inflections": [
+   "loveliest",
+   "lovelier",
+   "lovelies"
+  ]
+ },
+ {
+  "headword": "low",
+  "pos": "n",
+  "meaningZh": "n. 低点；低价；低；牛叫声\na. 低的；消沉的；低等的；浅的",
+  "inflections": [
+   "lower",
+   "lowest",
+   "lows",
+   "lowed",
+   "lowing"
+  ]
+ },
+ {
+  "headword": "lower",
+  "pos": "a",
+  "meaningZh": "a. 低的；下级的；下层的\nvi. 降低；跌落；减弱",
+  "inflections": [
+   "low",
+   "r",
+   "lowered",
+   "lowering",
+   "lowers"
+  ]
+ },
+ {
+  "headword": "loyal",
+  "pos": "a",
+  "meaningZh": "a. 忠诚的；忠实的；忠贞的",
+  "inflections": []
+ },
+ {
+  "headword": "luck",
+  "pos": "n",
+  "meaningZh": "n. 运气；幸运；好运；侥幸\nvi. 靠好运成功",
+  "inflections": []
+ },
+ {
+  "headword": "lucky",
+  "pos": "a",
+  "meaningZh": "a. 幸运的；吉祥的；好运的；侥幸的",
+  "inflections": [
+   "luckier",
+   "luckiest"
+  ]
+ },
+ {
+  "headword": "lunar",
+  "pos": "a",
+  "meaningZh": "a. 阴历的；月的；微亮的(指光)",
+  "inflections": []
+ },
+ {
+  "headword": "lunch",
+  "pos": "n",
+  "meaningZh": "n. 午餐",
+  "inflections": [
+   "lunches",
+   "lunched",
+   "lunching"
+  ]
+ },
+ {
+  "headword": "lung",
+  "pos": "n",
+  "meaningZh": "n. 肺；肺脏；空地",
+  "inflections": [
+   "lungs",
+   "lunging"
+  ]
+ },
+ {
+  "headword": "luxury",
+  "pos": "n",
+  "meaningZh": "n. 奢侈；豪华\na. 奢侈的；豪华的",
+  "inflections": [
+   "luxuries"
+  ]
+ },
+ {
+  "headword": "machine",
+  "pos": "n",
+  "meaningZh": "n. 机器；机械装置；机构；自动售货机\nvt. 以机器制造",
+  "inflections": [
+   "machines",
+   "machined",
+   "machining"
+  ]
+ },
+ {
+  "headword": "mad",
+  "pos": "a",
+  "meaningZh": "a. 疯狂的；发疯的；生气的；愚蠢的\nn. 狂怒",
+  "inflections": [
+   "madder",
+   "maddest",
+   "mads"
+  ]
+ },
+ {
+  "headword": "madam",
+  "pos": "n",
+  "meaningZh": "n. 女士；夫人",
+  "inflections": [
+   "madams"
+  ]
+ },
+ {
+  "headword": "magazine",
+  "pos": "n",
+  "meaningZh": "n. 杂志；仓库；弹盒；胶卷盒",
+  "inflections": [
+   "magazines"
+  ]
+ },
+ {
+  "headword": "magic",
+  "pos": "n",
+  "meaningZh": "n. 魔术；魔法\na. 魔术的；有魔力的；不可思议的",
+  "inflections": [
+   "magics"
+  ]
+ },
+ {
+  "headword": "magnificent",
+  "pos": "a",
+  "meaningZh": "a. 华丽的；高尚的；宏伟的",
+  "inflections": []
+ },
+ {
+  "headword": "mail",
+  "pos": "n",
+  "meaningZh": "n. 邮件；邮政；邮递；盔甲\nvt. 邮寄；给...穿盔甲",
+  "inflections": [
+   "mailed",
+   "mails",
+   "mailing"
+  ]
+ },
+ {
+  "headword": "main",
+  "pos": "n",
+  "meaningZh": "n. 主要部分；干线；体力；力量\na. 主要的；重要的；全力的",
+  "inflections": []
+ },
+ {
+  "headword": "maintain",
+  "pos": "vt",
+  "meaningZh": "vt. 维持；维修；保持；坚持",
+  "inflections": [
+   "maintained",
+   "maintaining",
+   "maintains"
+  ]
+ },
+ {
+  "headword": "major",
+  "pos": "n",
+  "meaningZh": "n. 主修课；成年人；陆军少校\na. 主要的；较多的；大部分的；成年的",
+  "inflections": [
+   "majors",
+   "majoring",
+   "majored"
+  ]
+ },
+ {
+  "headword": "majority",
+  "pos": "n",
+  "meaningZh": "n. 多数；大半",
+  "inflections": [
+   "majorities"
+  ]
+ },
+ {
+  "headword": "make",
+  "pos": "vt",
+  "meaningZh": "vt. 制造；安排；创造；构成\nvi. 开始；前进；增大；被制造",
+  "inflections": [
+   "made",
+   "making",
+   "makes"
+  ]
+ },
+ {
+  "headword": "male",
+  "pos": "n",
+  "meaningZh": "n. 男人；雄性动物\na. 男性的；雄性的；有力的",
+  "inflections": [
+   "males"
+  ]
+ },
+ {
+  "headword": "mall",
+  "pos": "n",
+  "meaningZh": "n. 林荫路",
+  "inflections": [
+   "malls",
+   "malling"
+  ]
+ },
+ {
+  "headword": "man",
+  "pos": "n",
+  "meaningZh": "n. 男人；人类；人\nvt. 为...配备人手；操纵；使振奋",
+  "inflections": [
+   "men",
+   "manned",
+   "manning",
+   "mans"
+  ]
+ },
+ {
+  "headword": "manage",
+  "pos": "vi",
+  "meaningZh": "vi. 处理\nvt. 管理；控制；维持；达成",
+  "inflections": [
+   "managed",
+   "manages",
+   "managing"
+  ]
+ },
+ {
+  "headword": "manager",
+  "pos": "n",
+  "meaningZh": "n. 经理；管理员；管理器",
+  "inflections": [
+   "managers"
+  ]
+ },
+ {
+  "headword": "mankind",
+  "pos": "n",
+  "meaningZh": "n. 人类；男性",
+  "inflections": []
+ },
+ {
+  "headword": "manner",
+  "pos": "n",
+  "meaningZh": "n. 样子；礼貌；风格",
+  "inflections": [
+   "manners"
+  ]
+ },
+ {
+  "headword": "many",
+  "pos": "n",
+  "meaningZh": "n. 多数；多数人\na. 许多的",
+  "inflections": []
+ },
+ {
+  "headword": "map",
+  "pos": "n",
+  "meaningZh": "n. 地图；天体图；映像\nvt. 映射；绘制...地图；计划",
+  "inflections": [
+   "maps",
+   "mapped",
+   "mapping"
+  ]
+ },
+ {
+  "headword": "marathon",
+  "pos": "n",
+  "meaningZh": "n. 马拉松；耐力的考验",
+  "inflections": [
+   "marathons"
+  ]
+ },
+ {
+  "headword": "march",
+  "pos": "n",
+  "meaningZh": "n. 三月；进行；行军；步伐\nvi. 进军；前进；交界",
+  "inflections": [
+   "marched",
+   "marches",
+   "marching"
+  ]
+ },
+ {
+  "headword": "marine",
+  "pos": "n",
+  "meaningZh": "n. 舰队；水兵；海景画\na. 海的；海产的；海底的；船舶的",
+  "inflections": [
+   "marines"
+  ]
+ },
+ {
+  "headword": "mark",
+  "pos": "n",
+  "meaningZh": "n. 标志；分数；马克；痕迹\nvt. 做标记于；留意；打分数；表明",
+  "inflections": [
+   "marks",
+   "marked",
+   "marking"
+  ]
+ },
+ {
+  "headword": "market",
+  "pos": "n",
+  "meaningZh": "n. 市场；交易；集市；推销地区\nvt. 在市场上交易；使上市；销售",
+  "inflections": [
+   "markets",
+   "marketed",
+   "marketing"
+  ]
+ },
+ {
+  "headword": "marriage",
+  "pos": "n",
+  "meaningZh": "n. 婚姻；结婚；婚礼；合并",
+  "inflections": [
+   "marriages"
+  ]
+ },
+ {
+  "headword": "marry",
+  "pos": "vt",
+  "meaningZh": "vt. 与...结婚；娶；嫁\nvi. 结婚",
+  "inflections": [
+   "married",
+   "marrying",
+   "marries"
+  ]
+ },
+ {
+  "headword": "mass",
+  "pos": "n",
+  "meaningZh": "n. 块；大多数；质量；大量\na. 群众的；大规模的；整个的",
+  "inflections": [
+   "masses",
+   "massing",
+   "massed"
+  ]
+ },
+ {
+  "headword": "massive",
+  "pos": "a",
+  "meaningZh": "a. 大而重的；宽大的；宏伟的",
+  "inflections": []
+ },
+ {
+  "headword": "master",
+  "pos": "n",
+  "meaningZh": "n. 主人；硕士；大师；母机\na. 主人的；主要的",
+  "inflections": [
+   "masters",
+   "mastered",
+   "mastering"
+  ]
+ },
+ {
+  "headword": "match",
+  "pos": "n",
+  "meaningZh": "n. 比赛；火柴；对手\nvt. 使相配；使比赛；与...竞争",
+  "inflections": [
+   "matches",
+   "matched",
+   "matching"
+  ]
+ },
+ {
+  "headword": "material",
+  "pos": "n",
+  "meaningZh": "n. 材料；物资；素材；布料\na. 物质的；肉体的；重要的",
+  "inflections": [
+   "materials"
+  ]
+ },
+ {
+  "headword": "maths",
+  "pos": "n",
+  "meaningZh": "n. 数学",
+  "inflections": []
+ },
+ {
+  "headword": "matter",
+  "pos": "n",
+  "meaningZh": "n. 事件；物质；原因；素材\nvi. 有关系",
+  "inflections": [
+   "matters",
+   "mattered"
+  ]
+ },
+ {
+  "headword": "mature",
+  "pos": "a",
+  "meaningZh": "a. 成熟的；到期的；充分考虑的\nvt. 使成熟",
+  "inflections": [
+   "matures",
+   "matured",
+   "maturing",
+   "maturer"
+  ]
+ },
+ {
+  "headword": "maximum",
+  "pos": "n",
+  "meaningZh": "n. 极点；最大量；极大\na. 最高的；最大的；最大极限的",
+  "inflections": [
+   "maxima"
+  ]
+ },
+ {
+  "headword": "may",
+  "pos": "n",
+  "meaningZh": "n. 五月\naux. 愿能；可以；愿意",
+  "inflections": []
+ },
+ {
+  "headword": "maybe",
+  "pos": "adv",
+  "meaningZh": "adv. 也许；大概\nn. 可能性",
+  "inflections": []
+ },
+ {
+  "headword": "me",
+  "pos": "pron",
+  "meaningZh": "pron. 我",
+  "inflections": [
+   "mes"
+  ]
+ },
+ {
+  "headword": "meal",
+  "pos": "n",
+  "meaningZh": "n. 一餐；膳食；粗粉\nvi. 进餐",
+  "inflections": [
+   "meals"
+  ]
+ },
+ {
+  "headword": "mean",
+  "pos": "a",
+  "meaningZh": "a. 低劣的；卑贱的；简陋的；吝啬的\nvt. 意谓；想要；意欲；预定",
+  "inflections": [
+   "means",
+   "meant",
+   "meaning"
+  ]
+ },
+ {
+  "headword": "meaning",
+  "pos": "n",
+  "meaningZh": "n. 意义；含义；目的；意图\na. 意味深长的",
+  "inflections": [
+   "mean",
+   "i",
+   "meanings"
+  ]
+ },
+ {
+  "headword": "means",
+  "pos": "n",
+  "meaningZh": "n. 方法；手段；工具；财产",
+  "inflections": [
+   "mean",
+   "3"
+  ]
+ },
+ {
+  "headword": "meanwhile",
+  "pos": "n",
+  "meaningZh": "n. 其时；其间\nadv. 同时；于此时",
+  "inflections": []
+ },
+ {
+  "headword": "measure",
+  "pos": "n",
+  "meaningZh": "n. 尺寸；量度器；量度标准；测量\nvt. 测量；测度；估量；权衡",
+  "inflections": [
+   "measures",
+   "measured",
+   "measuring"
+  ]
+ },
+ {
+  "headword": "meat",
+  "pos": "n",
+  "meaningZh": "n. 肉；餐；食物",
+  "inflections": [
+   "meats"
+  ]
+ },
+ {
+  "headword": "mechanic",
+  "pos": "n",
+  "meaningZh": "n. 机械工；技工\na. 手工的",
+  "inflections": [
+   "mechanics"
+  ]
+ },
+ {
+  "headword": "medal",
+  "pos": "n",
+  "meaningZh": "n. 奖牌；勋章\nvt. 授勋予",
+  "inflections": [
+   "medals"
+  ]
+ },
+ {
+  "headword": "medical",
+  "pos": "n",
+  "meaningZh": "n. 医生；体格检查\na. 医学的；内科的；药的",
+  "inflections": [
+   "medicals"
+  ]
+ },
+ {
+  "headword": "medicine",
+  "pos": "n",
+  "meaningZh": "n. 药；医学；内科\nvt. 给...用药",
+  "inflections": [
+   "medicines"
+  ]
+ },
+ {
+  "headword": "medium",
+  "pos": "n",
+  "meaningZh": "n. 媒体；方法；媒介\na. 半生熟的；中间的",
+  "inflections": [
+   "mediums"
+  ]
+ },
+ {
+  "headword": "meet",
+  "pos": "n",
+  "meaningZh": "n. 会；集会\na. 适宜的；合适的",
+  "inflections": [
+   "met",
+   "meeting",
+   "meets"
+  ]
+ },
+ {
+  "headword": "meeting",
+  "pos": "n",
+  "meaningZh": "n. 会议；会面",
+  "inflections": [
+   "meet",
+   "i",
+   "meetings"
+  ]
+ },
+ {
+  "headword": "member",
+  "pos": "n",
+  "meaningZh": "n. 成员；会员",
+  "inflections": [
+   "members"
+  ]
+ },
+ {
+  "headword": "membership",
+  "pos": "n",
+  "meaningZh": "n. 会员的资格；全体会员；会员数目",
+  "inflections": [
+   "memberships"
+  ]
+ },
+ {
+  "headword": "memorial",
+  "pos": "n",
+  "meaningZh": "n. 纪念物；请愿书\na. 记念的；记忆的",
+  "inflections": [
+   "memorials"
+  ]
+ },
+ {
+  "headword": "memory",
+  "pos": "n",
+  "meaningZh": "n. 记忆；记忆力；回忆；纪念\nn. 内存",
+  "inflections": [
+   "memories"
+  ]
+ },
+ {
+  "headword": "mental",
+  "pos": "a",
+  "meaningZh": "a. 心智的；精神病的；心理的；颏的\nn. 精神病患者",
+  "inflections": []
+ },
+ {
+  "headword": "mention",
+  "pos": "n",
+  "meaningZh": "n. 提到；言及；陈述\nvt. 提到；提及",
+  "inflections": [
+   "mentioned",
+   "mentioning",
+   "mentions"
+  ]
+ },
+ {
+  "headword": "menu",
+  "pos": "n",
+  "meaningZh": "n. 菜单；(功能)选择单",
+  "inflections": [
+   "menus"
+  ]
+ },
+ {
+  "headword": "mercy",
+  "pos": "n",
+  "meaningZh": "n. 仁慈；宽恕；慈悲；怜悯",
+  "inflections": [
+   "mercies"
+  ]
+ },
+ {
+  "headword": "merely",
+  "pos": "adv",
+  "meaningZh": "adv. 只",
+  "inflections": []
+ },
+ {
+  "headword": "merry",
+  "pos": "a",
+  "meaningZh": "a. 快乐的；愉快的；嬉戏作乐的",
+  "inflections": [
+   "merrier",
+   "merriest"
+  ]
+ },
+ {
+  "headword": "mess",
+  "pos": "n",
+  "meaningZh": "n. 食堂；伙食；用膳；一份食品\nvt. 将...弄糟；妨碍；使紊乱；使就餐",
+  "inflections": [
+   "messing",
+   "messed",
+   "messes"
+  ]
+ },
+ {
+  "headword": "message",
+  "pos": "n",
+  "meaningZh": "n. 消息；通讯；讯息；教训\nvt. 通知",
+  "inflections": [
+   "messages",
+   "messaging",
+   "messaged"
+  ]
+ },
+ {
+  "headword": "metal",
+  "pos": "n",
+  "meaningZh": "n. 金属；金属制品；合金；本质\na. 金属制的",
+  "inflections": [
+   "metals",
+   "metaling",
+   "metaled"
+  ]
+ },
+ {
+  "headword": "metaphor",
+  "pos": "n",
+  "meaningZh": "n. 隐喻",
+  "inflections": [
+   "metaphors"
+  ]
+ },
+ {
+  "headword": "method",
+  "pos": "n",
+  "meaningZh": "n. 方法；办法；条理；秩序",
+  "inflections": [
+   "methods"
+  ]
+ },
+ {
+  "headword": "metre",
+  "pos": "n",
+  "meaningZh": "n. 公尺；格律；韵律",
+  "inflections": [
+   "metres"
+  ]
+ },
+ {
+  "headword": "microscope",
+  "pos": "n",
+  "meaningZh": "n. 显微镜",
+  "inflections": [
+   "microscopes",
+   "microscoping"
+  ]
+ },
+ {
+  "headword": "middle",
+  "pos": "n",
+  "meaningZh": "n. 中央；中间；腰部\na. 中央的；中庸的；中间的",
+  "inflections": [
+   "middles",
+   "middling",
+   "middled"
+  ]
+ },
+ {
+  "headword": "midnight",
+  "pos": "n",
+  "meaningZh": "n. 午夜；子夜；半夜\na. 午夜的；半夜的",
+  "inflections": [
+   "midnights"
+  ]
+ },
+ {
+  "headword": "might",
+  "pos": "n",
+  "meaningZh": "n. 力量；权力\naux. 可能；也许",
+  "inflections": []
+ },
+ {
+  "headword": "migration",
+  "pos": "n",
+  "meaningZh": "n. 移民；移往；移动",
+  "inflections": [
+   "migrations"
+  ]
+ },
+ {
+  "headword": "mild",
+  "pos": "a",
+  "meaningZh": "a. 温和的；温柔的；淡味的；适度的",
+  "inflections": [
+   "milder",
+   "mildest",
+   "milds"
+  ]
+ },
+ {
+  "headword": "mile",
+  "pos": "n",
+  "meaningZh": "n. 英里；很大距离",
+  "inflections": [
+   "miles"
+  ]
+ },
+ {
+  "headword": "military",
+  "pos": "n",
+  "meaningZh": "n. 军队\na. 军事的；军人的；适于战争的",
+  "inflections": []
+ },
+ {
+  "headword": "milk",
+  "pos": "n",
+  "meaningZh": "n. 奶；乳状物\nvt. 挤乳；榨取",
+  "inflections": [
+   "milked",
+   "milking",
+   "milks"
+  ]
+ },
+ {
+  "headword": "millimetre",
+  "pos": "n",
+  "meaningZh": "n. 毫米",
+  "inflections": [
+   "millimetres"
+  ]
+ },
+ {
+  "headword": "million",
+  "pos": "n",
+  "meaningZh": "n. 百万；无数\nnum. 百万",
+  "inflections": []
+ },
+ {
+  "headword": "mind",
+  "pos": "n",
+  "meaningZh": "n. 思想；愿望；智力；记忆\nvi. 介意；注意；留心",
+  "inflections": [
+   "minds",
+   "minded",
+   "minding"
+  ]
+ },
+ {
+  "headword": "mine",
+  "pos": "n",
+  "meaningZh": "n. 矿；矿藏；地雷\nvt. 挖掘；开采；在...布雷；破坏",
+  "inflections": [
+   "mines",
+   "mining",
+   "mined"
+  ]
+ },
+ {
+  "headword": "mineral",
+  "pos": "n",
+  "meaningZh": "n. 矿物；无机物；苏打水\na. 矿物的；似矿物的",
+  "inflections": [
+   "minerals"
+  ]
+ },
+ {
+  "headword": "minimum",
+  "pos": "a",
+  "meaningZh": "a. 最小的；最低的\nn. 最小值",
+  "inflections": [
+   "minima"
+  ]
+ },
+ {
+  "headword": "minister",
+  "pos": "n",
+  "meaningZh": "n. 部长；牧师；公使\nvi. 服侍；救助；主持宗教仪式",
+  "inflections": [
+   "ministers",
+   "ministering",
+   "ministered"
+  ]
+ },
+ {
+  "headword": "minor",
+  "pos": "n",
+  "meaningZh": "n. 未成年人；副修科目\na. 较小的；二流的；未成年的",
+  "inflections": [
+   "minors"
+  ]
+ },
+ {
+  "headword": "minority",
+  "pos": "n",
+  "meaningZh": "n. 少数；未成年；少数民族\na. 少数的；属于少数派的",
+  "inflections": [
+   "minorities"
+  ]
+ },
+ {
+  "headword": "minute",
+  "pos": "n",
+  "meaningZh": "n. 分；分钟；片刻；备忘录\nvt. 记录；摘录；测定时间",
+  "inflections": [
+   "minutes"
+  ]
+ },
+ {
+  "headword": "miracle",
+  "pos": "n",
+  "meaningZh": "n. 奇迹；奇事",
+  "inflections": [
+   "miracles"
+  ]
+ },
+ {
+  "headword": "mirror",
+  "pos": "n",
+  "meaningZh": "n. 镜子；写真；典范\nvt. 反映；映出",
+  "inflections": [
+   "mirrors",
+   "mirrored",
+   "mirroring"
+  ]
+ },
+ {
+  "headword": "Miss",
+  "pos": "n",
+  "meaningZh": "n. 失误；避免；失败；小姐\nvt. 未得到；未达到；未听到；未觉察",
+  "inflections": [
+   "missed",
+   "missing",
+   "misses"
+  ]
+ },
+ {
+  "headword": "miss",
+  "pos": "n",
+  "meaningZh": "n. 失误；避免；失败；小姐\nvt. 未得到；未达到；未听到；未觉察",
+  "inflections": [
+   "missed",
+   "missing",
+   "misses"
+  ]
+ },
+ {
+  "headword": "missile",
+  "pos": "n",
+  "meaningZh": "n. 发射物；导弹；飞弹；火箭\na. 可发射的",
+  "inflections": [
+   "missiles"
+  ]
+ },
+ {
+  "headword": "missing",
+  "pos": "a",
+  "meaningZh": "a. 不见的；缺少的",
+  "inflections": [
+   "miss",
+   "i"
+  ]
+ },
+ {
+  "headword": "mission",
+  "pos": "n",
+  "meaningZh": "n. 任务；代表团；使命；传教团\nvt. 派遣；向...传教",
+  "inflections": [
+   "missions"
+  ]
+ },
+ {
+  "headword": "mist",
+  "pos": "n",
+  "meaningZh": "n. 雾；迷蒙；朦胧不清\nvt. 使模糊；使蒙上雾",
+  "inflections": [
+   "mists",
+   "misted",
+   "misting"
+  ]
+ },
+ {
+  "headword": "mistake",
+  "pos": "n",
+  "meaningZh": "n. 错误；误会\nvi. 犯错；误认",
+  "inflections": [
+   "mistakes",
+   "mistaken",
+   "mistaking",
+   "mistook"
+  ]
+ },
+ {
+  "headword": "mix",
+  "pos": "n",
+  "meaningZh": "n. 混合物；混乱；糊涂\nvt. 使混合；弄混；使结合；混淆",
+  "inflections": [
+   "mixed",
+   "mixing",
+   "mixes"
+  ]
+ },
+ {
+  "headword": "mixture",
+  "pos": "n",
+  "meaningZh": "n. 混合；混淆；混合物",
+  "inflections": [
+   "mixtures"
+  ]
+ },
+ {
+  "headword": "mobile",
+  "pos": "a",
+  "meaningZh": "a. 移动的；易变的；机动的\nn. 活动物体",
+  "inflections": [
+   "mobiles"
+  ]
+ },
+ {
+  "headword": "mobile phone",
+  "pos": null,
+  "meaningZh": "移动电话",
+  "inflections": []
+ },
+ {
+  "headword": "mode",
+  "pos": "n",
+  "meaningZh": "n. 模态；调式；样式；文体",
+  "inflections": [
+   "modes"
+  ]
+ },
+ {
+  "headword": "model",
+  "pos": "n",
+  "meaningZh": "n. 模型；模范；模特儿\na. 模范的；作模型用的",
+  "inflections": [
+   "models",
+   "modelled",
+   "modelling"
+  ]
+ },
+ {
+  "headword": "modern",
+  "pos": "n",
+  "meaningZh": "n. 现代人；有思想的人\na. 现代的；时髦的",
+  "inflections": [
+   "moderns"
+  ]
+ },
+ {
+  "headword": "modernization",
+  "pos": "n",
+  "meaningZh": "n. 现代化",
+  "inflections": [
+   "modernizations"
+  ]
+ },
+ {
+  "headword": "modest",
+  "pos": "a",
+  "meaningZh": "a. 谦逊的；羞怯的；端庄的；适度的",
+  "inflections": []
+ },
+ {
+  "headword": "modify",
+  "pos": "vt",
+  "meaningZh": "vt. 修正；变更；修饰；缓和\nvi. 被修改",
+  "inflections": [
+   "modified",
+   "modifying",
+   "modifies"
+  ]
+ },
+ {
+  "headword": "moment",
+  "pos": "n",
+  "meaningZh": "n. 片刻；瞬间；重要；阶段",
+  "inflections": [
+   "moments"
+  ]
+ },
+ {
+  "headword": "money",
+  "pos": "n",
+  "meaningZh": "n. 金钱；一笔款；财富；货币",
+  "inflections": [
+   "moneys"
+  ]
+ },
+ {
+  "headword": "monitor",
+  "pos": "n",
+  "meaningZh": "n. 监督器；级长；监听员；班长\nv. 监视；监听；监督",
+  "inflections": [
+   "monitored",
+   "monitoring",
+   "monitors"
+  ]
+ },
+ {
+  "headword": "monkey",
+  "pos": "n",
+  "meaningZh": "n. 猴子；猿；打桩锤\nvi. 淘气；胡闹",
+  "inflections": [
+   "monkeys",
+   "monkeying",
+   "monkeyed"
+  ]
+ },
+ {
+  "headword": "month",
+  "pos": "n",
+  "meaningZh": "n. 月",
+  "inflections": [
+   "months"
+  ]
+ },
+ {
+  "headword": "monthly",
+  "pos": "n",
+  "meaningZh": "n. 月刊\na. 每月的；每月一次的",
+  "inflections": [
+   "monthlies"
+  ]
+ },
+ {
+  "headword": "monument",
+  "pos": "n",
+  "meaningZh": "n. 纪念碑；纪念物；石碑",
+  "inflections": [
+   "monuments"
+  ]
+ },
+ {
+  "headword": "mood",
+  "pos": "n",
+  "meaningZh": "n. 心情；气氛；生气；基调",
+  "inflections": [
+   "moods"
+  ]
+ },
+ {
+  "headword": "moon",
+  "pos": "n",
+  "meaningZh": "n. 月亮；月球；月光\nvi. 闲荡",
+  "inflections": [
+   "moons",
+   "mooning",
+   "mooned"
+  ]
+ },
+ {
+  "headword": "moral",
+  "pos": "n",
+  "meaningZh": "n. 道德；品行；寓意\na. 道德的；品性端正的；精神上的",
+  "inflections": [
+   "morals"
+  ]
+ },
+ {
+  "headword": "more",
+  "pos": "n",
+  "meaningZh": "n. 更多\na. 多的；程度较大的；更大的",
+  "inflections": []
+ },
+ {
+  "headword": "moreover",
+  "pos": "adv",
+  "meaningZh": "adv. 而且；此外",
+  "inflections": []
+ },
+ {
+  "headword": "morning",
+  "pos": "n",
+  "meaningZh": "n. 早晨；早上；初期",
+  "inflections": [
+   "mornings"
+  ]
+ },
+ {
+  "headword": "mosquito",
+  "pos": "n",
+  "meaningZh": "n. 蚊子",
+  "inflections": [
+   "mosquitos"
+  ]
+ },
+ {
+  "headword": "most",
+  "pos": "n",
+  "meaningZh": "n. 最多；最大\na. 大多数的；几乎全部的；最多的",
+  "inflections": []
+ },
+ {
+  "headword": "mostly",
+  "pos": "adv",
+  "meaningZh": "adv. 大概；大部分；主要",
+  "inflections": []
+ },
+ {
+  "headword": "mother",
+  "pos": "n",
+  "meaningZh": "n. 母亲；修女院长\nvt. 产生；照看；收养",
+  "inflections": [
+   "mothers",
+   "mothering",
+   "mothered"
+  ]
+ },
+ {
+  "headword": "motion",
+  "pos": "n",
+  "meaningZh": "n. 移动；手势；动作；意向\nv. 打手势",
+  "inflections": [
+   "motions",
+   "motioned",
+   "motioning"
+  ]
+ },
+ {
+  "headword": "motivate",
+  "pos": "vt",
+  "meaningZh": "vt. 给与动机；刺激；提高...的学习欲望；促动",
+  "inflections": [
+   "motivated",
+   "motivates",
+   "motivating"
+  ]
+ },
+ {
+  "headword": "motive",
+  "pos": "n",
+  "meaningZh": "n. 动机；目的；主题；基调\na. 运动的；成为动机的",
+  "inflections": [
+   "motives"
+  ]
+ },
+ {
+  "headword": "motor",
+  "pos": "n",
+  "meaningZh": "n. 马达；发动机；原动力；汽车\na. 马达的；发动机的；汽车的；发动的",
+  "inflections": [
+   "motors",
+   "motored",
+   "motoring"
+  ]
+ },
+ {
+  "headword": "mount",
+  "pos": "n",
+  "meaningZh": "n. 乘骑用马；框；衬纸；山\nvi. 乘马；爬上；增长",
+  "inflections": [
+   "mounted",
+   "mounting",
+   "mounts"
+  ]
+ },
+ {
+  "headword": "mountain",
+  "pos": "n",
+  "meaningZh": "n. 山；山脉；大堆",
+  "inflections": [
+   "mountains"
+  ]
+ },
+ {
+  "headword": "mouse",
+  "pos": "n",
+  "meaningZh": "n. 老鼠；胆小羞怯的人；鼠标\nvi. 捕鼠；窥探",
+  "inflections": [
+   "mice",
+   "mousing",
+   "moused",
+   "mouses"
+  ]
+ },
+ {
+  "headword": "mouth",
+  "pos": "n",
+  "meaningZh": "n. 嘴；口；口腔；口状物\nvi. 装腔作势说话；做鬼脸",
+  "inflections": [
+   "mouths",
+   "mouthed",
+   "mouthing"
+  ]
+ },
+ {
+  "headword": "move",
+  "pos": "n",
+  "meaningZh": "n. 移动；迁居；步骤\nvt. 移动；开动；感动；搬(家)",
+  "inflections": [
+   "moving",
+   "moved",
+   "moves"
+  ]
+ },
+ {
+  "headword": "movement",
+  "pos": "n",
+  "meaningZh": "n. 运动；动作；运转；移动",
+  "inflections": [
+   "movements"
+  ]
+ },
+ {
+  "headword": "movie",
+  "pos": "n",
+  "meaningZh": "n. 电影",
+  "inflections": [
+   "movies"
+  ]
+ },
+ {
+  "headword": "Mr",
+  "pos": null,
+  "meaningZh": "先生",
+  "inflections": []
+ },
+ {
+  "headword": "Mrs",
+  "pos": null,
+  "meaningZh": "太太",
+  "inflections": []
+ },
+ {
+  "headword": "Ms",
+  "pos": null,
+  "meaningZh": "美国微软公司",
+  "inflections": []
+ },
+ {
+  "headword": "much",
+  "pos": "n",
+  "meaningZh": "n. 大量；许多；重要的事\na. 很多的；重要的",
+  "inflections": []
+ },
+ {
+  "headword": "mud",
+  "pos": "n",
+  "meaningZh": "n. 泥；诽谤\nvt. 弄脏",
+  "inflections": [
+   "muds",
+   "mudding",
+   "mudded"
+  ]
+ },
+ {
+  "headword": "multiple",
+  "pos": "n",
+  "meaningZh": "n. 倍数；并联\na. 多样的；许多的；多功能的",
+  "inflections": [
+   "multiples"
+  ]
+ },
+ {
+  "headword": "murder",
+  "pos": "n",
+  "meaningZh": "n. 谋杀\nvt. 谋杀；损毁；破坏",
+  "inflections": [
+   "murdered",
+   "murders",
+   "murdering"
+  ]
+ },
+ {
+  "headword": "muscle",
+  "pos": "n",
+  "meaningZh": "n. 肌肉；臂力",
+  "inflections": [
+   "muscles",
+   "muscled",
+   "muscling"
+  ]
+ },
+ {
+  "headword": "museum",
+  "pos": "n",
+  "meaningZh": "n. 博物馆",
+  "inflections": [
+   "museums"
+  ]
+ },
+ {
+  "headword": "mushroom",
+  "pos": "n",
+  "meaningZh": "n. 蘑菇形物；蘑菇；暴发户\nvi. 迅速生长；迅速增加；采蘑菇",
+  "inflections": [
+   "mushrooms",
+   "mushroomed",
+   "mushrooming"
+  ]
+ },
+ {
+  "headword": "music",
+  "pos": "n",
+  "meaningZh": "n. 音乐；乐曲",
+  "inflections": [
+   "musics"
+  ]
+ },
+ {
+  "headword": "musician",
+  "pos": "n",
+  "meaningZh": "n. 音乐家；乐师；作曲家",
+  "inflections": [
+   "musicians"
+  ]
+ },
+ {
+  "headword": "must",
+  "pos": "n",
+  "meaningZh": "n. 必须；未发酵葡萄汁；绝对必要的事物\naux. 必须",
+  "inflections": []
+ },
+ {
+  "headword": "mutton",
+  "pos": "n",
+  "meaningZh": "n. 羊肉",
+  "inflections": [
+   "muttons"
+  ]
+ },
+ {
+  "headword": "mutual",
+  "pos": "a",
+  "meaningZh": "a. 相互的；共有的",
+  "inflections": [
+   "mutuals"
+  ]
+ },
+ {
+  "headword": "my",
+  "pos": "pron",
+  "meaningZh": "pron. 我的",
+  "inflections": []
+ },
+ {
+  "headword": "myself",
+  "pos": "pron",
+  "meaningZh": "pron. 我自己；我亲自；我独自",
+  "inflections": []
+ },
+ {
+  "headword": "mystery",
+  "pos": "n",
+  "meaningZh": "n. 秘密；神秘；奥秘",
+  "inflections": [
+   "mysteries"
+  ]
+ },
+ {
+  "headword": "myth",
+  "pos": "n",
+  "meaningZh": "n. 神话；虚构的事；虚构的人",
+  "inflections": [
+   "myths"
+  ]
+ },
+ {
+  "headword": "nail",
+  "pos": "n",
+  "meaningZh": "n. 钉子；指甲\nvt. 用钉钉牢；使固定；截住；揭露",
+  "inflections": [
+   "nails",
+   "nailed",
+   "nailing"
+  ]
+ },
+ {
+  "headword": "name",
+  "pos": "n",
+  "meaningZh": "n. 名字；名称；姓名；名义\nvt. 命名；称呼；任命；提名",
+  "inflections": [
+   "names",
+   "named",
+   "naming"
+  ]
+ },
+ {
+  "headword": "narrow",
+  "pos": "n",
+  "meaningZh": "n. 狭窄部分；隘路\na. 狭窄的；仔细的；有限的；勉强的",
+  "inflections": [
+   "narrower",
+   "narrowed",
+   "narrowing",
+   "narrows",
+   "narrowest"
+  ]
+ },
+ {
+  "headword": "nation",
+  "pos": "n",
+  "meaningZh": "n. 国家；民族",
+  "inflections": [
+   "nations"
+  ]
+ },
+ {
+  "headword": "national",
+  "pos": "a",
+  "meaningZh": "a. 国家的；国立的；全国性的；民族的",
+  "inflections": [
+   "nationals"
+  ]
+ },
+ {
+  "headword": "nationality",
+  "pos": "n",
+  "meaningZh": "n. 国籍；国家；民族性",
+  "inflections": [
+   "nationalities"
+  ]
+ },
+ {
+  "headword": "native",
+  "pos": "n",
+  "meaningZh": "n. 本地人；土产；当地人\na. 本国的；与生俱来的；自然的",
+  "inflections": [
+   "natives"
+  ]
+ },
+ {
+  "headword": "natural",
+  "pos": "n",
+  "meaningZh": "n. 白痴\na. 自然的；自然界的；本能的；天然的",
+  "inflections": []
+ },
+ {
+  "headword": "nature",
+  "pos": "n",
+  "meaningZh": "n. 自然；大自然；本性；性格",
+  "inflections": [
+   "natures"
+  ]
+ },
+ {
+  "headword": "navy",
+  "pos": "n",
+  "meaningZh": "n. 海军；海军人员；海军军力；烟蒂",
+  "inflections": [
+   "navies"
+  ]
+ },
+ {
+  "headword": "near",
+  "pos": "a",
+  "meaningZh": "a. 近的；近亲的；近似的\nadv. 接近；亲近",
+  "inflections": [
+   "nearest",
+   "nearer",
+   "nearing",
+   "neared",
+   "nears"
+  ]
+ }
+]

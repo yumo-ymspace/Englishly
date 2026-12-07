@@ -1,0 +1,2311 @@
+[
+ {
+  "headword": "citizen",
+  "pos": "n",
+  "meaningZh": "n. 市民；公民",
+  "inflections": [
+   "citizens"
+  ]
+ },
+ {
+  "headword": "city",
+  "pos": "n",
+  "meaningZh": "n. 城市；市",
+  "inflections": [
+   "cities"
+  ]
+ },
+ {
+  "headword": "civil",
+  "pos": "a",
+  "meaningZh": "a. 市民的；公民的；有礼貌的",
+  "inflections": []
+ },
+ {
+  "headword": "civilian",
+  "pos": "n",
+  "meaningZh": "n. 平民；民法专家\na. 平民的；百姓的；民用的",
+  "inflections": [
+   "civilians"
+  ]
+ },
+ {
+  "headword": "civilisation",
+  "pos": "n",
+  "meaningZh": "n. 文明；文明世界；文化；开化",
+  "inflections": [
+   "civilisations"
+  ]
+ },
+ {
+  "headword": "claim",
+  "pos": "n",
+  "meaningZh": "n. 要求；要求权；断言；权利\nvt. 要求；认领；主张",
+  "inflections": [
+   "claimed",
+   "claims",
+   "claiming"
+  ]
+ },
+ {
+  "headword": "clap",
+  "pos": "n",
+  "meaningZh": "n. 拍手；拍手声；霹雳声；花柳病\nv. 鼓掌；(使)啪地关上",
+  "inflections": [
+   "clapped",
+   "clapping",
+   "claps"
+  ]
+ },
+ {
+  "headword": "clarify",
+  "pos": "vi",
+  "meaningZh": "vi. 澄清；阐明\nvt. 使明晰",
+  "inflections": [
+   "clarified",
+   "clarifying",
+   "clarifies"
+  ]
+ },
+ {
+  "headword": "class",
+  "pos": "n",
+  "meaningZh": "n. 班级；阶级；种类；课\nvt. 分类",
+  "inflections": [
+   "classes",
+   "classed",
+   "classing"
+  ]
+ },
+ {
+  "headword": "classic",
+  "pos": "n",
+  "meaningZh": "n. 古典作品；杰作；大艺术家\na. 第一流的；最优秀的；古典的",
+  "inflections": [
+   "classics"
+  ]
+ },
+ {
+  "headword": "classmate",
+  "pos": "n",
+  "meaningZh": "n. 同班同学",
+  "inflections": [
+   "classmates"
+  ]
+ },
+ {
+  "headword": "classroom",
+  "pos": "n",
+  "meaningZh": "n. 教室",
+  "inflections": [
+   "classrooms"
+  ]
+ },
+ {
+  "headword": "clay",
+  "pos": "n",
+  "meaningZh": "n. 泥土；肉体；黏土",
+  "inflections": [
+   "clays"
+  ]
+ },
+ {
+  "headword": "clean",
+  "pos": "a",
+  "meaningZh": "a. 干净的；清白的；简洁的\nadv. 清洁地；完全地",
+  "inflections": [
+   "cleaning",
+   "cleaned",
+   "cleaner",
+   "cleans",
+   "cleanest"
+  ]
+ },
+ {
+  "headword": "clear",
+  "pos": "a",
+  "meaningZh": "a. 清楚的；明确的；澄清的\nadv. 清晰地",
+  "inflections": [
+   "cleared",
+   "clearer",
+   "clearing",
+   "clearest",
+   "clears"
+  ]
+ },
+ {
+  "headword": "clerk",
+  "pos": "n",
+  "meaningZh": "n. 办事员；职员；文书\nvi. 当店员",
+  "inflections": [
+   "clerks",
+   "clerking",
+   "clerked"
+  ]
+ },
+ {
+  "headword": "clever",
+  "pos": "a",
+  "meaningZh": "a. 聪明的；精明的",
+  "inflections": [
+   "cleverer",
+   "cleverest"
+  ]
+ },
+ {
+  "headword": "click",
+  "pos": "n",
+  "meaningZh": "n. 咔哒声；啪嗒声\nvi. 作咔哒声",
+  "inflections": [
+   "clicked",
+   "clicking",
+   "clicks"
+  ]
+ },
+ {
+  "headword": "client",
+  "pos": "n",
+  "meaningZh": "n. 客户；顾客；委托人",
+  "inflections": [
+   "clients"
+  ]
+ },
+ {
+  "headword": "climate",
+  "pos": "n",
+  "meaningZh": "n. 气候；社会趋势；气候区",
+  "inflections": [
+   "climates"
+  ]
+ },
+ {
+  "headword": "climb",
+  "pos": "v",
+  "meaningZh": "v. 攀登；上升；爬\nn. 攀登；爬升",
+  "inflections": [
+   "climbed",
+   "climbing",
+   "climbs"
+  ]
+ },
+ {
+  "headword": "clinic",
+  "pos": "n",
+  "meaningZh": "n. 诊所；临床教学",
+  "inflections": [
+   "clinics"
+  ]
+ },
+ {
+  "headword": "clock",
+  "pos": "n",
+  "meaningZh": "n. 时钟；计时器；(袜子上的)绣花边花\nvt. 绣花样；记时；记录",
+  "inflections": [
+   "clocks",
+   "clocked",
+   "clocking"
+  ]
+ },
+ {
+  "headword": "clone",
+  "pos": "n",
+  "meaningZh": "n. 无性系",
+  "inflections": [
+   "clones",
+   "cloning",
+   "cloned"
+  ]
+ },
+ {
+  "headword": "close",
+  "pos": "n",
+  "meaningZh": "n. 结束；完结\na. 靠近的；亲近的；亲密的；严密的",
+  "inflections": [
+   "closed",
+   "closer",
+   "closing",
+   "closest",
+   "closes"
+  ]
+ },
+ {
+  "headword": "cloth",
+  "pos": "n",
+  "meaningZh": "n. 布料；织品；布",
+  "inflections": [
+   "cloths"
+  ]
+ },
+ {
+  "headword": "clothes",
+  "pos": "n",
+  "meaningZh": "n. 衣服",
+  "inflections": [
+   "s"
+  ]
+ },
+ {
+  "headword": "cloud",
+  "pos": "n",
+  "meaningZh": "n. 云；阴暗；烟雾；疑团\nvt. 以云遮敝；笼罩；使黯然",
+  "inflections": [
+   "clouds",
+   "clouded",
+   "clouding"
+  ]
+ },
+ {
+  "headword": "cloudy",
+  "pos": "a",
+  "meaningZh": "a. 多云的；有愁容的；云的；浑浊的",
+  "inflections": [
+   "cloudier"
+  ]
+ },
+ {
+  "headword": "club",
+  "pos": "n",
+  "meaningZh": "n. 俱乐部；木棍；球棒\nvt. 用棍棒打；缴纳",
+  "inflections": [
+   "clubs",
+   "clubbed",
+   "clubbing"
+  ]
+ },
+ {
+  "headword": "clue",
+  "pos": "n",
+  "meaningZh": "n. 线索；暗示\nvt. 暗示；提供线索",
+  "inflections": [
+   "clues",
+   "clued",
+   "cluing"
+  ]
+ },
+ {
+  "headword": "coach",
+  "pos": "n",
+  "meaningZh": "n. 四轮大马车；教练\nvt. 训练；指导",
+  "inflections": [
+   "coaches",
+   "coaching",
+   "coached"
+  ]
+ },
+ {
+  "headword": "coal",
+  "pos": "n",
+  "meaningZh": "n. 煤；木炭\nv. 加煤",
+  "inflections": [
+   "coals",
+   "coaling",
+   "coaled"
+  ]
+ },
+ {
+  "headword": "coast",
+  "pos": "n",
+  "meaningZh": "n. 海岸；滑坡\nv. 沿海岸而行",
+  "inflections": [
+   "coasts",
+   "coasting",
+   "coasted"
+  ]
+ },
+ {
+  "headword": "coat",
+  "pos": "n",
+  "meaningZh": "n. 外套\nvt. 外面覆盖；给...穿外套",
+  "inflections": [
+   "coats",
+   "coated",
+   "coating"
+  ]
+ },
+ {
+  "headword": "coffee",
+  "pos": "n",
+  "meaningZh": "n. 咖啡；咖啡色",
+  "inflections": [
+   "coffees"
+  ]
+ },
+ {
+  "headword": "coin",
+  "pos": "n",
+  "meaningZh": "n. 硬币；金钱；货币\nvt. 铸币；创造；杜撰",
+  "inflections": [
+   "coins",
+   "coined",
+   "coining"
+  ]
+ },
+ {
+  "headword": "cold",
+  "pos": "n",
+  "meaningZh": "n. 感冒；寒冷\na. 寒冷的；冷淡的；冷静的",
+  "inflections": [
+   "colder",
+   "colds",
+   "coldest"
+  ]
+ },
+ {
+  "headword": "collaborate",
+  "pos": "vi",
+  "meaningZh": "vi. 合作；勾结",
+  "inflections": [
+   "collaborating",
+   "collaborated",
+   "collaborates"
+  ]
+ },
+ {
+  "headword": "collapse",
+  "pos": "n",
+  "meaningZh": "n. 崩溃；倒塌；虚脱\nvi. 倒塌；崩溃；瓦解",
+  "inflections": [
+   "collapsed",
+   "collapsing",
+   "collapses"
+  ]
+ },
+ {
+  "headword": "collar",
+  "pos": "n",
+  "meaningZh": "n. 衣领；颈圈\nvt. 控制；扭住衣领；给...装上领子",
+  "inflections": [
+   "collars",
+   "collaring",
+   "collared"
+  ]
+ },
+ {
+  "headword": "collect",
+  "pos": "v",
+  "meaningZh": "v. 收集；聚集；集中；搜集\na. 由收到者付款的",
+  "inflections": [
+   "collected",
+   "collecting",
+   "collects"
+  ]
+ },
+ {
+  "headword": "collection",
+  "pos": "n",
+  "meaningZh": "n. 收集；采集；(一批)收藏品；募捐",
+  "inflections": [
+   "collections"
+  ]
+ },
+ {
+  "headword": "college",
+  "pos": "n",
+  "meaningZh": "n. 学院；大学；学会",
+  "inflections": [
+   "colleges"
+  ]
+ },
+ {
+  "headword": "colour",
+  "pos": "n",
+  "meaningZh": "n. 颜色；面色；颜料；外貌\nvt. 把...涂上颜色；粉饰；使脸红；歪曲",
+  "inflections": [
+   "colours",
+   "coloured",
+   "colouring"
+  ]
+ },
+ {
+  "headword": "column",
+  "pos": "n",
+  "meaningZh": "n. 专栏；圆柱；纵队；列",
+  "inflections": [
+   "columns"
+  ]
+ },
+ {
+  "headword": "combine",
+  "pos": "v",
+  "meaningZh": "v. (使)联合；(使)结合\nn. (企业的)联合；联合收割机",
+  "inflections": [
+   "combined",
+   "combining",
+   "combines"
+  ]
+ },
+ {
+  "headword": "come",
+  "pos": "vi",
+  "meaningZh": "vi. 过来；来；到达；出现\ninterj. 喂",
+  "inflections": [
+   "came",
+   "coming",
+   "comes",
+   "d"
+  ]
+ },
+ {
+  "headword": "comedy",
+  "pos": "n",
+  "meaningZh": "n. 喜剧；有趣的事情",
+  "inflections": [
+   "comedies"
+  ]
+ },
+ {
+  "headword": "comfort",
+  "pos": "n",
+  "meaningZh": "n. 舒适；安慰；安慰者\nvt. 安慰",
+  "inflections": [
+   "comforts",
+   "comforted",
+   "comforting"
+  ]
+ },
+ {
+  "headword": "comfortable",
+  "pos": "a",
+  "meaningZh": "a. 舒服的；轻松的\nn. 盖被",
+  "inflections": []
+ },
+ {
+  "headword": "comic",
+  "pos": "n",
+  "meaningZh": "n. 连环漫画；喜剧演员；滑稽的人\na. 滑稽的；有趣的；喜剧的",
+  "inflections": [
+   "comics"
+  ]
+ },
+ {
+  "headword": "command",
+  "pos": "n",
+  "meaningZh": "n. 命令；指挥；控制；部队\nv. 命令；指挥；控制",
+  "inflections": [
+   "commands",
+   "commanded",
+   "commanding"
+  ]
+ },
+ {
+  "headword": "comment",
+  "pos": "n",
+  "meaningZh": "n. 注解；批评；评论；备注\nvi. 评论；注解",
+  "inflections": [
+   "comments",
+   "commented",
+   "commenting"
+  ]
+ },
+ {
+  "headword": "commercial",
+  "pos": "a",
+  "meaningZh": "a. 商业的；商用的；商品化的\nn. 商业广告节目",
+  "inflections": [
+   "commercials"
+  ]
+ },
+ {
+  "headword": "commit",
+  "pos": "vt",
+  "meaningZh": "vt. 委托(托付)；犯罪；指派...作战；使承担义务",
+  "inflections": [
+   "committed",
+   "committing",
+   "commits"
+  ]
+ },
+ {
+  "headword": "commitment",
+  "pos": "n",
+  "meaningZh": "n. 委托；交押；承担义务；赞助",
+  "inflections": [
+   "commitments"
+  ]
+ },
+ {
+  "headword": "committee",
+  "pos": "n",
+  "meaningZh": "n. 委员会",
+  "inflections": [
+   "committees"
+  ]
+ },
+ {
+  "headword": "common",
+  "pos": "a",
+  "meaningZh": "a. 通常的；共同的；通俗的；公共的",
+  "inflections": []
+ },
+ {
+  "headword": "communicate",
+  "pos": "vt",
+  "meaningZh": "vt. 显露；传达；感染\nvi. 通讯",
+  "inflections": [
+   "communicated",
+   "communicating",
+   "communicates"
+  ]
+ },
+ {
+  "headword": "communication",
+  "pos": "n",
+  "meaningZh": "n. 交流；交通；通讯",
+  "inflections": [
+   "communications"
+  ]
+ },
+ {
+  "headword": "communist",
+  "pos": "n",
+  "meaningZh": "n. 共产主义者；共产党员",
+  "inflections": [
+   "communists"
+  ]
+ },
+ {
+  "headword": "community",
+  "pos": "n",
+  "meaningZh": "n. 社区；公众；共有；共同体",
+  "inflections": [
+   "communities"
+  ]
+ },
+ {
+  "headword": "company",
+  "pos": "n",
+  "meaningZh": "n. 公司；友伴；交往；连队\nvt. 陪伴",
+  "inflections": [
+   "companies",
+   "companying",
+   "companied"
+  ]
+ },
+ {
+  "headword": "compare",
+  "pos": "vt",
+  "meaningZh": "vt. 比较；比喻；对照\nvi. 相比",
+  "inflections": [
+   "compared",
+   "comparing",
+   "compares"
+  ]
+ },
+ {
+  "headword": "comparison",
+  "pos": "n",
+  "meaningZh": "n. 比较；对照；比喻",
+  "inflections": [
+   "comparisons"
+  ]
+ },
+ {
+  "headword": "compass",
+  "pos": "n",
+  "meaningZh": "n. 指南针；范围；音域\nvt. 包围；达到；图谋；理解",
+  "inflections": [
+   "compasses",
+   "compassed",
+   "compassing"
+  ]
+ },
+ {
+  "headword": "compete",
+  "pos": "vi",
+  "meaningZh": "vi. 竞争；对抗",
+  "inflections": [
+   "competing",
+   "competed",
+   "competes"
+  ]
+ },
+ {
+  "headword": "competence",
+  "pos": "n",
+  "meaningZh": "n. 胜任；职称；能力",
+  "inflections": [
+   "competences"
+  ]
+ },
+ {
+  "headword": "competition",
+  "pos": "n",
+  "meaningZh": "n. 竞争；竞赛",
+  "inflections": [
+   "competitions"
+  ]
+ },
+ {
+  "headword": "complain",
+  "pos": "v",
+  "meaningZh": "v. 抱怨；抗议；控诉",
+  "inflections": [
+   "complained",
+   "complaining",
+   "complains"
+  ]
+ },
+ {
+  "headword": "complete",
+  "pos": "a",
+  "meaningZh": "a. 完全的；十足的；完成的\nvt. 完成；完工；使圆满",
+  "inflections": [
+   "completed",
+   "completing",
+   "completes"
+  ]
+ },
+ {
+  "headword": "complex",
+  "pos": "n",
+  "meaningZh": "n. 综合体；情结；络合物\na. 复杂的；组合的",
+  "inflections": [
+   "complexes",
+   "complexed"
+  ]
+ },
+ {
+  "headword": "complicated",
+  "pos": "a",
+  "meaningZh": "a. 复杂的",
+  "inflections": [
+   "dp"
+  ]
+ },
+ {
+  "headword": "component",
+  "pos": "n",
+  "meaningZh": "n. 元件；组件；成分\na. 组成的；构成的",
+  "inflections": [
+   "components"
+  ]
+ },
+ {
+  "headword": "compose",
+  "pos": "vt",
+  "meaningZh": "vt. 组成；写作；作曲；使平静\nvi. 创作；排字",
+  "inflections": [
+   "composed",
+   "composing",
+   "composes"
+  ]
+ },
+ {
+  "headword": "composition",
+  "pos": "n",
+  "meaningZh": "n. 作文；创作；组成",
+  "inflections": [
+   "compositions"
+  ]
+ },
+ {
+  "headword": "comprehension",
+  "pos": "n",
+  "meaningZh": "n. 理解；包含",
+  "inflections": []
+ },
+ {
+  "headword": "comprehensive",
+  "pos": "a",
+  "meaningZh": "a. 广泛的；有理解力的；综合的",
+  "inflections": [
+   "comprehensives"
+  ]
+ },
+ {
+  "headword": "comprise",
+  "pos": "vt",
+  "meaningZh": "vt. 包含；构成",
+  "inflections": [
+   "comprising",
+   "comprises",
+   "comprised"
+  ]
+ },
+ {
+  "headword": "computer",
+  "pos": "n",
+  "meaningZh": "n. 电脑；电子计算机",
+  "inflections": [
+   "computers"
+  ]
+ },
+ {
+  "headword": "concentrate",
+  "pos": "n",
+  "meaningZh": "n. 浓缩；精选\nv. 集中；专心",
+  "inflections": [
+   "concentrated",
+   "concentrating",
+   "concentrates"
+  ]
+ },
+ {
+  "headword": "concept",
+  "pos": "n",
+  "meaningZh": "n. 观念；概念",
+  "inflections": [
+   "concepts"
+  ]
+ },
+ {
+  "headword": "concern",
+  "pos": "n",
+  "meaningZh": "n. 关心；忧虑\nvt. 与...有关；使担心；使挂念",
+  "inflections": [
+   "concerns",
+   "concerned",
+   "concerning"
+  ]
+ },
+ {
+  "headword": "concert",
+  "pos": "n",
+  "meaningZh": "n. 音乐会；和声；一致\nvt. 协力；协调",
+  "inflections": [
+   "concerts",
+   "concerting"
+  ]
+ },
+ {
+  "headword": "conclude",
+  "pos": "vt",
+  "meaningZh": "vt. 结束；作结论；推断\nvi. 结束；推断",
+  "inflections": [
+   "concluded",
+   "concludes",
+   "concluding"
+  ]
+ },
+ {
+  "headword": "conclusion",
+  "pos": "n",
+  "meaningZh": "n. 结论；结尾；推论",
+  "inflections": [
+   "conclusions"
+  ]
+ },
+ {
+  "headword": "concrete",
+  "pos": "n",
+  "meaningZh": "n. 凝结物；混凝土\na. 具体的；实在的；混凝土的",
+  "inflections": [
+   "concreting",
+   "concreted",
+   "concretes"
+  ]
+ },
+ {
+  "headword": "condition",
+  "pos": "n",
+  "meaningZh": "n. 情况；条件\nvt. 使健康；以...为条件；决定；使适应",
+  "inflections": [
+   "conditions",
+   "conditioned",
+   "conditioning"
+  ]
+ },
+ {
+  "headword": "conduct",
+  "pos": "n",
+  "meaningZh": "n. 行为；举动；指导\nvt. 为人；指挥；管理；实施",
+  "inflections": [
+   "conducted",
+   "conducting",
+   "conducts"
+  ]
+ },
+ {
+  "headword": "conference",
+  "pos": "n",
+  "meaningZh": "n. 会议",
+  "inflections": [
+   "conferences"
+  ]
+ },
+ {
+  "headword": "confidence",
+  "pos": "n",
+  "meaningZh": "n. 信心",
+  "inflections": [
+   "confidences"
+  ]
+ },
+ {
+  "headword": "confident",
+  "pos": "a",
+  "meaningZh": "a. 有信心的；有把握的",
+  "inflections": []
+ },
+ {
+  "headword": "confirm",
+  "pos": "vt",
+  "meaningZh": "vt. 证实；确定；批准；使巩固",
+  "inflections": [
+   "confirmed",
+   "confirms",
+   "confirming"
+  ]
+ },
+ {
+  "headword": "conflict",
+  "pos": "n",
+  "meaningZh": "n. 战斗；冲突；矛盾；争执\nvi. 争执；战斗；冲突；抵触",
+  "inflections": [
+   "conflicts",
+   "conflicted",
+   "conflicting"
+  ]
+ },
+ {
+  "headword": "Confucianism",
+  "pos": "n",
+  "meaningZh": "n. 孔子思想；儒家思想",
+  "inflections": []
+ },
+ {
+  "headword": "Confucius",
+  "pos": "n",
+  "meaningZh": "n. 孔子",
+  "inflections": []
+ },
+ {
+  "headword": "confused",
+  "pos": "a",
+  "meaningZh": "a. 困惑的；混乱的",
+  "inflections": [
+   "dp"
+  ]
+ },
+ {
+  "headword": "congratulation",
+  "pos": "n",
+  "meaningZh": "n. 祝贺；恭喜",
+  "inflections": []
+ },
+ {
+  "headword": "connect",
+  "pos": "v",
+  "meaningZh": "v. 连接；联合；联系",
+  "inflections": [
+   "connected",
+   "connecting",
+   "connects"
+  ]
+ },
+ {
+  "headword": "conscious",
+  "pos": "a",
+  "meaningZh": "a. 有意识的；知觉的；觉察的",
+  "inflections": []
+ },
+ {
+  "headword": "consequence",
+  "pos": "n",
+  "meaningZh": "n. 结果；重要性",
+  "inflections": [
+   "consequences"
+  ]
+ },
+ {
+  "headword": "conservation",
+  "pos": "n",
+  "meaningZh": "n. 保护；保存",
+  "inflections": []
+ },
+ {
+  "headword": "consider",
+  "pos": "v",
+  "meaningZh": "v. 考虑；思考；认为",
+  "inflections": [
+   "considered",
+   "considering",
+   "considers"
+  ]
+ },
+ {
+  "headword": "consist",
+  "pos": "vi",
+  "meaningZh": "vi. 组成；存在于；一致",
+  "inflections": [
+   "consists",
+   "consisting",
+   "consisted"
+  ]
+ },
+ {
+  "headword": "consistent",
+  "pos": "a",
+  "meaningZh": "a. 一致的；坚持的；并立的；坚固的",
+  "inflections": []
+ },
+ {
+  "headword": "constant",
+  "pos": "n",
+  "meaningZh": "n. 常数；恒量\na. 不变的；一定的；时常的",
+  "inflections": [
+   "constants"
+  ]
+ },
+ {
+  "headword": "constitution",
+  "pos": "n",
+  "meaningZh": "n. 构成；宪法；体格",
+  "inflections": [
+   "constitutions"
+  ]
+ },
+ {
+  "headword": "construction",
+  "pos": "n",
+  "meaningZh": "n. 建筑；构造；建筑物",
+  "inflections": [
+   "constructions"
+  ]
+ },
+ {
+  "headword": "consultant",
+  "pos": "n",
+  "meaningZh": "n. 顾问；征询意见者",
+  "inflections": [
+   "consultants"
+  ]
+ },
+ {
+  "headword": "consultation",
+  "pos": "n",
+  "meaningZh": "n. 请教；咨询；磋商会",
+  "inflections": [
+   "consultations"
+  ]
+ },
+ {
+  "headword": "consume",
+  "pos": "vt",
+  "meaningZh": "vt. 消耗；消费；消灭\nvi. 耗尽；毁灭",
+  "inflections": [
+   "consumed",
+   "consuming",
+   "consumes"
+  ]
+ },
+ {
+  "headword": "consumption",
+  "pos": "n",
+  "meaningZh": "n. 消费；消费量；痨病",
+  "inflections": []
+ },
+ {
+  "headword": "contact",
+  "pos": "n",
+  "meaningZh": "n. 联系；交际；熟人；接触\nvi. 接触；联系",
+  "inflections": [
+   "contacts",
+   "contacted",
+   "contacting"
+  ]
+ },
+ {
+  "headword": "contain",
+  "pos": "vt",
+  "meaningZh": "vt. 包含；容纳；控制\nvi. 自制",
+  "inflections": [
+   "contains",
+   "containing",
+   "contained"
+  ]
+ },
+ {
+  "headword": "contemporary",
+  "pos": "n",
+  "meaningZh": "n. 同时代的人\na. 同时代的；属于同一时期的",
+  "inflections": [
+   "contemporaries"
+  ]
+ },
+ {
+  "headword": "content",
+  "pos": "n",
+  "meaningZh": "n. 内容；满足；意义；要旨\na. 满足的；满意的",
+  "inflections": [
+   "contents",
+   "contented",
+   "contenting"
+  ]
+ },
+ {
+  "headword": "contest",
+  "pos": "n",
+  "meaningZh": "n. 竞赛；争论\nvt. 竞争；争取；争辩",
+  "inflections": [
+   "contests",
+   "contested",
+   "contesting"
+  ]
+ },
+ {
+  "headword": "context",
+  "pos": "n",
+  "meaningZh": "n. 上下文；背景；来龙去脉\nn. 上下文",
+  "inflections": [
+   "contexts"
+  ]
+ },
+ {
+  "headword": "continent",
+  "pos": "n",
+  "meaningZh": "n. 大陆；洲\na. 自制的",
+  "inflections": [
+   "continents"
+  ]
+ },
+ {
+  "headword": "continue",
+  "pos": "vi",
+  "meaningZh": "vi. 继续；延续；延长\nvt. 使继续；使延长",
+  "inflections": [
+   "continued",
+   "continues",
+   "continuing"
+  ]
+ },
+ {
+  "headword": "contract",
+  "pos": "n",
+  "meaningZh": "n. 合约；婚约；契约\nvt. 使皱缩；使缩短；感染；订约",
+  "inflections": [
+   "contracts",
+   "contracted",
+   "contracting"
+  ]
+ },
+ {
+  "headword": "contradictory",
+  "pos": "a",
+  "meaningZh": "a. 反驳的；反对的；抗辩的\nn. 矛盾因素；对立物",
+  "inflections": [
+   "contradictories"
+  ]
+ },
+ {
+  "headword": "contrary",
+  "pos": "a",
+  "meaningZh": "a. 相反的；矛盾的；对立的\nn. 相反；对立面",
+  "inflections": [
+   "contraries"
+  ]
+ },
+ {
+  "headword": "contrast",
+  "pos": "n",
+  "meaningZh": "n. 差别；对比；对照物\nvt. 使对比",
+  "inflections": [
+   "contrasts",
+   "contrasted",
+   "contrasting"
+  ]
+ },
+ {
+  "headword": "contribution",
+  "pos": "n",
+  "meaningZh": "n. 捐助；捐助之物；贡献",
+  "inflections": [
+   "contributions"
+  ]
+ },
+ {
+  "headword": "control",
+  "pos": "n",
+  "meaningZh": "n. 控制；管理；克制；控制器\nvt. 控制；操纵；抑制",
+  "inflections": [
+   "controls",
+   "controlled",
+   "controlling"
+  ]
+ },
+ {
+  "headword": "controversial",
+  "pos": "a",
+  "meaningZh": "a. 争论的；论争的；被议论的",
+  "inflections": []
+ },
+ {
+  "headword": "convenient",
+  "pos": "a",
+  "meaningZh": "a. 方便的；合宜的",
+  "inflections": []
+ },
+ {
+  "headword": "conventional",
+  "pos": "a",
+  "meaningZh": "a. 传统的；习惯的；约定的",
+  "inflections": []
+ },
+ {
+  "headword": "conversation",
+  "pos": "n",
+  "meaningZh": "n. 会话；说话；交谈",
+  "inflections": [
+   "conversations"
+  ]
+ },
+ {
+  "headword": "convey",
+  "pos": "vt",
+  "meaningZh": "vt. 传达；运输；转让",
+  "inflections": [
+   "conveyed",
+   "conveying",
+   "conveys"
+  ]
+ },
+ {
+  "headword": "convince",
+  "pos": "vt",
+  "meaningZh": "vt. 说服；使相信",
+  "inflections": [
+   "convinced",
+   "convincing",
+   "convinces"
+  ]
+ },
+ {
+  "headword": "cook",
+  "pos": "n",
+  "meaningZh": "n. 厨子；厨师\nvt. 烹调；煮饭；加热",
+  "inflections": [
+   "cooking",
+   "cooked",
+   "cooks"
+  ]
+ },
+ {
+  "headword": "cookie",
+  "pos": "n",
+  "meaningZh": "n. 饼干；小甜点",
+  "inflections": []
+ },
+ {
+  "headword": "cool",
+  "pos": "n",
+  "meaningZh": "n. 凉爽；凉爽的空气\na. 凉爽的；冷淡的；冷静的",
+  "inflections": [
+   "cooler",
+   "cooling",
+   "cooled",
+   "cools",
+   "coolest"
+  ]
+ },
+ {
+  "headword": "cooperate",
+  "pos": "vi",
+  "meaningZh": "vi. 合作；协力；配合",
+  "inflections": [
+   "cooperating",
+   "cooperated",
+   "cooperates"
+  ]
+ },
+ {
+  "headword": "copy",
+  "pos": "n",
+  "meaningZh": "n. 副本；摹仿；一册\nv. 复印；抄袭；复制",
+  "inflections": [
+   "copies",
+   "copied",
+   "copying"
+  ]
+ },
+ {
+  "headword": "core",
+  "pos": "n",
+  "meaningZh": "n. 核心；果心；要点\nvt. 挖...的核",
+  "inflections": [
+   "cores",
+   "cored",
+   "coring"
+  ]
+ },
+ {
+  "headword": "corn",
+  "pos": "n",
+  "meaningZh": "n. 玉蜀黍；谷类；谷粒；鸡眼\nvt. 使成颗粒；腌",
+  "inflections": [
+   "corns",
+   "corning",
+   "corned"
+  ]
+ },
+ {
+  "headword": "corner",
+  "pos": "n",
+  "meaningZh": "n. 角落；转角；窘境\nvt. 迫至一隅；垄断；使陷入绝境",
+  "inflections": [
+   "corners",
+   "cornered",
+   "cornering"
+  ]
+ },
+ {
+  "headword": "corporate",
+  "pos": "a",
+  "meaningZh": "a. 社团的；合伙的；公司的",
+  "inflections": [
+   "corporates"
+  ]
+ },
+ {
+  "headword": "correct",
+  "pos": "a",
+  "meaningZh": "a. 正确的；合适的\nvt. 改正；订正",
+  "inflections": [
+   "corrected",
+   "correcting",
+   "corrects"
+  ]
+ },
+ {
+  "headword": "correspond",
+  "pos": "vi",
+  "meaningZh": "vi. 符合；通信；相当",
+  "inflections": [
+   "corresponds",
+   "corresponding",
+   "corresponded"
+  ]
+ },
+ {
+  "headword": "cost",
+  "pos": "n",
+  "meaningZh": "n. 代价；价值；费用\nvi. 花费",
+  "inflections": [
+   "costs",
+   "costing",
+   "pd"
+  ]
+ },
+ {
+  "headword": "costume",
+  "pos": "n",
+  "meaningZh": "n. 装束；服装",
+  "inflections": [
+   "costumes",
+   "costumed",
+   "costuming"
+  ]
+ },
+ {
+  "headword": "cottage",
+  "pos": "n",
+  "meaningZh": "n. 小屋；茅舍",
+  "inflections": [
+   "cottages"
+  ]
+ },
+ {
+  "headword": "cotton",
+  "pos": "n",
+  "meaningZh": "n. 棉花\nvi. 和谐；有好感；理解",
+  "inflections": [
+   "cottons",
+   "cottoned",
+   "cottoning"
+  ]
+ },
+ {
+  "headword": "cough",
+  "pos": "n",
+  "meaningZh": "n. 咳嗽\nvi. 咳嗽",
+  "inflections": [
+   "coughed",
+   "coughing",
+   "coughs"
+  ]
+ },
+ {
+  "headword": "could",
+  "pos": "aux",
+  "meaningZh": "aux. 可以；能",
+  "inflections": []
+ },
+ {
+  "headword": "council",
+  "pos": "n",
+  "meaningZh": "n. 会议；委员会",
+  "inflections": [
+   "councils"
+  ]
+ },
+ {
+  "headword": "count",
+  "pos": "vt",
+  "meaningZh": "vt. 计算；视为\nvi. 计数",
+  "inflections": [
+   "counts",
+   "counted",
+   "counting"
+  ]
+ },
+ {
+  "headword": "country",
+  "pos": "n",
+  "meaningZh": "n. 国家；乡村；地区；故乡\na. 乡下的；农村的",
+  "inflections": [
+   "countries"
+  ]
+ },
+ {
+  "headword": "countryside",
+  "pos": "n",
+  "meaningZh": "n. 乡下地方；乡下居民",
+  "inflections": []
+ },
+ {
+  "headword": "county",
+  "pos": "n",
+  "meaningZh": "n. 县；郡",
+  "inflections": [
+   "counties"
+  ]
+ },
+ {
+  "headword": "couple",
+  "pos": "n",
+  "meaningZh": "n. 对；夫妇；数个\nvt. 使成双；连接；使成婚；把...联系起来",
+  "inflections": [
+   "couples",
+   "coupled",
+   "coupling"
+  ]
+ },
+ {
+  "headword": "courage",
+  "pos": "n",
+  "meaningZh": "n. 勇气；胆量",
+  "inflections": []
+ },
+ {
+  "headword": "course",
+  "pos": "n",
+  "meaningZh": "n. 课程；路线；过程；一道菜\nv. 追；(使)跑",
+  "inflections": [
+   "courses",
+   "coursing",
+   "coursed"
+  ]
+ },
+ {
+  "headword": "court",
+  "pos": "n",
+  "meaningZh": "n. 法院；庭院；奉承\nvt. 献殷勤；追求；招致",
+  "inflections": [
+   "courts",
+   "courting",
+   "courted"
+  ]
+ },
+ {
+  "headword": "cousin",
+  "pos": "n",
+  "meaningZh": "n. 堂兄弟姊妹；表兄弟姊妹",
+  "inflections": [
+   "cousins"
+  ]
+ },
+ {
+  "headword": "cover",
+  "pos": "n",
+  "meaningZh": "n. 盖子；封面；藉口\nvt. 覆盖；掩饰；保护；掩护",
+  "inflections": [
+   "covered",
+   "covering",
+   "covers"
+  ]
+ },
+ {
+  "headword": "coverage",
+  "pos": "n",
+  "meaningZh": "n. 覆盖的范围；保险总额；新闻报导",
+  "inflections": [
+   "coverages"
+  ]
+ },
+ {
+  "headword": "cow",
+  "pos": "n",
+  "meaningZh": "n. 母牛；母兽\nvt. 威胁",
+  "inflections": [
+   "cows",
+   "cowed",
+   "cowing"
+  ]
+ },
+ {
+  "headword": "craft",
+  "pos": "n",
+  "meaningZh": "n. 技艺；手艺；诡计\nvt. 精心制作",
+  "inflections": [
+   "crafts",
+   "crafted",
+   "crafting"
+  ]
+ },
+ {
+  "headword": "crash",
+  "pos": "n",
+  "meaningZh": "n. 哗啦声；猛撞；崩溃；粗布\nv. 撞碎；破碎；(使)...坠毁",
+  "inflections": [
+   "crashed",
+   "crashing",
+   "crashes"
+  ]
+ },
+ {
+  "headword": "crazy",
+  "pos": "a",
+  "meaningZh": "a. 发狂的；狂热的",
+  "inflections": [
+   "craziest",
+   "crazier",
+   "crazies"
+  ]
+ },
+ {
+  "headword": "cream",
+  "pos": "n",
+  "meaningZh": "n. 乳酪；奶油；面霜",
+  "inflections": [
+   "creams",
+   "creaming",
+   "creamed"
+  ]
+ },
+ {
+  "headword": "create",
+  "pos": "vt",
+  "meaningZh": "vt. 创造；建造；引起；任命",
+  "inflections": [
+   "created",
+   "creating",
+   "creates"
+  ]
+ },
+ {
+  "headword": "creative",
+  "pos": "a",
+  "meaningZh": "a. 有创造力的；创作的；产生的",
+  "inflections": [
+   "creatives"
+  ]
+ },
+ {
+  "headword": "creature",
+  "pos": "n",
+  "meaningZh": "n. 人；动物；创造物；生物",
+  "inflections": [
+   "creatures"
+  ]
+ },
+ {
+  "headword": "credit",
+  "pos": "n",
+  "meaningZh": "n. 信用；信任；荣誉；贷款\nvt. 归功于；赞颂；信任；相信",
+  "inflections": [
+   "credited",
+   "credits",
+   "crediting"
+  ]
+ },
+ {
+  "headword": "crew",
+  "pos": "n",
+  "meaningZh": "n. 全体人员；一群人；全体队员\ncrow的过去式",
+  "inflections": [
+   "crews",
+   "crewed",
+   "crewing"
+  ]
+ },
+ {
+  "headword": "crime",
+  "pos": "n",
+  "meaningZh": "n. 犯罪；罪行；罪恶",
+  "inflections": [
+   "crimes"
+  ]
+ },
+ {
+  "headword": "crisis",
+  "pos": "n",
+  "meaningZh": "n. 危机；危险期；紧要关头",
+  "inflections": [
+   "crises"
+  ]
+ },
+ {
+  "headword": "criterion",
+  "pos": "n",
+  "meaningZh": "n. 标准；准则；规范",
+  "inflections": [
+   "criteria"
+  ]
+ },
+ {
+  "headword": "critical",
+  "pos": "a",
+  "meaningZh": "a. 批评的；决定性的；危险的；临界的",
+  "inflections": []
+ },
+ {
+  "headword": "criticise",
+  "pos": "v",
+  "meaningZh": "v. 批评；吹毛求疵；非难",
+  "inflections": [
+   "criticised",
+   "criticising",
+   "criticises"
+  ]
+ },
+ {
+  "headword": "crop",
+  "pos": "n",
+  "meaningZh": "n. 农作物；产量；平头\nvt. 收割；修剪；种植",
+  "inflections": [
+   "crops",
+   "cropped",
+   "cropping"
+  ]
+ },
+ {
+  "headword": "cross",
+  "pos": "n",
+  "meaningZh": "n. 十字架；十字架形物件；交叉；十字标\na. 生气的；交叉的；相反的",
+  "inflections": [
+   "crossed",
+   "crossing",
+   "crosses"
+  ]
+ },
+ {
+  "headword": "crowd",
+  "pos": "n",
+  "meaningZh": "n. 群众；一伙人\nvt. 拥挤；挤满；挤进",
+  "inflections": [
+   "crowds",
+   "crowded",
+   "crowding"
+  ]
+ },
+ {
+  "headword": "crowded",
+  "pos": "a",
+  "meaningZh": "a. 拥挤的；塞满的",
+  "inflections": [
+   "crowd",
+   "pd"
+  ]
+ },
+ {
+  "headword": "crucial",
+  "pos": "a",
+  "meaningZh": "a. 决定性的；重要的；严厉的",
+  "inflections": []
+ },
+ {
+  "headword": "cruel",
+  "pos": "a",
+  "meaningZh": "a. 残酷的；令人极痛苦的",
+  "inflections": [
+   "cruellest",
+   "crueller"
+  ]
+ },
+ {
+  "headword": "cry",
+  "pos": "n",
+  "meaningZh": "n. 叫声；哭声；大叫\nvi. 哭；叫；喊",
+  "inflections": [
+   "cried",
+   "crying",
+   "cries"
+  ]
+ },
+ {
+  "headword": "cucumber",
+  "pos": "n",
+  "meaningZh": "n. 黄瓜",
+  "inflections": [
+   "cucumbers"
+  ]
+ },
+ {
+  "headword": "cuisine",
+  "pos": "n",
+  "meaningZh": "n. 烹调风格；烹调法；烹饪；厨房",
+  "inflections": [
+   "cuisines"
+  ]
+ },
+ {
+  "headword": "culture",
+  "pos": "n",
+  "meaningZh": "n. 文化；修养；耕种\nvt. 耕种；培养",
+  "inflections": [
+   "cultures",
+   "cultured",
+   "culturing"
+  ]
+ },
+ {
+  "headword": "cup",
+  "pos": "n",
+  "meaningZh": "n. 杯子；茶杯；优胜杯\nvt. 使成杯状；为...拔火罐",
+  "inflections": [
+   "cups",
+   "cupping",
+   "cupped"
+  ]
+ },
+ {
+  "headword": "cupboard",
+  "pos": "n",
+  "meaningZh": "n. 食橱；碗柜；餐具柜",
+  "inflections": [
+   "cupboards"
+  ]
+ },
+ {
+  "headword": "cure",
+  "pos": "n",
+  "meaningZh": "n. 治疗；治愈；治疗法\nvt. 治疗；治愈；改正；腌制",
+  "inflections": [
+   "cured",
+   "cures",
+   "curing"
+  ]
+ },
+ {
+  "headword": "curious",
+  "pos": "a",
+  "meaningZh": "a. 好奇的；求知的；古怪的",
+  "inflections": [
+   "curiouser"
+  ]
+ },
+ {
+  "headword": "currency",
+  "pos": "n",
+  "meaningZh": "n. 货币；通货；流通；通用",
+  "inflections": [
+   "currencies"
+  ]
+ },
+ {
+  "headword": "current",
+  "pos": "n",
+  "meaningZh": "n. 涌流；趋势；流\na. 流通的；现在的；当前的；流行的",
+  "inflections": [
+   "currents"
+  ]
+ },
+ {
+  "headword": "curtain",
+  "pos": "n",
+  "meaningZh": "n. 帐；幕；窗帘\nvt. 装帘子于；遮蔽",
+  "inflections": [
+   "curtains",
+   "curtained",
+   "curtaining"
+  ]
+ },
+ {
+  "headword": "curve",
+  "pos": "n",
+  "meaningZh": "n. 曲线；弯曲；曲线球\nvt. 弯；使弯曲",
+  "inflections": [
+   "curves",
+   "curving",
+   "curved"
+  ]
+ },
+ {
+  "headword": "custom",
+  "pos": "n",
+  "meaningZh": "n. 习惯；风俗；海关；自定义\na. 定制的",
+  "inflections": [
+   "customs"
+  ]
+ },
+ {
+  "headword": "customer",
+  "pos": "n",
+  "meaningZh": "n. 消费者",
+  "inflections": [
+   "customers"
+  ]
+ },
+ {
+  "headword": "cut",
+  "pos": "n",
+  "meaningZh": "n. 切口；割伤；降低；切\na. 经切割的；缩减的",
+  "inflections": [
+   "dp",
+   "cuts",
+   "cutting"
+  ]
+ },
+ {
+  "headword": "cute",
+  "pos": "a",
+  "meaningZh": "a. 可爱的；聪明的；伶俐的",
+  "inflections": [
+   "cutest",
+   "cuter"
+  ]
+ },
+ {
+  "headword": "cycle",
+  "pos": "n",
+  "meaningZh": "n. 周期；循环；自行车；一段时间\nvi. 循环；轮转；骑自行车",
+  "inflections": [
+   "cycles",
+   "cycling",
+   "cycled"
+  ]
+ },
+ {
+  "headword": "daily",
+  "pos": "a",
+  "meaningZh": "a. 每日的；日常的\nadv. 每日地；日常地",
+  "inflections": [
+   "dailies"
+  ]
+ },
+ {
+  "headword": "dam",
+  "pos": "n",
+  "meaningZh": "n. 水坝；障碍\nv. 控制；筑坝",
+  "inflections": [
+   "dams",
+   "dammed",
+   "damming"
+  ]
+ },
+ {
+  "headword": "damage",
+  "pos": "n",
+  "meaningZh": "n. 损害；伤害\nv. 损害",
+  "inflections": [
+   "damages",
+   "damaged",
+   "damaging"
+  ]
+ },
+ {
+  "headword": "damp",
+  "pos": "n",
+  "meaningZh": "n. 潮湿；湿气\na. 潮湿的",
+  "inflections": [
+   "damper",
+   "damped",
+   "damping",
+   "damps",
+   "dampest"
+  ]
+ },
+ {
+  "headword": "dance",
+  "pos": "n",
+  "meaningZh": "n. 跳舞；舞蹈；舞会\nv. 跳舞",
+  "inflections": [
+   "dancing",
+   "danced",
+   "dances"
+  ]
+ },
+ {
+  "headword": "danger",
+  "pos": "n",
+  "meaningZh": "n. 危险；威胁",
+  "inflections": [
+   "dangers"
+  ]
+ },
+ {
+  "headword": "dangerous",
+  "pos": "a",
+  "meaningZh": "a. 危险的",
+  "inflections": []
+ },
+ {
+  "headword": "dare",
+  "pos": "n",
+  "meaningZh": "n. 挑战；挑动；大胆\nv. 敢；胆敢",
+  "inflections": [
+   "dared",
+   "daring",
+   "dares"
+  ]
+ },
+ {
+  "headword": "dark",
+  "pos": "n",
+  "meaningZh": "n. 黑暗；夜；黄昏；模糊\na. 黑暗的；暗的；深色的；隐密的",
+  "inflections": [
+   "darker",
+   "darkest"
+  ]
+ },
+ {
+  "headword": "data",
+  "pos": "pl",
+  "meaningZh": "pl. 资料；数据",
+  "inflections": []
+ },
+ {
+  "headword": "database",
+  "pos": "n",
+  "meaningZh": "n. 数据库",
+  "inflections": [
+   "databases"
+  ]
+ },
+ {
+  "headword": "date",
+  "pos": "n",
+  "meaningZh": "n. 日期；约会；枣椰树\nvt. 约会；定日期",
+  "inflections": [
+   "dates",
+   "dated",
+   "dating"
+  ]
+ },
+ {
+  "headword": "daughter",
+  "pos": "n",
+  "meaningZh": "n. 女儿\na. 女儿的",
+  "inflections": [
+   "daughters"
+  ]
+ },
+ {
+  "headword": "dawn",
+  "pos": "n",
+  "meaningZh": "n. 破晓；黎明\nvi. 破晓",
+  "inflections": [
+   "dawned",
+   "dawns",
+   "dawning"
+  ]
+ },
+ {
+  "headword": "day",
+  "pos": "n",
+  "meaningZh": "n. 天；日子；白天；工作日",
+  "inflections": [
+   "days"
+  ]
+ },
+ {
+  "headword": "dead",
+  "pos": "a",
+  "meaningZh": "a. 死的；不活泼的；麻木的；熄灭的\nn. 死者",
+  "inflections": []
+ },
+ {
+  "headword": "deadline",
+  "pos": "n",
+  "meaningZh": "n. 最后期限；截止期限",
+  "inflections": [
+   "deadlines"
+  ]
+ },
+ {
+  "headword": "deaf",
+  "pos": "a",
+  "meaningZh": "a. 聋的",
+  "inflections": [
+   "deafer",
+   "deafest"
+  ]
+ },
+ {
+  "headword": "deal",
+  "pos": "n",
+  "meaningZh": "n. 交易；协定；数量；买卖\nvi. 处理；应付；做生意",
+  "inflections": [
+   "dealing",
+   "dealt",
+   "deals"
+  ]
+ },
+ {
+  "headword": "dear",
+  "pos": "n",
+  "meaningZh": "n. 亲爱的人\na. 亲爱的；昂贵的；严重的；急迫的",
+  "inflections": [
+   "dearest",
+   "dearer",
+   "dears"
+  ]
+ },
+ {
+  "headword": "death",
+  "pos": "n",
+  "meaningZh": "n. 死亡",
+  "inflections": [
+   "deaths"
+  ]
+ },
+ {
+  "headword": "debate",
+  "pos": "n",
+  "meaningZh": "n. 辩论；讨论\nv. 争论；辩论",
+  "inflections": [
+   "debates",
+   "debated",
+   "debating"
+  ]
+ },
+ {
+  "headword": "debt",
+  "pos": "n",
+  "meaningZh": "n. 债务；罪过",
+  "inflections": [
+   "debts"
+  ]
+ },
+ {
+  "headword": "decade",
+  "pos": "n",
+  "meaningZh": "n. 十年；十",
+  "inflections": [
+   "decades"
+  ]
+ },
+ {
+  "headword": "decent",
+  "pos": "a",
+  "meaningZh": "a. 有分寸的；得体的；大方的",
+  "inflections": []
+ },
+ {
+  "headword": "decide",
+  "pos": "v",
+  "meaningZh": "v. 决定；判决",
+  "inflections": [
+   "decided",
+   "deciding",
+   "decides"
+  ]
+ },
+ {
+  "headword": "decision",
+  "pos": "n",
+  "meaningZh": "n. 决定；决心；决断",
+  "inflections": [
+   "decisions"
+  ]
+ },
+ {
+  "headword": "declare",
+  "pos": "v",
+  "meaningZh": "v. 宣布；声明；申报；断言",
+  "inflections": [
+   "declared",
+   "declaring",
+   "declares"
+  ]
+ },
+ {
+  "headword": "decline",
+  "pos": "n",
+  "meaningZh": "n. 衰退；跌落；下降\nvt. 使降低；婉谢",
+  "inflections": [
+   "declined",
+   "declining",
+   "declines"
+  ]
+ },
+ {
+  "headword": "decorate",
+  "pos": "v",
+  "meaningZh": "v. 装饰",
+  "inflections": [
+   "decorated",
+   "decorating",
+   "decorates"
+  ]
+ },
+ {
+  "headword": "decrease",
+  "pos": "n",
+  "meaningZh": "n. 减少；减少量\nv. 减少",
+  "inflections": [
+   "decreased",
+   "decreases",
+   "decreasing"
+  ]
+ },
+ {
+  "headword": "dedicate",
+  "pos": "vt",
+  "meaningZh": "vt. 献出；贡献",
+  "inflections": [
+   "dedicated",
+   "dedicating",
+   "dedicates"
+  ]
+ },
+ {
+  "headword": "deep",
+  "pos": "a",
+  "meaningZh": "a. 深的\nadv. 深入地",
+  "inflections": [
+   "deeper",
+   "deepest",
+   "deeps"
+  ]
+ },
+ {
+  "headword": "deer",
+  "pos": "n",
+  "meaningZh": "n. 鹿",
+  "inflections": [
+   "deering"
+  ]
+ },
+ {
+  "headword": "defeat",
+  "pos": "n",
+  "meaningZh": "n. 败北；失败\nvt. 击败；使落空",
+  "inflections": [
+   "defeated",
+   "defeats",
+   "defeating"
+  ]
+ },
+ {
+  "headword": "defence",
+  "pos": "n",
+  "meaningZh": "n. 防卫；防卫设备",
+  "inflections": [
+   "defences"
+  ]
+ },
+ {
+  "headword": "defend",
+  "pos": "vt",
+  "meaningZh": "vt. 防护；辩护；防卫",
+  "inflections": [
+   "defending",
+   "defended",
+   "defends"
+  ]
+ },
+ {
+  "headword": "definitely",
+  "pos": "adv",
+  "meaningZh": "adv. 明确无疑地；清楚地",
+  "inflections": []
+ },
+ {
+  "headword": "definition",
+  "pos": "n",
+  "meaningZh": "n. 定义；精确度；清晰度",
+  "inflections": [
+   "definitions"
+  ]
+ },
+ {
+  "headword": "degree",
+  "pos": "n",
+  "meaningZh": "n. 程度；度数；学位；度",
+  "inflections": [
+   "degrees"
+  ]
+ },
+ {
+  "headword": "delay",
+  "pos": "n",
+  "meaningZh": "n. 耽搁；迟滞\nv. 耽搁；延迟",
+  "inflections": [
+   "delayed",
+   "delays",
+   "delaying"
+  ]
+ },
+ {
+  "headword": "delete",
+  "pos": "vt",
+  "meaningZh": "vt. 删除",
+  "inflections": [
+   "deleted",
+   "deleting",
+   "deletes"
+  ]
+ },
+ {
+  "headword": "delicate",
+  "pos": "a",
+  "meaningZh": "a. 细致优雅的；微妙的；美味的",
+  "inflections": []
+ },
+ {
+  "headword": "delicious",
+  "pos": "a",
+  "meaningZh": "a. 美味的",
+  "inflections": []
+ },
+ {
+  "headword": "delight",
+  "pos": "n",
+  "meaningZh": "n. 高兴；愉快\nvt. 使高兴；乐于",
+  "inflections": [
+   "delights",
+   "delighted",
+   "delighting"
+  ]
+ },
+ {
+  "headword": "deliver",
+  "pos": "vt",
+  "meaningZh": "vt. 递送；陈述；释放；发表",
+  "inflections": [
+   "delivered",
+   "delivering",
+   "delivers"
+  ]
+ },
+ {
+  "headword": "demand",
+  "pos": "n",
+  "meaningZh": "n. 要求；需求；需要\nv. 要求；查询",
+  "inflections": [
+   "demands",
+   "demanded",
+   "demanding"
+  ]
+ },
+ {
+  "headword": "demonstrate",
+  "pos": "vt",
+  "meaningZh": "vt. 示范；证明\nvi. 示威",
+  "inflections": [
+   "demonstrated",
+   "demonstrates",
+   "demonstrating"
+  ]
+ },
+ {
+  "headword": "dentist",
+  "pos": "n",
+  "meaningZh": "n. 牙科医生",
+  "inflections": [
+   "dentists"
+  ]
+ },
+ {
+  "headword": "deny",
+  "pos": "v",
+  "meaningZh": "v. 否认；拒绝",
+  "inflections": [
+   "denied",
+   "denying",
+   "denies"
+  ]
+ },
+ {
+  "headword": "department",
+  "pos": "n",
+  "meaningZh": "n. 部门；系；机关",
+  "inflections": [
+   "departments"
+  ]
+ },
+ {
+  "headword": "departure",
+  "pos": "n",
+  "meaningZh": "n. 离开；出发；违背；偏离",
+  "inflections": [
+   "departures"
+  ]
+ },
+ {
+  "headword": "depend",
+  "pos": "vi",
+  "meaningZh": "vi. 靠；视...而定；信赖",
+  "inflections": [
+   "depends",
+   "depending",
+   "depended"
+  ]
+ },
+ {
+  "headword": "depress",
+  "pos": "vt",
+  "meaningZh": "vt. 使沮丧；压低；降低；使萧条",
+  "inflections": [
+   "depressed",
+   "depresses",
+   "depressing"
+  ]
+ },
+ {
+  "headword": "depth",
+  "pos": "n",
+  "meaningZh": "n. 深度；深处；深奥",
+  "inflections": [
+   "depths"
+  ]
+ },
+ {
+  "headword": "describe",
+  "pos": "vt",
+  "meaningZh": "vt. 描述；描绘；画",
+  "inflections": [
+   "described",
+   "describes",
+   "describing"
+  ]
+ },
+ {
+  "headword": "description",
+  "pos": "n",
+  "meaningZh": "n. 描述；说明；种类",
+  "inflections": [
+   "descriptions"
+  ]
+ },
+ {
+  "headword": "desert",
+  "pos": "n",
+  "meaningZh": "n. 沙漠；应得的赏罚；功劳\na. 沙漠的；不毛的",
+  "inflections": [
+   "deserted",
+   "deserts",
+   "deserting"
+  ]
+ },
+ {
+  "headword": "deserve",
+  "pos": "vt",
+  "meaningZh": "vt. 该得到；值得\nvi. 应得报答",
+  "inflections": [
+   "deserves",
+   "deserved",
+   "deserving"
+  ]
+ },
+ {
+  "headword": "design",
+  "pos": "n",
+  "meaningZh": "n. 设计；图样；方案；企图\nv. 设计；计划",
+  "inflections": [
+   "designed",
+   "designs",
+   "designing"
+  ]
+ }
+]

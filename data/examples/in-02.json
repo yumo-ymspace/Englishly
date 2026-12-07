@@ -1,0 +1,2376 @@
+[
+ {
+  "headword": "beard",
+  "pos": "n",
+  "meaningZh": "n. 胡须\nvt. 抓住胡须；公开反对",
+  "inflections": [
+   "beards",
+   "bearding",
+   "bearded"
+  ]
+ },
+ {
+  "headword": "beat",
+  "pos": "n",
+  "meaningZh": "n. 心跳(声)；打；敲打声；拍子\nv. 打；拍打；打败",
+  "inflections": [
+   "pd",
+   "beaten",
+   "beating",
+   "beats"
+  ]
+ },
+ {
+  "headword": "beautiful",
+  "pos": "a",
+  "meaningZh": "a. 美丽的",
+  "inflections": []
+ },
+ {
+  "headword": "beauty",
+  "pos": "n",
+  "meaningZh": "n. 美；美人",
+  "inflections": [
+   "beauties"
+  ]
+ },
+ {
+  "headword": "because",
+  "pos": "conj",
+  "meaningZh": "conj. 因为",
+  "inflections": []
+ },
+ {
+  "headword": "become",
+  "pos": "vi",
+  "meaningZh": "vi. 变成；变得\nvt. 适合",
+  "inflections": [
+   "became",
+   "d",
+   "becomes",
+   "becoming"
+  ]
+ },
+ {
+  "headword": "bed",
+  "pos": "n",
+  "meaningZh": "n. 床；睡眠处；河床；底座\nvt. 提供宿处；栽种；安装",
+  "inflections": [
+   "beds",
+   "bedded",
+   "bedding"
+  ]
+ },
+ {
+  "headword": "bedroom",
+  "pos": "n",
+  "meaningZh": "n. 卧室",
+  "inflections": [
+   "bedrooms"
+  ]
+ },
+ {
+  "headword": "bee",
+  "pos": "n",
+  "meaningZh": "n. 蜜蜂；聚会",
+  "inflections": [
+   "bees"
+  ]
+ },
+ {
+  "headword": "beef",
+  "pos": "n",
+  "meaningZh": "n. 牛肉；肌肉\nvt. 养(牛)；宰(牛)",
+  "inflections": [
+   "beefed",
+   "beefing",
+   "beefs"
+  ]
+ },
+ {
+  "headword": "beer",
+  "pos": "n",
+  "meaningZh": "n. 啤酒",
+  "inflections": [
+   "beers"
+  ]
+ },
+ {
+  "headword": "before",
+  "pos": "prep",
+  "meaningZh": "prep. 在...之前\nconj. 在...之前",
+  "inflections": []
+ },
+ {
+  "headword": "begin",
+  "pos": "v",
+  "meaningZh": "v. 开始",
+  "inflections": [
+   "began",
+   "beginning",
+   "begun",
+   "begins"
+  ]
+ },
+ {
+  "headword": "behalf",
+  "pos": "n",
+  "meaningZh": "n. 利益；方面",
+  "inflections": []
+ },
+ {
+  "headword": "behave",
+  "pos": "vi",
+  "meaningZh": "vi. 举止端正；行为规矩\nvt. 检点(自己的)行为；使表现好",
+  "inflections": [
+   "behaving",
+   "behaved",
+   "behaves"
+  ]
+ },
+ {
+  "headword": "behaviour",
+  "pos": "n",
+  "meaningZh": "n. 行为；举止",
+  "inflections": [
+   "behaviours"
+  ]
+ },
+ {
+  "headword": "behind",
+  "pos": "adv",
+  "meaningZh": "adv. 在后地\nprep. 在...背后",
+  "inflections": []
+ },
+ {
+  "headword": "being",
+  "pos": "n",
+  "meaningZh": "n. 存在；性质；生命；人",
+  "inflections": [
+   "i",
+   "be",
+   "beings"
+  ]
+ },
+ {
+  "headword": "belief",
+  "pos": "n",
+  "meaningZh": "n. 信念；相信；信仰",
+  "inflections": [
+   "beliefs"
+  ]
+ },
+ {
+  "headword": "believe",
+  "pos": "v",
+  "meaningZh": "v. 相信",
+  "inflections": [
+   "believed",
+   "believes",
+   "believing"
+  ]
+ },
+ {
+  "headword": "bell",
+  "pos": "n",
+  "meaningZh": "n. 铃；钟",
+  "inflections": [
+   "bells",
+   "belled",
+   "belling"
+  ]
+ },
+ {
+  "headword": "belong",
+  "pos": "vi",
+  "meaningZh": "vi. 属于；合适",
+  "inflections": [
+   "belonging",
+   "belonged",
+   "belongs"
+  ]
+ },
+ {
+  "headword": "below",
+  "pos": "prep",
+  "meaningZh": "prep. 在下面\nadv. 在下面",
+  "inflections": []
+ },
+ {
+  "headword": "belt",
+  "pos": "n",
+  "meaningZh": "n. 带子；地带",
+  "inflections": [
+   "belts",
+   "belted",
+   "belting"
+  ]
+ },
+ {
+  "headword": "bend",
+  "pos": "vi",
+  "meaningZh": "vi. 变弯曲；屈服\nvt. 使弯曲；使屈服",
+  "inflections": [
+   "bent",
+   "bending",
+   "bends"
+  ]
+ },
+ {
+  "headword": "beneath",
+  "pos": "prep",
+  "meaningZh": "prep. 在...下方\nadv. 在...下方",
+  "inflections": []
+ },
+ {
+  "headword": "benefit",
+  "pos": "n",
+  "meaningZh": "n. 利益\nvt. 有益于",
+  "inflections": [
+   "benefits",
+   "benefited",
+   "benefiting"
+  ]
+ },
+ {
+  "headword": "beside",
+  "pos": "prep",
+  "meaningZh": "prep. 在旁边",
+  "inflections": []
+ },
+ {
+  "headword": "besides",
+  "pos": "prep",
+  "meaningZh": "prep. 除...之外\nadv. 而且；此外",
+  "inflections": []
+ },
+ {
+  "headword": "best",
+  "pos": "a",
+  "meaningZh": "a. 最好的\nadv. 最好地",
+  "inflections": [
+   "good",
+   "t",
+   "bests",
+   "bested",
+   "besting"
+  ]
+ },
+ {
+  "headword": "bet",
+  "pos": "n",
+  "meaningZh": "n. 打赌；赌注\nv. 打赌",
+  "inflections": [
+   "bets",
+   "betting",
+   "pd"
+  ]
+ },
+ {
+  "headword": "better",
+  "pos": "a",
+  "meaningZh": "a. 较好的\nadv. 比较好",
+  "inflections": [
+   "good",
+   "r",
+   "bettered",
+   "betters",
+   "bettering"
+  ]
+ },
+ {
+  "headword": "between",
+  "pos": "prep",
+  "meaningZh": "prep. 在...之间",
+  "inflections": []
+ },
+ {
+  "headword": "beyond",
+  "pos": "prep",
+  "meaningZh": "prep. 超过；在那一边；迟于\nadv. 在远处",
+  "inflections": []
+ },
+ {
+  "headword": "bias",
+  "pos": "n",
+  "meaningZh": "n. 偏见；斜纹\na. 偏斜的",
+  "inflections": [
+   "biased",
+   "biassing",
+   "biases"
+  ]
+ },
+ {
+  "headword": "big",
+  "pos": "a",
+  "meaningZh": "a. 大的；重要的\nadv. 大量地",
+  "inflections": [
+   "biggest",
+   "bigger"
+  ]
+ },
+ {
+  "headword": "bike",
+  "pos": "n",
+  "meaningZh": "n. 自行车；脚踏车",
+  "inflections": [
+   "bikes",
+   "biking",
+   "biked"
+  ]
+ },
+ {
+  "headword": "bill",
+  "pos": "n",
+  "meaningZh": "n. 帐单；清单；钞票；鸟嘴\nvt. 开帐单；(用招贴)宣布",
+  "inflections": [
+   "bills",
+   "billed",
+   "billing"
+  ]
+ },
+ {
+  "headword": "billion",
+  "pos": "num",
+  "meaningZh": "num. 十亿；十亿个",
+  "inflections": []
+ },
+ {
+  "headword": "bin",
+  "pos": "n",
+  "meaningZh": "n. (贮存谷物等的)容器；箱子",
+  "inflections": [
+   "bins",
+   "binned",
+   "binning"
+  ]
+ },
+ {
+  "headword": "biology",
+  "pos": "n",
+  "meaningZh": "n. 生物学",
+  "inflections": []
+ },
+ {
+  "headword": "bird",
+  "pos": "n",
+  "meaningZh": "n. 鸟；羽毛球\nvi. 打鸟",
+  "inflections": [
+   "birds",
+   "birding",
+   "birded"
+  ]
+ },
+ {
+  "headword": "birth",
+  "pos": "n",
+  "meaningZh": "n. 出生；起源",
+  "inflections": [
+   "births",
+   "birthing",
+   "birthed"
+  ]
+ },
+ {
+  "headword": "birthday",
+  "pos": "n",
+  "meaningZh": "n. 生日",
+  "inflections": [
+   "birthdays"
+  ]
+ },
+ {
+  "headword": "biscuit",
+  "pos": "n",
+  "meaningZh": "n. 饼干",
+  "inflections": [
+   "biscuits"
+  ]
+ },
+ {
+  "headword": "bit",
+  "pos": "n",
+  "meaningZh": "n. 少量；马嚼子；辅币\nvt. 给马上嚼子；控制",
+  "inflections": [
+   "bits",
+   "bite",
+   "pd"
+  ]
+ },
+ {
+  "headword": "bite",
+  "pos": "n",
+  "meaningZh": "n. 咬；一口\nv. 咬；刺痛；穿透",
+  "inflections": [
+   "bit",
+   "biting",
+   "bites"
+  ]
+ },
+ {
+  "headword": "bitter",
+  "pos": "a",
+  "meaningZh": "a. 苦的；痛苦的；怀恨的\nadv. 刺骨",
+  "inflections": [
+   "bitters",
+   "bittering",
+   "bittered"
+  ]
+ },
+ {
+  "headword": "black",
+  "pos": "n",
+  "meaningZh": "n. 黑色；黑颜料\na. 黑色的",
+  "inflections": [
+   "blacks",
+   "blacked",
+   "blacker",
+   "blackest",
+   "blacking"
+  ]
+ },
+ {
+  "headword": "blackboard",
+  "pos": "n",
+  "meaningZh": "n. 黑板",
+  "inflections": [
+   "blackboards"
+  ]
+ },
+ {
+  "headword": "blame",
+  "pos": "n",
+  "meaningZh": "n. 过失；责备\nvt. 责备；归咎于",
+  "inflections": [
+   "blamed",
+   "blaming",
+   "blames"
+  ]
+ },
+ {
+  "headword": "blank",
+  "pos": "n",
+  "meaningZh": "n. 空格；空白\na. 空白的；空虚的；完全的；无色的",
+  "inflections": [
+   "blanks",
+   "blanked",
+   "blanking",
+   "blanker"
+  ]
+ },
+ {
+  "headword": "blanket",
+  "pos": "n",
+  "meaningZh": "n. 毛毯；毯子\nvt. 掩盖；覆盖",
+  "inflections": [
+   "blankets",
+   "blanketed",
+   "blanketing"
+  ]
+ },
+ {
+  "headword": "bleed",
+  "pos": "vi",
+  "meaningZh": "vi. 流血；悲痛；渗出\nvt. 使出血；榨取",
+  "inflections": [
+   "bleeding",
+   "bleeds",
+   "bled"
+  ]
+ },
+ {
+  "headword": "bless",
+  "pos": "vt",
+  "meaningZh": "vt. 祝福；祈佑；使神圣化",
+  "inflections": [
+   "blessed",
+   "blessing",
+   "blesses"
+  ]
+ },
+ {
+  "headword": "blind",
+  "pos": "n",
+  "meaningZh": "n. 蒙蔽物；窗帘\na. 盲目的；瞎的；不加思考的",
+  "inflections": [
+   "blinds",
+   "blinded",
+   "blinder",
+   "blinding"
+  ]
+ },
+ {
+  "headword": "block",
+  "pos": "n",
+  "meaningZh": "n. 街区；木块；石块；块\nvt. 阻塞；封锁；使成块状",
+  "inflections": [
+   "blocks",
+   "blocked",
+   "blocking"
+  ]
+ },
+ {
+  "headword": "blog",
+  "pos": "n",
+  "meaningZh": "n. 博客；部落格；网络日志",
+  "inflections": [
+   "blogging",
+   "blogged",
+   "blogs"
+  ]
+ },
+ {
+  "headword": "blood",
+  "pos": "n",
+  "meaningZh": "n. 血；血统；流血；气质\nvt. 使出血；用血涂",
+  "inflections": [
+   "bloods",
+   "blooded",
+   "blooding"
+  ]
+ },
+ {
+  "headword": "blouse",
+  "pos": "n",
+  "meaningZh": "n. 宽松的上衣",
+  "inflections": [
+   "blouses",
+   "bloused",
+   "blousing"
+  ]
+ },
+ {
+  "headword": "blow",
+  "pos": "n",
+  "meaningZh": "n. 吹；打击；殴打；花开\nv. 吹；风吹；吹响；开花",
+  "inflections": [
+   "blew",
+   "blown",
+   "blowing",
+   "blows"
+  ]
+ },
+ {
+  "headword": "blue",
+  "pos": "n",
+  "meaningZh": "n. 蓝色\na. 蓝色的；下流的；忧郁的",
+  "inflections": [
+   "blues",
+   "bluing",
+   "blued"
+  ]
+ },
+ {
+  "headword": "board",
+  "pos": "n",
+  "meaningZh": "n. 木板；甲板；膳食；会议桌\nvt. 乘船；供膳食；用板覆盖",
+  "inflections": [
+   "boards",
+   "boarded",
+   "boarding"
+  ]
+ },
+ {
+  "headword": "boat",
+  "pos": "n",
+  "meaningZh": "n. 船\nvi. 乘船",
+  "inflections": [
+   "boats",
+   "boating",
+   "boated"
+  ]
+ },
+ {
+  "headword": "body",
+  "pos": "n",
+  "meaningZh": "n. 身体；人；尸体；主要部分\nvt. 赋以形体",
+  "inflections": [
+   "bodies",
+   "bodying",
+   "bodied"
+  ]
+ },
+ {
+  "headword": "boil",
+  "pos": "n",
+  "meaningZh": "n. 煮沸；沸腾；疖\nv. 煮沸；激动",
+  "inflections": [
+   "boiling",
+   "boiled",
+   "boils"
+  ]
+ },
+ {
+  "headword": "bomb",
+  "pos": "n",
+  "meaningZh": "n. 炸弹\nvt. 轰炸；投弹于",
+  "inflections": [
+   "bombs",
+   "bombed",
+   "bombing"
+  ]
+ },
+ {
+  "headword": "bond",
+  "pos": "n",
+  "meaningZh": "n. 捆绑物；结合；债券；契约\nvt. 存入关栈；使黏合",
+  "inflections": [
+   "bonds",
+   "bonded",
+   "bonding"
+  ]
+ },
+ {
+  "headword": "bone",
+  "pos": "n",
+  "meaningZh": "n. 骨头；骨；骨制品\nvt. 剔骨",
+  "inflections": [
+   "bones",
+   "boning",
+   "boned"
+  ]
+ },
+ {
+  "headword": "bonus",
+  "pos": "n",
+  "meaningZh": "n. 奖金；红利",
+  "inflections": [
+   "bonuses"
+  ]
+ },
+ {
+  "headword": "book",
+  "pos": "n",
+  "meaningZh": "n. 书；书籍；帐簿；名册\nv. 登记；预订",
+  "inflections": [
+   "books",
+   "booked",
+   "booking"
+  ]
+ },
+ {
+  "headword": "boost",
+  "pos": "n",
+  "meaningZh": "n. 推进；吹捧\nvt. 推进；提高；宣扬；促进",
+  "inflections": [
+   "boosted",
+   "boosting",
+   "boosts"
+  ]
+ },
+ {
+  "headword": "boot",
+  "pos": "n",
+  "meaningZh": "n. 长靴；踢；解雇；效用\nvt. 使穿靴；踢；解雇；有用",
+  "inflections": [
+   "boots",
+   "booted",
+   "booting"
+  ]
+ },
+ {
+  "headword": "border",
+  "pos": "n",
+  "meaningZh": "n. 边缘；边境；边界；花坛\nvt. 在...上镶边；接近",
+  "inflections": [
+   "borders",
+   "bordering",
+   "bordered"
+  ]
+ },
+ {
+  "headword": "bored",
+  "pos": "a",
+  "meaningZh": "a. 无聊的；烦人的；无趣的",
+  "inflections": [
+   "dp"
+  ]
+ },
+ {
+  "headword": "boring",
+  "pos": "a",
+  "meaningZh": "a. 烦人的；无聊的；无趣的",
+  "inflections": [
+   "i",
+   "borings"
+  ]
+ },
+ {
+  "headword": "born",
+  "pos": "a",
+  "meaningZh": "a. 天生的\nbear的过去分词",
+  "inflections": [
+   "bear",
+   "d",
+   "borning"
+  ]
+ },
+ {
+  "headword": "borrow",
+  "pos": "vt",
+  "meaningZh": "vt. 借；借入；借用\nvi. 借",
+  "inflections": [
+   "borrowed",
+   "borrowing",
+   "borrows"
+  ]
+ },
+ {
+  "headword": "boss",
+  "pos": "n",
+  "meaningZh": "n. 老板；上司；岩瘤；浮雕\nvt. 指挥；控制；浮雕",
+  "inflections": [
+   "bosses",
+   "bossing",
+   "bossed"
+  ]
+ },
+ {
+  "headword": "botanical",
+  "pos": "a",
+  "meaningZh": "a. 植物学的\nn. 植物性药材",
+  "inflections": [
+   "botanicals"
+  ]
+ },
+ {
+  "headword": "both",
+  "pos": "a",
+  "meaningZh": "a. 两者的\nadv. 两者都",
+  "inflections": []
+ },
+ {
+  "headword": "bother",
+  "pos": "vt",
+  "meaningZh": "vt. 烦扰；迷惑\nvi. 烦恼；操心",
+  "inflections": [
+   "bothered",
+   "bothering",
+   "bothers"
+  ]
+ },
+ {
+  "headword": "bottle",
+  "pos": "n",
+  "meaningZh": "n. 瓶子；酒瓶\nvt. 装瓶；抑制；围困",
+  "inflections": [
+   "bottles",
+   "bottled",
+   "bottling"
+  ]
+ },
+ {
+  "headword": "bottom",
+  "pos": "n",
+  "meaningZh": "n. 底部\na. 底部的",
+  "inflections": [
+   "bottoms",
+   "bottoming",
+   "bottomed"
+  ]
+ },
+ {
+  "headword": "bounce",
+  "pos": "n",
+  "meaningZh": "n. 跳；跳跃；弹力；撞击\nvi. 反跳；弹跳",
+  "inflections": [
+   "bounced",
+   "bouncing",
+   "bounces"
+  ]
+ },
+ {
+  "headword": "bound",
+  "pos": "n",
+  "meaningZh": "n. 跃；回跳；范围；边界\na. 受约束的；装有封面的；有义务的；关联的",
+  "inflections": [
+   "bind",
+   "dp",
+   "bounds",
+   "bounded",
+   "bounding"
+  ]
+ },
+ {
+  "headword": "boundary",
+  "pos": "n",
+  "meaningZh": "n. 边界；分界线",
+  "inflections": [
+   "boundaries"
+  ]
+ },
+ {
+  "headword": "bow",
+  "pos": "n",
+  "meaningZh": "n. 弓；眼睛框\nv. 用弓拉琴；弯成弓形",
+  "inflections": [
+   "bowed",
+   "bows",
+   "bowing"
+  ]
+ },
+ {
+  "headword": "bowl",
+  "pos": "n",
+  "meaningZh": "n. 碗；木球；大酒杯\nv. 滚木球；快而稳地行驶",
+  "inflections": [
+   "bowls",
+   "bowled",
+   "bowling"
+  ]
+ },
+ {
+  "headword": "bowling",
+  "pos": "n",
+  "meaningZh": "n. 保龄球戏",
+  "inflections": [
+   "bowl",
+   "i"
+  ]
+ },
+ {
+  "headword": "box",
+  "pos": "n",
+  "meaningZh": "n. 盒子；箱；方框；一巴掌\nvt. 装...入盒中；装箱；打耳光",
+  "inflections": [
+   "boxes",
+   "boxed",
+   "boxing"
+  ]
+ },
+ {
+  "headword": "boxing",
+  "pos": "n",
+  "meaningZh": "n. 拳击",
+  "inflections": [
+   "box",
+   "i"
+  ]
+ },
+ {
+  "headword": "boy",
+  "pos": "n",
+  "meaningZh": "n. 男孩",
+  "inflections": [
+   "boys"
+  ]
+ },
+ {
+  "headword": "brain",
+  "pos": "n",
+  "meaningZh": "n. 脑\nvt. 打碎脑部",
+  "inflections": [
+   "brains",
+   "braining",
+   "brained"
+  ]
+ },
+ {
+  "headword": "branch",
+  "pos": "n",
+  "meaningZh": "n. 树枝；支店；支流；分部\nvi. 分支；出枝",
+  "inflections": [
+   "branches",
+   "branching",
+   "branched"
+  ]
+ },
+ {
+  "headword": "brand",
+  "pos": "n",
+  "meaningZh": "n. 商标；牌子；烙印\nvt. 打烙印于",
+  "inflections": [
+   "brands",
+   "branded",
+   "branding"
+  ]
+ },
+ {
+  "headword": "brave",
+  "pos": "a",
+  "meaningZh": "a. 勇敢的；美好的；华丽的\nn. 勇敢者",
+  "inflections": [
+   "braved",
+   "braver",
+   "bravest",
+   "braving",
+   "braves"
+  ]
+ },
+ {
+  "headword": "bread",
+  "pos": "n",
+  "meaningZh": "n. 面包；生计；食物\nvt. 裹以面包屑",
+  "inflections": [
+   "breads",
+   "breading",
+   "breaded"
+  ]
+ },
+ {
+  "headword": "break",
+  "pos": "n",
+  "meaningZh": "n. 休息；中断；破裂处；绝交\nvt. 打破；弄破；弄坏；破坏",
+  "inflections": [
+   "broke",
+   "broken",
+   "breaking",
+   "breaks"
+  ]
+ },
+ {
+  "headword": "breakfast",
+  "pos": "n",
+  "meaningZh": "n. 早餐",
+  "inflections": [
+   "breakfasts",
+   "breakfasted",
+   "breakfasting"
+  ]
+ },
+ {
+  "headword": "breast",
+  "pos": "n",
+  "meaningZh": "n. 胸部；乳房；胸怀\nvt. 以胸对着；面对",
+  "inflections": [
+   "breasts",
+   "breasted",
+   "breasting"
+  ]
+ },
+ {
+  "headword": "breath",
+  "pos": "n",
+  "meaningZh": "n. 呼吸；气息；瞬间",
+  "inflections": [
+   "breaths"
+  ]
+ },
+ {
+  "headword": "breathe",
+  "pos": "vi",
+  "meaningZh": "vi. 呼吸；生存；低语\nvt. 呼吸；使喘息；发散；低声说",
+  "inflections": [
+   "breathing",
+   "breathed",
+   "breathes"
+  ]
+ },
+ {
+  "headword": "brick",
+  "pos": "n",
+  "meaningZh": "n. 砖块；积木\na. 用砖做的",
+  "inflections": [
+   "bricks",
+   "bricked",
+   "bricking"
+  ]
+ },
+ {
+  "headword": "bride",
+  "pos": "n",
+  "meaningZh": "n. 新娘",
+  "inflections": [
+   "brides"
+  ]
+ },
+ {
+  "headword": "bridge",
+  "pos": "n",
+  "meaningZh": "n. 桥；舰桥；桥梁；桥牌\nvt. 架桥于；跨越",
+  "inflections": [
+   "bridges",
+   "bridged",
+   "bridging"
+  ]
+ },
+ {
+  "headword": "brief",
+  "pos": "n",
+  "meaningZh": "n. 摘要；简报\na. 简短的；短暂的",
+  "inflections": [
+   "briefed",
+   "briefs",
+   "briefing",
+   "briefest",
+   "briefer"
+  ]
+ },
+ {
+  "headword": "bright",
+  "pos": "a",
+  "meaningZh": "a. 明亮的；聪明的；鲜明的；欢快的\nadv. 明亮地；欢快地",
+  "inflections": [
+   "brighter",
+   "brightest"
+  ]
+ },
+ {
+  "headword": "brilliant",
+  "pos": "a",
+  "meaningZh": "a. 光辉的；灿烂的；有才气的",
+  "inflections": [
+   "brilliants"
+  ]
+ },
+ {
+  "headword": "bring",
+  "pos": "vt",
+  "meaningZh": "vt. 带来；产生；促使；提出\nvi. 生产",
+  "inflections": [
+   "brought",
+   "bringing",
+   "brings"
+  ]
+ },
+ {
+  "headword": "broad",
+  "pos": "a",
+  "meaningZh": "a. 宽广的；辽阔的；广大的；显著的\nadv. 宽阔地",
+  "inflections": [
+   "broader",
+   "broadest",
+   "broads"
+  ]
+ },
+ {
+  "headword": "broadcast",
+  "pos": "n",
+  "meaningZh": "n. 广播；传播\na. 广播的",
+  "inflections": [
+   "broadcasts",
+   "dp",
+   "broadcasting"
+  ]
+ },
+ {
+  "headword": "brochure",
+  "pos": "n",
+  "meaningZh": "n. 小册子；小册",
+  "inflections": [
+   "brochures"
+  ]
+ },
+ {
+  "headword": "brother",
+  "pos": "n",
+  "meaningZh": "n. 兄弟",
+  "inflections": [
+   "brothers"
+  ]
+ },
+ {
+  "headword": "brown",
+  "pos": "n",
+  "meaningZh": "n. 褐色\na. 褐色的",
+  "inflections": [
+   "browns",
+   "browned",
+   "browner",
+   "browning"
+  ]
+ },
+ {
+  "headword": "brush",
+  "pos": "n",
+  "meaningZh": "n. 刷子；毛笔；争吵\nvt. 刷",
+  "inflections": [
+   "brushed",
+   "brushing",
+   "brushes"
+  ]
+ },
+ {
+  "headword": "budget",
+  "pos": "n",
+  "meaningZh": "n. 预算\nvi. 编预算",
+  "inflections": [
+   "budgets",
+   "budgeted",
+   "budgeting"
+  ]
+ },
+ {
+  "headword": "buffet",
+  "pos": "n",
+  "meaningZh": "n. 自助餐；小卖部；碗橱；殴打\nvt. 连续打；冲击；搏斗",
+  "inflections": [
+   "buffets",
+   "buffetted",
+   "buffeting",
+   "buffeted"
+  ]
+ },
+ {
+  "headword": "bug",
+  "pos": "n",
+  "meaningZh": "n. 错误；虫；病菌；缺陷\nvt. 装防盗报警器；装窃听器；激怒",
+  "inflections": [
+   "bugs",
+   "bugged",
+   "bugging"
+  ]
+ },
+ {
+  "headword": "build",
+  "pos": "v",
+  "meaningZh": "v. 建立；建筑\nn. 构造；体格",
+  "inflections": [
+   "built",
+   "building",
+   "builds"
+  ]
+ },
+ {
+  "headword": "building",
+  "pos": "n",
+  "meaningZh": "n. 建筑物；建筑",
+  "inflections": [
+   "build",
+   "i",
+   "buildings"
+  ]
+ },
+ {
+  "headword": "bully",
+  "pos": "n",
+  "meaningZh": "n. 欺凌弱小者；土霸\nvt. 威胁；恐吓；欺负",
+  "inflections": [
+   "bullied",
+   "bullies",
+   "bullying"
+  ]
+ },
+ {
+  "headword": "bunch",
+  "pos": "n",
+  "meaningZh": "n. 串；束",
+  "inflections": [
+   "bunches",
+   "bunched",
+   "bunching"
+  ]
+ },
+ {
+  "headword": "burn",
+  "pos": "vt",
+  "meaningZh": "vt. 烧；烧毁；烧伤\nvi. 燃烧；发热；烧毁",
+  "inflections": [
+   "burnt",
+   "burning",
+   "burned",
+   "burns"
+  ]
+ },
+ {
+  "headword": "burst",
+  "pos": "n",
+  "meaningZh": "n. 破裂；突发；爆发\nv. 爆裂；突发；充满",
+  "inflections": [
+   "pd",
+   "bursting",
+   "bursts"
+  ]
+ },
+ {
+  "headword": "bury",
+  "pos": "vt",
+  "meaningZh": "vt. 埋葬；埋藏",
+  "inflections": [
+   "buried",
+   "burying",
+   "buries"
+  ]
+ },
+ {
+  "headword": "bus",
+  "pos": "n",
+  "meaningZh": "n. 公共汽车",
+  "inflections": [
+   "buses",
+   "bussing",
+   "bussed",
+   "busses"
+  ]
+ },
+ {
+  "headword": "business",
+  "pos": "n",
+  "meaningZh": "n. 生意；事情；业务；商业",
+  "inflections": [
+   "businesses"
+  ]
+ },
+ {
+  "headword": "busy",
+  "pos": "a",
+  "meaningZh": "a. 忙碌的；热闹的；没空的\nvt. 使忙",
+  "inflections": [
+   "busiest",
+   "busied",
+   "busier",
+   "busying",
+   "busies"
+  ]
+ },
+ {
+  "headword": "but",
+  "pos": "prep",
+  "meaningZh": "prep. 除了\nconj. 但是",
+  "inflections": []
+ },
+ {
+  "headword": "butcher",
+  "pos": "n",
+  "meaningZh": "n. 屠夫；肉商；小贩\nvt. 屠宰；屠杀",
+  "inflections": [
+   "butchered",
+   "butchering",
+   "butchers"
+  ]
+ },
+ {
+  "headword": "butter",
+  "pos": "n",
+  "meaningZh": "n. 奶油；黄油\nvt. 涂黄油于",
+  "inflections": [
+   "buttered",
+   "buttering",
+   "butters"
+  ]
+ },
+ {
+  "headword": "butterfly",
+  "pos": "n",
+  "meaningZh": "n. 蝴蝶",
+  "inflections": [
+   "butterflies",
+   "butterflying",
+   "butterflied"
+  ]
+ },
+ {
+  "headword": "button",
+  "pos": "n",
+  "meaningZh": "n. 钮扣；按钮\nvi. 扣住",
+  "inflections": [
+   "buttons",
+   "buttoned",
+   "buttoning"
+  ]
+ },
+ {
+  "headword": "buy",
+  "pos": "vt",
+  "meaningZh": "vt. 买；获得\nvi. 买",
+  "inflections": [
+   "bought",
+   "buying",
+   "buys"
+  ]
+ },
+ {
+  "headword": "by",
+  "pos": "prep",
+  "meaningZh": "prep. 被；经；由；在...之旁\nadv. 经过；在近处",
+  "inflections": []
+ },
+ {
+  "headword": "cabbage",
+  "pos": "n",
+  "meaningZh": "n. 卷心菜",
+  "inflections": [
+   "cabbages",
+   "cabbaging",
+   "cabbaged"
+  ]
+ },
+ {
+  "headword": "café",
+  "pos": null,
+  "meaningZh": null,
+  "inflections": []
+ },
+ {
+  "headword": "cafeteria",
+  "pos": "n",
+  "meaningZh": "n. 自助餐厅",
+  "inflections": [
+   "cafeterias"
+  ]
+ },
+ {
+  "headword": "cage",
+  "pos": "n",
+  "meaningZh": "n. 笼；牢房；战俘营\nvt. 关进笼内",
+  "inflections": [
+   "cages",
+   "caged",
+   "caging"
+  ]
+ },
+ {
+  "headword": "cake",
+  "pos": "n",
+  "meaningZh": "n. 蛋糕；块；饼\nvt. 使结块；加块状物于",
+  "inflections": [
+   "cakes",
+   "caked",
+   "caking"
+  ]
+ },
+ {
+  "headword": "calculate",
+  "pos": "v",
+  "meaningZh": "v. 计算；预测；计划；打算",
+  "inflections": [
+   "calculated",
+   "calculating",
+   "calculates"
+  ]
+ },
+ {
+  "headword": "calendar",
+  "pos": "n",
+  "meaningZh": "n. 日历；日程表\nvt. 列入表中",
+  "inflections": [
+   "calendars",
+   "calendaring",
+   "calendared"
+  ]
+ },
+ {
+  "headword": "call",
+  "pos": "n",
+  "meaningZh": "n. 呼叫；访问；打电话；号召\nvt. 呼叫；召集；打电话",
+  "inflections": [
+   "called",
+   "calling",
+   "calls"
+  ]
+ },
+ {
+  "headword": "calligraphy",
+  "pos": "n",
+  "meaningZh": "n. 笔迹；书法",
+  "inflections": [
+   "calligraphies"
+  ]
+ },
+ {
+  "headword": "calm",
+  "pos": "n",
+  "meaningZh": "n. 平稳；风平浪静\na. 平静的；冷静的",
+  "inflections": [
+   "calmer",
+   "calming",
+   "calmed",
+   "calms"
+  ]
+ },
+ {
+  "headword": "calorie",
+  "pos": "n",
+  "meaningZh": "n. 卡路里（热量单位）",
+  "inflections": []
+ },
+ {
+  "headword": "camel",
+  "pos": "n",
+  "meaningZh": "n. 骆驼；打捞浮筒",
+  "inflections": [
+   "camels"
+  ]
+ },
+ {
+  "headword": "camera",
+  "pos": "n",
+  "meaningZh": "n. 照相机；摄影机；密谈室；暗箱",
+  "inflections": [
+   "cameras"
+  ]
+ },
+ {
+  "headword": "camp",
+  "pos": "n",
+  "meaningZh": "n. 露营；帐篷\nvi. 露营；扎营",
+  "inflections": [
+   "camps",
+   "camping",
+   "camped",
+   "camper"
+  ]
+ },
+ {
+  "headword": "campaign",
+  "pos": "n",
+  "meaningZh": "n. 战役；运动；竞选运动\nvi. 参加运动；作战",
+  "inflections": [
+   "campaigns",
+   "campaigning",
+   "campaigned"
+  ]
+ },
+ {
+  "headword": "campus",
+  "pos": "n",
+  "meaningZh": "n. 校园；大学生活",
+  "inflections": []
+ },
+ {
+  "headword": "can",
+  "pos": "vt",
+  "meaningZh": "vt. 装罐\nn. 罐头；容器",
+  "inflections": [
+   "cans",
+   "could"
+  ]
+ },
+ {
+  "headword": "canal",
+  "pos": "n",
+  "meaningZh": "n. 运河；水道；管；沟渠\nvt. 开运河",
+  "inflections": [
+   "canals",
+   "canalling",
+   "canalled"
+  ]
+ },
+ {
+  "headword": "cancel",
+  "pos": "n",
+  "meaningZh": "n. 取消；撤消；盖销(邮票)\nvt. 取消；删去；抵销；盖销",
+  "inflections": [
+   "cancelled",
+   "cancelling",
+   "cancels"
+  ]
+ },
+ {
+  "headword": "cancer",
+  "pos": "n",
+  "meaningZh": "n. 癌；恶性肿瘤",
+  "inflections": [
+   "cancers"
+  ]
+ },
+ {
+  "headword": "candidate",
+  "pos": "n",
+  "meaningZh": "n. 候选人；投考者",
+  "inflections": [
+   "candidates"
+  ]
+ },
+ {
+  "headword": "candle",
+  "pos": "n",
+  "meaningZh": "n. 蜡烛\nvt. 对着光检查",
+  "inflections": [
+   "candles",
+   "candling",
+   "candled"
+  ]
+ },
+ {
+  "headword": "candy",
+  "pos": "n",
+  "meaningZh": "n. 糖果；冰糖\nvt. 用糖煮；使结晶为砂糖",
+  "inflections": [
+   "candied",
+   "candies",
+   "candying"
+  ]
+ },
+ {
+  "headword": "canteen",
+  "pos": "n",
+  "meaningZh": "n. 水壶；军中俱乐部；临时流动餐馆；小卖部",
+  "inflections": [
+   "canteens"
+  ]
+ },
+ {
+  "headword": "cap",
+  "pos": "n",
+  "meaningZh": "n. 盖子；帽子\nvt. 戴帽子；覆盖；胜过",
+  "inflections": [
+   "caps",
+   "capped",
+   "capping"
+  ]
+ },
+ {
+  "headword": "capable",
+  "pos": "a",
+  "meaningZh": "a. 有能力的；能的；能干的",
+  "inflections": []
+ },
+ {
+  "headword": "capacity",
+  "pos": "n",
+  "meaningZh": "n. 容量；能力；才能；资格",
+  "inflections": [
+   "capacities"
+  ]
+ },
+ {
+  "headword": "capital",
+  "pos": "n",
+  "meaningZh": "n. 首都；大写字母；资本\na. 首都的；重要的",
+  "inflections": [
+   "capitals"
+  ]
+ },
+ {
+  "headword": "capsule",
+  "pos": "n",
+  "meaningZh": "n. 胶囊；蒴果；瓶帽；航天舱",
+  "inflections": [
+   "capsules",
+   "capsuling",
+   "capsuled"
+  ]
+ },
+ {
+  "headword": "captain",
+  "pos": "n",
+  "meaningZh": "n. 船长；指挥官；海军上校；首领\nvt. 率领；指挥",
+  "inflections": [
+   "captains",
+   "captained",
+   "captaining"
+  ]
+ },
+ {
+  "headword": "capture",
+  "pos": "n",
+  "meaningZh": "n. 抓取；战利品；捕获之物\nvt. 抓取；获得；迷住",
+  "inflections": [
+   "captured",
+   "capturing",
+   "captures"
+  ]
+ },
+ {
+  "headword": "car",
+  "pos": "n",
+  "meaningZh": "n. 汽车；客车",
+  "inflections": [
+   "cars"
+  ]
+ },
+ {
+  "headword": "carbon",
+  "pos": "n",
+  "meaningZh": "n. 碳；副本；复写纸",
+  "inflections": [
+   "carbons"
+  ]
+ },
+ {
+  "headword": "card",
+  "pos": "n",
+  "meaningZh": "n. 卡片；纸牌；节目单；明信片\nvt. 备置卡片；记于卡片上；梳理",
+  "inflections": [
+   "cards",
+   "carded",
+   "carding"
+  ]
+ },
+ {
+  "headword": "care",
+  "pos": "n",
+  "meaningZh": "n. 小心；照料；忧虑\nvi. 关心；介意",
+  "inflections": [
+   "cared",
+   "cares",
+   "caring"
+  ]
+ },
+ {
+  "headword": "career",
+  "pos": "n",
+  "meaningZh": "n. 事业；生涯；成功",
+  "inflections": [
+   "careers",
+   "careered",
+   "careering"
+  ]
+ },
+ {
+  "headword": "careful",
+  "pos": "a",
+  "meaningZh": "a. 小心的；谨慎的",
+  "inflections": []
+ },
+ {
+  "headword": "careless",
+  "pos": "a",
+  "meaningZh": "a. 粗心的；不关心的；无忧无虑的",
+  "inflections": []
+ },
+ {
+  "headword": "carpet",
+  "pos": "n",
+  "meaningZh": "n. 地毯；地毯状物\nvt. 铺以地毯；铺盖",
+  "inflections": [
+   "carpets",
+   "carpeted",
+   "carpeting"
+  ]
+ },
+ {
+  "headword": "carrot",
+  "pos": "n",
+  "meaningZh": "n. 胡萝卜",
+  "inflections": [
+   "carrots"
+  ]
+ },
+ {
+  "headword": "carry",
+  "pos": "n",
+  "meaningZh": "n. 进位；射程；运载\nvt. 携带；运送；支持；传送",
+  "inflections": [
+   "carried",
+   "carrying",
+   "carries"
+  ]
+ },
+ {
+  "headword": "cartoon",
+  "pos": "n",
+  "meaningZh": "n. 卡通画；漫画\nv. 画漫画",
+  "inflections": [
+   "cartoons",
+   "cartooned",
+   "cartooning"
+  ]
+ },
+ {
+  "headword": "carve",
+  "pos": "v",
+  "meaningZh": "v. 雕刻；切开",
+  "inflections": [
+   "carved",
+   "carving",
+   "carves"
+  ]
+ },
+ {
+  "headword": "case",
+  "pos": "n",
+  "meaningZh": "n. 情形；情况；箱；容器\nvt. 装箱；包盖",
+  "inflections": [
+   "cases",
+   "casing",
+   "cased"
+  ]
+ },
+ {
+  "headword": "cash",
+  "pos": "n",
+  "meaningZh": "n. 现金\nvt. 兑现",
+  "inflections": [
+   "cashing",
+   "cashed",
+   "cashes"
+  ]
+ },
+ {
+  "headword": "cast",
+  "pos": "n",
+  "meaningZh": "n. 演员阵容；投掷；铸件；预测\nvt. 投；掷；抛；脱落",
+  "inflections": [
+   "dp",
+   "casting",
+   "casts"
+  ]
+ },
+ {
+  "headword": "castle",
+  "pos": "n",
+  "meaningZh": "n. 城堡；象棋中的车\nvt. 置于城堡中；盘踞于",
+  "inflections": [
+   "castles",
+   "castling",
+   "castled"
+  ]
+ },
+ {
+  "headword": "casual",
+  "pos": "a",
+  "meaningZh": "a. 偶然的；不经意的；便装的\nn. 临时工；待命士兵",
+  "inflections": [
+   "casuals"
+  ]
+ },
+ {
+  "headword": "cat",
+  "pos": "n",
+  "meaningZh": "n. 猫；恶妇\nvi. 呕吐",
+  "inflections": [
+   "cats",
+   "catting",
+   "catted"
+  ]
+ },
+ {
+  "headword": "catch",
+  "pos": "n",
+  "meaningZh": "n. 捕捉；陷阱；捕捉之物；抓\nvt. 捕捉；赶上；感染；听清楚",
+  "inflections": [
+   "caught",
+   "catching",
+   "catches"
+  ]
+ },
+ {
+  "headword": "category",
+  "pos": "n",
+  "meaningZh": "n. 种类；类项",
+  "inflections": [
+   "categories"
+  ]
+ },
+ {
+  "headword": "cattle",
+  "pos": "n",
+  "meaningZh": "n. 牛；家畜",
+  "inflections": [
+   "s"
+  ]
+ },
+ {
+  "headword": "cause",
+  "pos": "n",
+  "meaningZh": "n. 原因；目标\nvt. 引起；使产生；使遭受",
+  "inflections": [
+   "caused",
+   "causing",
+   "causes"
+  ]
+ },
+ {
+  "headword": "cautious",
+  "pos": "a",
+  "meaningZh": "a. 谨慎的；小心的",
+  "inflections": []
+ },
+ {
+  "headword": "cave",
+  "pos": "n",
+  "meaningZh": "n. 洞；穴\nvi. 凹陷；塌落",
+  "inflections": [
+   "caves",
+   "caved",
+   "caving"
+  ]
+ },
+ {
+  "headword": "CE",
+  "pos": null,
+  "meaningZh": null,
+  "inflections": [
+   "ces",
+   "ced"
+  ]
+ },
+ {
+  "headword": "cease",
+  "pos": "n",
+  "meaningZh": "n. 停止\nv. 停止；终了",
+  "inflections": [
+   "ceased",
+   "ceases",
+   "ceasing"
+  ]
+ },
+ {
+  "headword": "ceiling",
+  "pos": "n",
+  "meaningZh": "n. 天花板",
+  "inflections": [
+   "ceilings"
+  ]
+ },
+ {
+  "headword": "celebrate",
+  "pos": "v",
+  "meaningZh": "v. 庆祝；祝贺；举行",
+  "inflections": [
+   "celebrating",
+   "celebrated",
+   "celebrates"
+  ]
+ },
+ {
+  "headword": "celebrity",
+  "pos": "n",
+  "meaningZh": "n. 名声；名人",
+  "inflections": [
+   "celebrities"
+  ]
+ },
+ {
+  "headword": "cell",
+  "pos": "n",
+  "meaningZh": "n. 单元；细胞；电池",
+  "inflections": [
+   "cells"
+  ]
+ },
+ {
+  "headword": "cent",
+  "pos": "n",
+  "meaningZh": "n. 分",
+  "inflections": [
+   "cents"
+  ]
+ },
+ {
+  "headword": "centimetre",
+  "pos": "n",
+  "meaningZh": "n. 厘米；公分",
+  "inflections": [
+   "centimetres"
+  ]
+ },
+ {
+  "headword": "central",
+  "pos": "a",
+  "meaningZh": "a. 中央的；重要的",
+  "inflections": []
+ },
+ {
+  "headword": "centre",
+  "pos": "n",
+  "meaningZh": "n. 中心；中心点；中锋\na. 中央的；位在正中的",
+  "inflections": [
+   "centres",
+   "centred",
+   "centring"
+  ]
+ },
+ {
+  "headword": "century",
+  "pos": "n",
+  "meaningZh": "n. 世纪；百年",
+  "inflections": [
+   "centuries"
+  ]
+ },
+ {
+  "headword": "ceremony",
+  "pos": "n",
+  "meaningZh": "n. 典礼；仪式；礼节",
+  "inflections": [
+   "ceremonies"
+  ]
+ },
+ {
+  "headword": "certain",
+  "pos": "a",
+  "meaningZh": "a. 确定的；某一个的；必然的",
+  "inflections": []
+ },
+ {
+  "headword": "certainly",
+  "pos": "adv",
+  "meaningZh": "adv. 确定地",
+  "inflections": []
+ },
+ {
+  "headword": "certificate",
+  "pos": "n",
+  "meaningZh": "n. 证书；证明书\nvt. 发给证明书；用证书批准；用证书证明",
+  "inflections": [
+   "certificates",
+   "certificated",
+   "certificating"
+  ]
+ },
+ {
+  "headword": "chain",
+  "pos": "n",
+  "meaningZh": "n. 链；枷锁；束缚\nvt. 用铁练锁住；束缚；囚禁",
+  "inflections": [
+   "chains",
+   "chained",
+   "chaining"
+  ]
+ },
+ {
+  "headword": "chair",
+  "pos": "n",
+  "meaningZh": "n. 椅子；显要的席位；主席\nvt. 使入座；使就任要职",
+  "inflections": [
+   "chairs",
+   "chaired",
+   "chairing"
+  ]
+ },
+ {
+  "headword": "chairman",
+  "pos": "n",
+  "meaningZh": "n. 主席；会长",
+  "inflections": [
+   "chairmen",
+   "chairmanning",
+   "chairmanned",
+   "chairmans"
+  ]
+ },
+ {
+  "headword": "chalk",
+  "pos": "n",
+  "meaningZh": "n. 粉笔；白垩\nvt. 用粉笔写；记录",
+  "inflections": [
+   "chalked",
+   "chalks",
+   "chalking"
+  ]
+ },
+ {
+  "headword": "challenge",
+  "pos": "n",
+  "meaningZh": "n. 挑战；盘问\nvt. 向...挑战；要求；怀疑",
+  "inflections": [
+   "challenges",
+   "challenged",
+   "challenging"
+  ]
+ },
+ {
+  "headword": "champion",
+  "pos": "n",
+  "meaningZh": "n. 冠军；拥护者；战士\nvt. 保卫；拥护",
+  "inflections": [
+   "champions",
+   "championed",
+   "championing"
+  ]
+ },
+ {
+  "headword": "chance",
+  "pos": "n",
+  "meaningZh": "n. 机会；意外；可能性\nvi. 偶然发生",
+  "inflections": [
+   "chances",
+   "chanced",
+   "chancing"
+  ]
+ },
+ {
+  "headword": "change",
+  "pos": "n",
+  "meaningZh": "n. 变化；找回的零钱；找头；更换\nvt. 改变；更换；兑换",
+  "inflections": [
+   "changes",
+   "changed",
+   "changing"
+  ]
+ },
+ {
+  "headword": "channel",
+  "pos": "n",
+  "meaningZh": "n. 海峡；航道；频道\nvt. 引导；在...上挖沟；形成河道",
+  "inflections": [
+   "channels",
+   "channelled",
+   "channelling"
+  ]
+ },
+ {
+  "headword": "chaos",
+  "pos": "n",
+  "meaningZh": "n. 大混乱；混沌",
+  "inflections": []
+ },
+ {
+  "headword": "chapter",
+  "pos": "n",
+  "meaningZh": "n. 章；篇；重要章节",
+  "inflections": [
+   "chapters"
+  ]
+ },
+ {
+  "headword": "character",
+  "pos": "n",
+  "meaningZh": "n. 个性；字符；人物；性质",
+  "inflections": [
+   "characters",
+   "charactering",
+   "charactered"
+  ]
+ },
+ {
+  "headword": "characteristic",
+  "pos": "n",
+  "meaningZh": "n. 特性；特征；特色\na. 特性的；特有的；有特色的",
+  "inflections": [
+   "characteristics"
+  ]
+ },
+ {
+  "headword": "charge",
+  "pos": "n",
+  "meaningZh": "n. 指控；费用；冲锋；电荷\nvt. 控诉；加罪于；使充满；使充电",
+  "inflections": [
+   "charges",
+   "charged",
+   "charging"
+  ]
+ },
+ {
+  "headword": "charity",
+  "pos": "n",
+  "meaningZh": "n. 慈悲；博爱；慈善团体；施舍",
+  "inflections": [
+   "charities"
+  ]
+ },
+ {
+  "headword": "charm",
+  "pos": "n",
+  "meaningZh": "n. 吸引力；魔力；符咒\nvt. 迷住；使陶醉；行魔法",
+  "inflections": [
+   "charms",
+   "charmed",
+   "charming"
+  ]
+ },
+ {
+  "headword": "chart",
+  "pos": "n",
+  "meaningZh": "n. 图表；海图\nvt. 制成图表",
+  "inflections": [
+   "charts",
+   "charting",
+   "charted"
+  ]
+ },
+ {
+  "headword": "chat",
+  "pos": "n",
+  "meaningZh": "n. 闲谈\nvi. 闲谈；聊天",
+  "inflections": [
+   "chatting",
+   "chatted",
+   "chats"
+  ]
+ },
+ {
+  "headword": "cheap",
+  "pos": "a",
+  "meaningZh": "a. 便宜的；不值钱的；可鄙的\nadv. 便宜地",
+  "inflections": [
+   "cheaper",
+   "cheapest"
+  ]
+ },
+ {
+  "headword": "cheat",
+  "pos": "n",
+  "meaningZh": "n. 欺骗；作弊；骗子\nv. 欺骗；逃脱；骗取",
+  "inflections": [
+   "cheating",
+   "cheated",
+   "cheats"
+  ]
+ },
+ {
+  "headword": "check",
+  "pos": "n",
+  "meaningZh": "n. 检查；支票；阻止物；寄物牌\nvt. 检查；阻止；核对；寄存",
+  "inflections": [
+   "checking",
+   "checked",
+   "checks"
+  ]
+ },
+ {
+  "headword": "cheer",
+  "pos": "n",
+  "meaningZh": "n. 愉快；振奋；欢呼\nvi. 欢呼；喝彩；快活起来",
+  "inflections": [
+   "cheers",
+   "cheering",
+   "cheered"
+  ]
+ },
+ {
+  "headword": "cheese",
+  "pos": "n",
+  "meaningZh": "n. 乳酪",
+  "inflections": [
+   "cheesed",
+   "cheesing",
+   "3",
+   "cheeses"
+  ]
+ },
+ {
+  "headword": "chef",
+  "pos": "n",
+  "meaningZh": "n. 厨师",
+  "inflections": [
+   "chefs"
+  ]
+ },
+ {
+  "headword": "chemical",
+  "pos": "n",
+  "meaningZh": "n. 化学药品\na. 化学的；化学上用的",
+  "inflections": [
+   "chemicals"
+  ]
+ },
+ {
+  "headword": "chemist",
+  "pos": "n",
+  "meaningZh": "n. 化学家；药剂师",
+  "inflections": [
+   "chemists"
+  ]
+ },
+ {
+  "headword": "chemistry",
+  "pos": "n",
+  "meaningZh": "n. 化学；化学过程",
+  "inflections": []
+ },
+ {
+  "headword": "chess",
+  "pos": "n",
+  "meaningZh": "n. 国际象棋",
+  "inflections": []
+ },
+ {
+  "headword": "chest",
+  "pos": "n",
+  "meaningZh": "n. 胸；胸部；衣柜；箱子",
+  "inflections": [
+   "chests",
+   "chested"
+  ]
+ },
+ {
+  "headword": "chew",
+  "pos": "vt",
+  "meaningZh": "vt. 咀嚼；嚼碎\nvi. 咀嚼；细想",
+  "inflections": [
+   "chewing",
+   "chewed",
+   "chews"
+  ]
+ },
+ {
+  "headword": "chicken",
+  "pos": "n",
+  "meaningZh": "n. 小鸡；鸡肉",
+  "inflections": [
+   "chickens",
+   "chickened",
+   "chickening"
+  ]
+ },
+ {
+  "headword": "chief",
+  "pos": "n",
+  "meaningZh": "n. 领袖；酋长；长官；主要部分\na. 主要的；首位的",
+  "inflections": [
+   "chiefs"
+  ]
+ },
+ {
+  "headword": "child",
+  "pos": "n",
+  "meaningZh": "n. 孩子；产物；追随者",
+  "inflections": [
+   "children"
+  ]
+ },
+ {
+  "headword": "childhood",
+  "pos": "n",
+  "meaningZh": "n. 孩童时期",
+  "inflections": [
+   "childhoods"
+  ]
+ },
+ {
+  "headword": "China",
+  "pos": "n",
+  "meaningZh": "n. 中国；瓷器\na. 中国的",
+  "inflections": []
+ },
+ {
+  "headword": "china",
+  "pos": "n",
+  "meaningZh": "n. 中国；瓷器\na. 中国的",
+  "inflections": []
+ },
+ {
+  "headword": "Chinese",
+  "pos": "n",
+  "meaningZh": "n. 中文；中国话；中国人\na. 中国的；中国话的",
+  "inflections": []
+ },
+ {
+  "headword": "chip",
+  "pos": "n",
+  "meaningZh": "n. 屑片；薄片；碎片\nvt. 削；切；削成碎片；使摔倒",
+  "inflections": [
+   "chips",
+   "chipped",
+   "chipping"
+  ]
+ },
+ {
+  "headword": "chocolate",
+  "pos": "n",
+  "meaningZh": "n. 巧克力\na. 巧克力制的",
+  "inflections": [
+   "chocolates"
+  ]
+ },
+ {
+  "headword": "choice",
+  "pos": "n",
+  "meaningZh": "n. 选择；精选品；选择权\na. 精选的；挑三拣四的；上等的",
+  "inflections": [
+   "choices"
+  ]
+ },
+ {
+  "headword": "choke",
+  "pos": "vt",
+  "meaningZh": "vt. 窒息；阻塞；噎；抑制\nvi. 窒息；阻塞；噎",
+  "inflections": [
+   "choked",
+   "choking",
+   "chokes"
+  ]
+ },
+ {
+  "headword": "choose",
+  "pos": "vt",
+  "meaningZh": "vt. 选择；宁愿；欲\nvi. 作出选择；愿意",
+  "inflections": [
+   "chosen",
+   "chose",
+   "choosing",
+   "chooses"
+  ]
+ },
+ {
+  "headword": "chopsticks",
+  "pos": "n",
+  "meaningZh": "n. 筷子",
+  "inflections": [
+   "chopstick",
+   "s"
+  ]
+ },
+ {
+  "headword": "chore",
+  "pos": "n",
+  "meaningZh": "n. 零工；家务",
+  "inflections": [
+   "chores"
+  ]
+ },
+ {
+  "headword": "chorus",
+  "pos": "n",
+  "meaningZh": "n. 合唱队；齐声\nv. 齐声说道；合唱",
+  "inflections": [
+   "choruses",
+   "chorused",
+   "chorusing"
+  ]
+ },
+ {
+  "headword": "Christmas",
+  "pos": "n",
+  "meaningZh": "n. 圣诞节",
+  "inflections": [
+   "Christmases"
+  ]
+ },
+ {
+  "headword": "church",
+  "pos": "n",
+  "meaningZh": "n. 教堂；礼拜；教会\nvt. 使人接受宗教仪式",
+  "inflections": [
+   "churches",
+   "churching",
+   "churched"
+  ]
+ },
+ {
+  "headword": "cigarette",
+  "pos": "n",
+  "meaningZh": "n. 香烟；纸烟",
+  "inflections": [
+   "cigarettes"
+  ]
+ },
+ {
+  "headword": "cinema",
+  "pos": "n",
+  "meaningZh": "n. 电影院；电影",
+  "inflections": [
+   "cinemas"
+  ]
+ },
+ {
+  "headword": "circle",
+  "pos": "n",
+  "meaningZh": "n. 圆周；社交圈；循环；范围\nvt. 围着；环绕",
+  "inflections": [
+   "circles",
+   "circled",
+   "circling"
+  ]
+ },
+ {
+  "headword": "circuit",
+  "pos": "n",
+  "meaningZh": "n. 电路；环(行)道；巡回",
+  "inflections": [
+   "circuits",
+   "circuited",
+   "circuiting"
+  ]
+ },
+ {
+  "headword": "circumstance",
+  "pos": "n",
+  "meaningZh": "n. 环境；状况；事件",
+  "inflections": [
+   "circumstances"
+  ]
+ },
+ {
+  "headword": "circus",
+  "pos": "n",
+  "meaningZh": "n. 马戏团；马戏；竞技场",
+  "inflections": [
+   "circuses"
+  ]
+ },
+ {
+  "headword": "cite",
+  "pos": "vt",
+  "meaningZh": "vt. 引用；引证；表彰",
+  "inflections": [
+   "cited",
+   "cites",
+   "citing"
+  ]
+ }
+]

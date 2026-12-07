@@ -1,0 +1,47 @@
+{
+  "AI": {
+    "pos": "abbr",
+    "meaningZh": "abbr. 人工智能 (artificial intelligence)",
+    "ipa": "/ˌeɪ ˈaɪ/"
+  },
+  "app": {
+    "pos": "n",
+    "meaningZh": "n. 应用程序；手机应用",
+    "ipa": "/æp/"
+  },
+  "café": {
+    "pos": "n",
+    "meaningZh": "n. 咖啡馆；小餐馆",
+    "ipa": "/ˈkæfeɪ/"
+  },
+  "CE": {
+    "pos": "abbr",
+    "meaningZh": "abbr. 公元 (Common Era)",
+    "ipa": "/ˌsiː ˈiː/"
+  },
+  "download": {
+    "pos": "v/n",
+    "meaningZh": "vt. 下载\nn. 下载；下载的文件",
+    "ipa": "/ˌdaʊnˈləʊd/"
+  },
+  "internet": {
+    "pos": "n",
+    "meaningZh": "n. 互联网；因特网",
+    "ipa": "/ˈɪntənet/"
+  },
+  "laptop": {
+    "pos": "n",
+    "meaningZh": "n. 笔记本电脑",
+    "ipa": "/ˈlæptɒp/"
+  },
+  "online": {
+    "pos": "a/ad",
+    "meaningZh": "a. 在线的；联网的\nad. 在线地；联网地",
+    "ipa": "/ˌɒnˈlaɪn/"
+  },
+  "PE": {
+    "pos": "abbr",
+    "meaningZh": "abbr. 体育课 (physical education)",
+    "ipa": "/ˌpiː ˈiː/"
+  }
+}

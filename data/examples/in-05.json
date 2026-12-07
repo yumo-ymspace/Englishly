@@ -1,0 +1,2333 @@
+[
+ {
+  "headword": "extension",
+  "pos": "n",
+  "meaningZh": "n. 延长；扩充；范围；扩展名\na. 伸缩的",
+  "inflections": [
+   "extensions"
+  ]
+ },
+ {
+  "headword": "extent",
+  "pos": "n",
+  "meaningZh": "n. 范围；程度；区域",
+  "inflections": [
+   "extents"
+  ]
+ },
+ {
+  "headword": "external",
+  "pos": "n",
+  "meaningZh": "n. 外部；外面\na. 外部的；客观的；表面的",
+  "inflections": [
+   "externals"
+  ]
+ },
+ {
+  "headword": "extinction",
+  "pos": "n",
+  "meaningZh": "n. 消失；消灭；废止",
+  "inflections": [
+   "extinctions"
+  ]
+ },
+ {
+  "headword": "extra",
+  "pos": "n",
+  "meaningZh": "n. 额外的事物；另外的收费\na. 额外的；特别的",
+  "inflections": [
+   "extras"
+  ]
+ },
+ {
+  "headword": "extraordinary",
+  "pos": "a",
+  "meaningZh": "a. 非常的；特别的；非凡的",
+  "inflections": [
+   "extraordinaries"
+  ]
+ },
+ {
+  "headword": "extremely",
+  "pos": "adv",
+  "meaningZh": "adv. 极端地；非常地",
+  "inflections": []
+ },
+ {
+  "headword": "eye",
+  "pos": "n",
+  "meaningZh": "n. 眼睛；视力；看\nvt. 看；注视",
+  "inflections": [
+   "eyes",
+   "eyed",
+   "eyeing"
+  ]
+ },
+ {
+  "headword": "fable",
+  "pos": "n",
+  "meaningZh": "n. 寓言；神话；谎言\nvi. 虚构；作寓言",
+  "inflections": [
+   "fables"
+  ]
+ },
+ {
+  "headword": "fabric",
+  "pos": "n",
+  "meaningZh": "n. 织物；布；结构；构造",
+  "inflections": [
+   "fabrics"
+  ]
+ },
+ {
+  "headword": "face",
+  "pos": "n",
+  "meaningZh": "n. 脸；面容；正面；外观\nvt. 面对；朝；正视；面临",
+  "inflections": [
+   "facing",
+   "faces",
+   "faced"
+  ]
+ },
+ {
+  "headword": "facilitate",
+  "pos": "vt",
+  "meaningZh": "vt. 使容易；促进；帮助",
+  "inflections": [
+   "facilitated",
+   "facilitates",
+   "facilitating"
+  ]
+ },
+ {
+  "headword": "facility",
+  "pos": "n",
+  "meaningZh": "n. 容易；灵巧；设备",
+  "inflections": [
+   "facilities"
+  ]
+ },
+ {
+  "headword": "fact",
+  "pos": "n",
+  "meaningZh": "n. 事实；真实性；真相；细节",
+  "inflections": [
+   "facts"
+  ]
+ },
+ {
+  "headword": "factor",
+  "pos": "n",
+  "meaningZh": "n. 因素；因数；系数；基因",
+  "inflections": [
+   "factors",
+   "factoring",
+   "factored"
+  ]
+ },
+ {
+  "headword": "factory",
+  "pos": "n",
+  "meaningZh": "n. 工厂；产生地；代理店",
+  "inflections": [
+   "factories"
+  ]
+ },
+ {
+  "headword": "fail",
+  "pos": "vi",
+  "meaningZh": "vi. 失败；缺乏；中断；衰退\nvt. 忘记；使...失望；缺乏；不及格",
+  "inflections": [
+   "failed",
+   "failing",
+   "fails"
+  ]
+ },
+ {
+  "headword": "failure",
+  "pos": "n",
+  "meaningZh": "n. 失败；失败者；不足；缺乏",
+  "inflections": [
+   "failures"
+  ]
+ },
+ {
+  "headword": "faint",
+  "pos": "n",
+  "meaningZh": "n. 昏厥；昏倒\na. 模糊的；微弱的；无力的",
+  "inflections": [
+   "faintest",
+   "fainted",
+   "fainter",
+   "fainting",
+   "faints"
+  ]
+ },
+ {
+  "headword": "fair",
+  "pos": "n",
+  "meaningZh": "n. 展览会；市集；美好的事物\na. 公平的；按规则进行的；不好不坏的；晴朗的",
+  "inflections": [
+   "fairs",
+   "fairer",
+   "fairest",
+   "fairing",
+   "faired"
+  ]
+ },
+ {
+  "headword": "faith",
+  "pos": "n",
+  "meaningZh": "n. 信心；信任；忠实；保证",
+  "inflections": [
+   "faiths"
+  ]
+ },
+ {
+  "headword": "fall",
+  "pos": "n",
+  "meaningZh": "n. 落下；瀑布；采伐量；下降\nvi. 倒下；落下；来临；失守",
+  "inflections": [
+   "fell",
+   "fallen",
+   "falling",
+   "falls"
+  ]
+ },
+ {
+  "headword": "false",
+  "pos": "a",
+  "meaningZh": "a. 错误的；虚伪的；假的；不老实的\nadv. 不准确地；欺诈地",
+  "inflections": []
+ },
+ {
+  "headword": "familiar",
+  "pos": "a",
+  "meaningZh": "a. 熟悉的；常见的；亲密的\nn. 熟友；常客",
+  "inflections": [
+   "familiars"
+  ]
+ },
+ {
+  "headword": "family",
+  "pos": "n",
+  "meaningZh": "n. 家庭；家人；族\na. 家庭的",
+  "inflections": [
+   "families"
+  ]
+ },
+ {
+  "headword": "famous",
+  "pos": "a",
+  "meaningZh": "a. 出名的；极好的",
+  "inflections": []
+ },
+ {
+  "headword": "fan",
+  "pos": "n",
+  "meaningZh": "n. 风扇；迷；狂热者；爱好者\nvt. 煽动；刺激；吹拂",
+  "inflections": [
+   "fans",
+   "fanning",
+   "fanned"
+  ]
+ },
+ {
+  "headword": "fancy",
+  "pos": "n",
+  "meaningZh": "n. 想象力；幻想；喜好\na. 想象的；精美的；新奇的；奇特的",
+  "inflections": [
+   "fancied",
+   "fancies",
+   "fancying",
+   "fancier"
+  ]
+ },
+ {
+  "headword": "fantastic",
+  "pos": "a",
+  "meaningZh": "a. 奇妙的；稀奇的；空想的",
+  "inflections": []
+ },
+ {
+  "headword": "fantasy",
+  "pos": "n",
+  "meaningZh": "n. 幻想；想象的产物",
+  "inflections": [
+   "fantasies",
+   "fantasying",
+   "fantasied"
+  ]
+ },
+ {
+  "headword": "far",
+  "pos": "a",
+  "meaningZh": "a. 远的；久远的；遥远的\nadv. 甚远地；很；到很深的程度；到很远的距离",
+  "inflections": [
+   "further",
+   "furthest"
+  ]
+ },
+ {
+  "headword": "farm",
+  "pos": "n",
+  "meaningZh": "n. 农场；农田\nvt. 耕种",
+  "inflections": [
+   "farms",
+   "farmed",
+   "farming"
+  ]
+ },
+ {
+  "headword": "farmer",
+  "pos": "n",
+  "meaningZh": "n. 农夫；农场主",
+  "inflections": [
+   "farmers"
+  ]
+ },
+ {
+  "headword": "fascinating",
+  "pos": "a",
+  "meaningZh": "a. 迷人的；吸引人的；使人神魂颠倒的",
+  "inflections": [
+   "i"
+  ]
+ },
+ {
+  "headword": "fashion",
+  "pos": "n",
+  "meaningZh": "n. 流行；风尚；时样\nvt. 形成；造；作",
+  "inflections": [
+   "fashioned",
+   "fashions",
+   "fashioning"
+  ]
+ },
+ {
+  "headword": "fast",
+  "pos": "a",
+  "meaningZh": "a. 快速的；紧的\nadv. 很快地；紧紧地；彻底地",
+  "inflections": [
+   "faster",
+   "fastest",
+   "fasting",
+   "fasted",
+   "fasts"
+  ]
+ },
+ {
+  "headword": "fat",
+  "pos": "n",
+  "meaningZh": "n. 脂肪；脂油；肥肉\na. 肥的；胖的；油腻的",
+  "inflections": [
+   "fats",
+   "fatter",
+   "fattest",
+   "fatting",
+   "fatted"
+  ]
+ },
+ {
+  "headword": "father",
+  "pos": "n",
+  "meaningZh": "n. 父亲；祖先；长辈；神父\nvt. 当...的父亲；保护；创作；发明",
+  "inflections": [
+   "fathers",
+   "fathered",
+   "fathering"
+  ]
+ },
+ {
+  "headword": "fault",
+  "pos": "n",
+  "meaningZh": "n. 过错；故障；毛病\nvt. 挑剔",
+  "inflections": [
+   "faults",
+   "faulted",
+   "faulting"
+  ]
+ },
+ {
+  "headword": "favour",
+  "pos": "n",
+  "meaningZh": "n. 好感；偏爱；喜爱；相信\nvt. 赞成；帮助；支持；喜爱",
+  "inflections": [
+   "favoured",
+   "favours",
+   "favouring"
+  ]
+ },
+ {
+  "headword": "favourite",
+  "pos": "n",
+  "meaningZh": "n. 喜欢的事物\na. 喜爱的；宠爱的",
+  "inflections": [
+   "favourites"
+  ]
+ },
+ {
+  "headword": "fear",
+  "pos": "n",
+  "meaningZh": "n. 恐怖；害怕；担心\nv. 害怕；恐惧；为...担心；敬畏",
+  "inflections": [
+   "fears",
+   "feared",
+   "fearing"
+  ]
+ },
+ {
+  "headword": "feature",
+  "pos": "n",
+  "meaningZh": "n. 面孔的一部分(如眼、口等)；特征；容貌；特色\nvt. 是...的特色；特写；放映",
+  "inflections": [
+   "features",
+   "featuring",
+   "featured"
+  ]
+ },
+ {
+  "headword": "fee",
+  "pos": "n",
+  "meaningZh": "n. 费用；小费；封地；所有权\nvt. 付费给",
+  "inflections": [
+   "fees",
+   "feeding",
+   "feed"
+  ]
+ },
+ {
+  "headword": "feed",
+  "pos": "n",
+  "meaningZh": "n. 饲料；一餐；饲养\nvt. 喂；饲养；放牧；靠...为生",
+  "inflections": [
+   "fed",
+   "feeding",
+   "feeds",
+   "pd"
+  ]
+ },
+ {
+  "headword": "feel",
+  "pos": "vt",
+  "meaningZh": "vt. 感觉；觉得；触摸；以为\nvi. 有知觉；摸索；同情",
+  "inflections": [
+   "felt",
+   "feeling",
+   "feels"
+  ]
+ },
+ {
+  "headword": "feeling",
+  "pos": "n",
+  "meaningZh": "n. 摸；触觉；知觉；感觉\na. 有同情心的；有感觉的；仁慈的；动人的",
+  "inflections": [
+   "feel",
+   "i",
+   "feelings"
+  ]
+ },
+ {
+  "headword": "fellow",
+  "pos": "n",
+  "meaningZh": "n. 男人；朋友；同事\na. 同伴的；同事的；同道的",
+  "inflections": [
+   "fellows"
+  ]
+ },
+ {
+  "headword": "female",
+  "pos": "n",
+  "meaningZh": "n. 女性；女人；雌性动物\na. 女性的；女子的",
+  "inflections": [
+   "females"
+  ]
+ },
+ {
+  "headword": "fence",
+  "pos": "n",
+  "meaningZh": "n. 围墙；栅栏；买卖赃物的人；剑术\nvt. 用篱笆围住；练习剑术；防护",
+  "inflections": [
+   "fences",
+   "fenced",
+   "fencing"
+  ]
+ },
+ {
+  "headword": "fertile",
+  "pos": "a",
+  "meaningZh": "a. 可繁殖的；肥沃的；生产多的",
+  "inflections": []
+ },
+ {
+  "headword": "festival",
+  "pos": "a",
+  "meaningZh": "a. 节日的；喜庆的；快乐的\nn. 节日；庆祝；欢宴",
+  "inflections": [
+   "festivals"
+  ]
+ },
+ {
+  "headword": "fetch",
+  "pos": "n",
+  "meaningZh": "n. 取得；拿；诡计；魂\nvt. 接来；取来；售得；带来",
+  "inflections": [
+   "fetched",
+   "fetching",
+   "fetches"
+  ]
+ },
+ {
+  "headword": "fever",
+  "pos": "n",
+  "meaningZh": "n. 发烧；发热；热病",
+  "inflections": [
+   "fevers",
+   "fevered"
+  ]
+ },
+ {
+  "headword": "few",
+  "pos": "a",
+  "meaningZh": "a. 很少的；不多的；少数的\nn. 少数",
+  "inflections": []
+ },
+ {
+  "headword": "fibre",
+  "pos": "n",
+  "meaningZh": "n. 纤维；构造；纤维制品",
+  "inflections": [
+   "fibres"
+  ]
+ },
+ {
+  "headword": "fiction",
+  "pos": "n",
+  "meaningZh": "n. 小说；虚构故事",
+  "inflections": [
+   "fictions"
+  ]
+ },
+ {
+  "headword": "field",
+  "pos": "n",
+  "meaningZh": "n. 领域；田地；场地；战场\nvt. 使...晒在场上；使上场",
+  "inflections": [
+   "fields",
+   "fielding",
+   "fielded"
+  ]
+ },
+ {
+  "headword": "fight",
+  "pos": "n",
+  "meaningZh": "n. 打架；争吵；斗志\nv. 对抗；打架",
+  "inflections": [
+   "fighting",
+   "fought",
+   "fights"
+  ]
+ },
+ {
+  "headword": "figure",
+  "pos": "n",
+  "meaningZh": "n. 数字；价格；图形；形状\nvt. 描绘；表示；演算；认为",
+  "inflections": [
+   "figures",
+   "figured",
+   "figuring"
+  ]
+ },
+ {
+  "headword": "file",
+  "pos": "n",
+  "meaningZh": "n. 档案；公文箱；文件夹；文件\nvi. 列队行进；用锉刀做",
+  "inflections": [
+   "files",
+   "filed",
+   "filing"
+  ]
+ },
+ {
+  "headword": "fill",
+  "pos": "vt",
+  "meaningZh": "vt. 装满；填充；弥漫；供给\nvi. 充满；变得沉重",
+  "inflections": [
+   "filled",
+   "filling",
+   "fills"
+  ]
+ },
+ {
+  "headword": "film",
+  "pos": "n",
+  "meaningZh": "n. 软片；薄膜；胶卷；电影\nvt. 覆以薄膜；拍摄",
+  "inflections": [
+   "films",
+   "filming",
+   "filmed"
+  ]
+ },
+ {
+  "headword": "final",
+  "pos": "n",
+  "meaningZh": "n. 期末考试；结局；决赛\na. 最后的；终极的；决定性的",
+  "inflections": [
+   "finals"
+  ]
+ },
+ {
+  "headword": "finally",
+  "pos": "adv",
+  "meaningZh": "adv. 最后；终于",
+  "inflections": []
+ },
+ {
+  "headword": "finance",
+  "pos": "n",
+  "meaningZh": "n. 财政；财务\nvt. 供给...经费；负担经费",
+  "inflections": [
+   "financed",
+   "finances",
+   "financing"
+  ]
+ },
+ {
+  "headword": "financial",
+  "pos": "a",
+  "meaningZh": "a. 财政的；金融的",
+  "inflections": []
+ },
+ {
+  "headword": "find",
+  "pos": "vt",
+  "meaningZh": "vt. 发现；感到；找到；认为\nvi. 裁决",
+  "inflections": [
+   "found",
+   "finding",
+   "finds"
+  ]
+ },
+ {
+  "headword": "finding",
+  "pos": "n",
+  "meaningZh": "n. 发现；发现物；决定；裁决",
+  "inflections": [
+   "find",
+   "i",
+   "findings"
+  ]
+ },
+ {
+  "headword": "fine",
+  "pos": "n",
+  "meaningZh": "n. 罚款；罚金；晴天；精细\na. 好的；晴朗的；健康的；细小的",
+  "inflections": [
+   "finest",
+   "fined",
+   "fines",
+   "finer",
+   "fining"
+  ]
+ },
+ {
+  "headword": "finger",
+  "pos": "n",
+  "meaningZh": "n. 手指；指状物；(手套的)手指部分；指针\nv. 用手指拨弄；伸出",
+  "inflections": [
+   "fingers",
+   "fingered",
+   "fingering"
+  ]
+ },
+ {
+  "headword": "finish",
+  "pos": "n",
+  "meaningZh": "n. 完成；结束；末道漆；磨光\nvt. 完成；结束；用完；毁掉",
+  "inflections": [
+   "finished",
+   "finishing",
+   "finishes"
+  ]
+ },
+ {
+  "headword": "fire",
+  "pos": "n",
+  "meaningZh": "n. 火；炉火；电炉；火灾\nvt. 点燃；烧制；使发光；激动",
+  "inflections": [
+   "fires",
+   "fired",
+   "firing"
+  ]
+ },
+ {
+  "headword": "fireman",
+  "pos": "n",
+  "meaningZh": "n. 救火队员；消防队员",
+  "inflections": [
+   "firemen"
+  ]
+ },
+ {
+  "headword": "firework",
+  "pos": "n",
+  "meaningZh": "n. 烟火具；烟火；烟火信号弹；焰火",
+  "inflections": [
+   "fireworks"
+  ]
+ },
+ {
+  "headword": "firm",
+  "pos": "n",
+  "meaningZh": "n. 公司；商号\na. 坚定的；坚强的；牢固的；结实的",
+  "inflections": [
+   "firms",
+   "firmer",
+   "firmed",
+   "firming"
+  ]
+ },
+ {
+  "headword": "fish",
+  "pos": "n",
+  "meaningZh": "n. 鱼；鱼肉；鱼类；接合板\nvt. 钓；钓鱼；查出；用接合板连接",
+  "inflections": [
+   "fishes",
+   "fished",
+   "fishing"
+  ]
+ },
+ {
+  "headword": "fisherman",
+  "pos": "n",
+  "meaningZh": "n. 渔夫；钓鱼者；渔船",
+  "inflections": [
+   "fishermen"
+  ]
+ },
+ {
+  "headword": "fist",
+  "pos": "n",
+  "meaningZh": "n. 拳头；手\nvt. 拳打；握成拳；紧握",
+  "inflections": [
+   "fists",
+   "fisting"
+  ]
+ },
+ {
+  "headword": "fit",
+  "pos": "n",
+  "meaningZh": "n. 适宜；合身；发作；痉挛\na. 适宜的；对的；准备好的",
+  "inflections": [
+   "fitted",
+   "fits",
+   "fitting",
+   "fitter",
+   "fittest"
+  ]
+ },
+ {
+  "headword": "fix",
+  "pos": "vt",
+  "meaningZh": "vt. 使固定；修理；准备；安装\nvi. 固定；注视；确定",
+  "inflections": [
+   "fixed",
+   "fixing",
+   "fixes"
+  ]
+ },
+ {
+  "headword": "flag",
+  "pos": "n",
+  "meaningZh": "n. 标志；旗标；旗子；信号旗\nvt. 悬旗；打旗号；铺石板",
+  "inflections": [
+   "flags",
+   "flagged",
+   "flagging"
+  ]
+ },
+ {
+  "headword": "flame",
+  "pos": "n",
+  "meaningZh": "n. 火焰；火舌；热情；光辉\nvt. 焚烧；用火焰给...灭菌；用火焰传送(信号)；点燃",
+  "inflections": [
+   "flames",
+   "flamed",
+   "flaming"
+  ]
+ },
+ {
+  "headword": "flash",
+  "pos": "n",
+  "meaningZh": "n. 闪光；闪现；一瞬间\nvi. 闪光；闪现；反射",
+  "inflections": [
+   "flashed",
+   "flashing",
+   "flashes",
+   "flasher"
+  ]
+ },
+ {
+  "headword": "flat",
+  "pos": "a",
+  "meaningZh": "a. 平坦的；单调的；无力的；浅的\nadv. 平直地；断然地",
+  "inflections": [
+   "flats",
+   "flatter"
+  ]
+ },
+ {
+  "headword": "flavour",
+  "pos": "n",
+  "meaningZh": "n. 味；调味香料；滋味；香味\nvt. 给...调味；给...增添风趣；加香料；加味于",
+  "inflections": [
+   "flavours",
+   "flavoured",
+   "flavouring"
+  ]
+ },
+ {
+  "headword": "flexible",
+  "pos": "a",
+  "meaningZh": "a. 易曲的；灵活的；柔顺的；能变形的",
+  "inflections": []
+ },
+ {
+  "headword": "flight",
+  "pos": "n",
+  "meaningZh": "n. 飞行；射程；逃走；飞跃\nvi. 迁徙",
+  "inflections": [
+   "flights",
+   "flighting",
+   "flighted"
+  ]
+ },
+ {
+  "headword": "float",
+  "pos": "n",
+  "meaningZh": "n. 漂流物；浮舟；漂浮；浮萍\nvi. 浮动；飘动；散播；摇摆",
+  "inflections": [
+   "floating",
+   "floated",
+   "floats"
+  ]
+ },
+ {
+  "headword": "flood",
+  "pos": "n",
+  "meaningZh": "n. 洪水；大量之水；涨潮\nvt. 淹没；使泛滥；注满",
+  "inflections": [
+   "flooded",
+   "floods",
+   "flooding"
+  ]
+ },
+ {
+  "headword": "floor",
+  "pos": "n",
+  "meaningZh": "n. 地板；楼层；底部；底价\nvt. 铺地板；打倒",
+  "inflections": [
+   "floors",
+   "floored",
+   "flooring"
+  ]
+ },
+ {
+  "headword": "flour",
+  "pos": "n",
+  "meaningZh": "n. 面粉；粉沫；碎粉",
+  "inflections": [
+   "flours",
+   "floured",
+   "flouring"
+  ]
+ },
+ {
+  "headword": "flow",
+  "pos": "n",
+  "meaningZh": "n. 流程；流动；流量；洋溢\nvi. 流动；流泄；畅流；川流不息",
+  "inflections": [
+   "flows",
+   "flowing",
+   "flowed"
+  ]
+ },
+ {
+  "headword": "flower",
+  "pos": "n",
+  "meaningZh": "n. 花；开花植物；精华；盛时\nvi. 开花；发育；旺盛；成熟",
+  "inflections": [
+   "flowers",
+   "flowered",
+   "flowering"
+  ]
+ },
+ {
+  "headword": "flu",
+  "pos": "n",
+  "meaningZh": "n. 流感；流行性感冒",
+  "inflections": []
+ },
+ {
+  "headword": "fluent",
+  "pos": "a",
+  "meaningZh": "a. 流利的；流畅的",
+  "inflections": []
+ },
+ {
+  "headword": "fly",
+  "pos": "n",
+  "meaningZh": "n. 苍蝇；两翼昆虫；飞行\nvi. 飞；飞翔；飘扬；逃走",
+  "inflections": [
+   "flew",
+   "flying",
+   "flown",
+   "flies"
+  ]
+ },
+ {
+  "headword": "focus",
+  "pos": "n",
+  "meaningZh": "n. 焦点；焦距\nvi. 聚焦；注视",
+  "inflections": [
+   "focused",
+   "focusing",
+   "focuses",
+   "foci"
+  ]
+ },
+ {
+  "headword": "fog",
+  "pos": "n",
+  "meaningZh": "n. 雾；迷惑；(割后的)最生草；苔藓\nvi. 被雾笼罩；变模糊",
+  "inflections": [
+   "fogs",
+   "fogging",
+   "fogged"
+  ]
+ },
+ {
+  "headword": "fold",
+  "pos": "n",
+  "meaningZh": "n. 折层；折；羊栏；折痕\nvt. 折叠；包；合拢；交迭",
+  "inflections": [
+   "folds",
+   "folded",
+   "folding"
+  ]
+ },
+ {
+  "headword": "folk",
+  "pos": "n",
+  "meaningZh": "n. 人们；家人；亲属；民族\na. 民间的",
+  "inflections": [
+   "folks"
+  ]
+ },
+ {
+  "headword": "follow",
+  "pos": "vt",
+  "meaningZh": "vt. 跟随；沿行；遵循；追求\nvi. 跟随；接着",
+  "inflections": [
+   "following",
+   "followed",
+   "follows"
+  ]
+ },
+ {
+  "headword": "fond",
+  "pos": "a",
+  "meaningZh": "a. 喜欢的；宠爱的；温柔的",
+  "inflections": [
+   "fonder",
+   "fondest",
+   "fonds"
+  ]
+ },
+ {
+  "headword": "food",
+  "pos": "n",
+  "meaningZh": "n. 食物；养料",
+  "inflections": [
+   "foods"
+  ]
+ },
+ {
+  "headword": "fool",
+  "pos": "n",
+  "meaningZh": "n. 愚人；受骗者；奶油拌水果\nvt. 愚弄；欺骗；浪费",
+  "inflections": [
+   "fools",
+   "fooled",
+   "fooling"
+  ]
+ },
+ {
+  "headword": "foot",
+  "pos": "n",
+  "meaningZh": "n. 脚；步调；英尺；底部\nvt. 走在...上；给...换底；支付",
+  "inflections": [
+   "feet",
+   "footing",
+   "footed",
+   "foots"
+  ]
+ },
+ {
+  "headword": "football",
+  "pos": "n",
+  "meaningZh": "n. 足球；橄榄球",
+  "inflections": [
+   "footballs"
+  ]
+ },
+ {
+  "headword": "for",
+  "pos": "prep",
+  "meaningZh": "prep. 为；因为；至于\nconj. 因为",
+  "inflections": []
+ },
+ {
+  "headword": "force",
+  "pos": "n",
+  "meaningZh": "n. 力量；武力；势力；影响力\nvt. 强迫；强夺；推动；提高",
+  "inflections": [
+   "forces",
+   "forced",
+   "forcing"
+  ]
+ },
+ {
+  "headword": "forecast",
+  "pos": "n",
+  "meaningZh": "n. 预想；预测；预报\nvt. 预想；预测；预报",
+  "inflections": [
+   "forecasts",
+   "dp",
+   "forecasting"
+  ]
+ },
+ {
+  "headword": "forehead",
+  "pos": "n",
+  "meaningZh": "n. 额；前额；前部",
+  "inflections": [
+   "foreheads"
+  ]
+ },
+ {
+  "headword": "foreign",
+  "pos": "a",
+  "meaningZh": "a. 外国的；外交的；外省的；外来的",
+  "inflections": []
+ },
+ {
+  "headword": "forest",
+  "pos": "n",
+  "meaningZh": "n. 森林；林区\nvt. 植树于",
+  "inflections": [
+   "forests",
+   "foresting",
+   "forested"
+  ]
+ },
+ {
+  "headword": "forever",
+  "pos": "adv",
+  "meaningZh": "adv. 永远",
+  "inflections": []
+ },
+ {
+  "headword": "forget",
+  "pos": "vt",
+  "meaningZh": "vt. 忘记；忽略；忘\nvi. 忘记",
+  "inflections": [
+   "forgotten",
+   "forgot",
+   "forgetting",
+   "forgets"
+  ]
+ },
+ {
+  "headword": "forgive",
+  "pos": "vt",
+  "meaningZh": "vt. 原谅；宽恕；免除",
+  "inflections": [
+   "forgiven",
+   "forgave",
+   "forgives",
+   "forgiving"
+  ]
+ },
+ {
+  "headword": "fork",
+  "pos": "n",
+  "meaningZh": "n. 叉子；叉状物；分岔\nvi. 分支；分歧",
+  "inflections": [
+   "forks",
+   "forked",
+   "forking"
+  ]
+ },
+ {
+  "headword": "form",
+  "pos": "n",
+  "meaningZh": "n. 形状；形体；类型；方式\nv. 形成；排列；(使)组成",
+  "inflections": [
+   "forms",
+   "formed",
+   "forming"
+  ]
+ },
+ {
+  "headword": "formal",
+  "pos": "a",
+  "meaningZh": "a. 正式的；形式的；礼仪的；拘于礼节的\nn. 正式的社交活动",
+  "inflections": []
+ },
+ {
+  "headword": "format",
+  "pos": "n",
+  "meaningZh": "n. 开本；版式；形式；格式\nvt. 格式化",
+  "inflections": [
+   "formats",
+   "formatting",
+   "formatted"
+  ]
+ },
+ {
+  "headword": "former",
+  "pos": "a",
+  "meaningZh": "a. 从前的；前者的\nn. 起形成作用的人(或物)；模型；样板",
+  "inflections": [
+   "formers"
+  ]
+ },
+ {
+  "headword": "fortunately",
+  "pos": "adv",
+  "meaningZh": "adv. 幸运地；幸亏",
+  "inflections": []
+ },
+ {
+  "headword": "fortune",
+  "pos": "n",
+  "meaningZh": "n. 财富；运气；兴隆；大量财产",
+  "inflections": [
+   "fortunes"
+  ]
+ },
+ {
+  "headword": "forward",
+  "pos": "a",
+  "meaningZh": "a. 向前的；早的；迅速的；在前的\nvt. 促进...的生长；转寄；运送",
+  "inflections": [
+   "forwards",
+   "forwarded",
+   "forwarding"
+  ]
+ },
+ {
+  "headword": "found",
+  "pos": "vt",
+  "meaningZh": "vt. 建立；创立；铸造\nfind的过去式和过去分词",
+  "inflections": [
+   "find",
+   "dp",
+   "founded",
+   "founding",
+   "founds"
+  ]
+ },
+ {
+  "headword": "foundation",
+  "pos": "n",
+  "meaningZh": "n. 基础；根据；建立",
+  "inflections": [
+   "foundations"
+  ]
+ },
+ {
+  "headword": "fountain",
+  "pos": "n",
+  "meaningZh": "n. 水源；源；喷泉；泉水",
+  "inflections": [
+   "fountains",
+   "fountained",
+   "fountaining"
+  ]
+ },
+ {
+  "headword": "fox",
+  "pos": "n",
+  "meaningZh": "n. 狐狸；狡猾的人\nvi. 奸狡地行动；(书页)生斑；变酸",
+  "inflections": [
+   "foxes",
+   "foxed",
+   "foxing"
+  ]
+ },
+ {
+  "headword": "frame",
+  "pos": "n",
+  "meaningZh": "n. 框；结构；体格\nvt. 构成；设计；制定；使适合",
+  "inflections": [
+   "frames",
+   "framed",
+   "framing"
+  ]
+ },
+ {
+  "headword": "frank",
+  "pos": "a",
+  "meaningZh": "a. 坦白的；率直的；老实的\nvt. 免费邮寄",
+  "inflections": [
+   "franked",
+   "frankest",
+   "franker",
+   "franking",
+   "franks"
+  ]
+ },
+ {
+  "headword": "free",
+  "pos": "a",
+  "meaningZh": "a. 自由的；享受政治权力的；允许的；免费的\nvt. 释放；解放；使自由",
+  "inflections": [
+   "freed",
+   "freeing",
+   "freer",
+   "frees"
+  ]
+ },
+ {
+  "headword": "freedom",
+  "pos": "n",
+  "meaningZh": "n. 自由；坦率；特权",
+  "inflections": [
+   "freedoms"
+  ]
+ },
+ {
+  "headword": "freeze",
+  "pos": "vi",
+  "meaningZh": "vi. 冻结；冷冻；僵硬；楞住\nvt. 使结冰；使冻住；使呆住",
+  "inflections": [
+   "frozen",
+   "froze",
+   "freezes",
+   "freezing"
+  ]
+ },
+ {
+  "headword": "frequency",
+  "pos": "n",
+  "meaningZh": "n. 频率；频数",
+  "inflections": [
+   "frequencies"
+  ]
+ },
+ {
+  "headword": "frequently",
+  "pos": "adv",
+  "meaningZh": "adv. 频繁；经常地",
+  "inflections": []
+ },
+ {
+  "headword": "fresh",
+  "pos": "a",
+  "meaningZh": "a. 新鲜的；新奇的；另外的；淡的\nadv. 最新地；刚刚",
+  "inflections": [
+   "fresher",
+   "freshest"
+  ]
+ },
+ {
+  "headword": "friction",
+  "pos": "n",
+  "meaningZh": "n. 摩擦；摩擦治疗；不和",
+  "inflections": [
+   "frictions",
+   "frictioned"
+  ]
+ },
+ {
+  "headword": "fridge",
+  "pos": "n",
+  "meaningZh": "n. 电冰箱",
+  "inflections": [
+   "fridges"
+  ]
+ },
+ {
+  "headword": "friend",
+  "pos": "n",
+  "meaningZh": "n. 朋友；支持者；赞助者",
+  "inflections": [
+   "friends"
+  ]
+ },
+ {
+  "headword": "friendly",
+  "pos": "a",
+  "meaningZh": "a. 友好的；亲切的；互助的\nadv. 友善地；温和地",
+  "inflections": [
+   "friendlier",
+   "friendlies",
+   "friendliest"
+  ]
+ },
+ {
+  "headword": "friendship",
+  "pos": "n",
+  "meaningZh": "n. 友谊；友爱；友善",
+  "inflections": [
+   "friendships"
+  ]
+ },
+ {
+  "headword": "frightened",
+  "pos": "a",
+  "meaningZh": "a. 受惊吓的；受惊的；(非正式)害怕...的",
+  "inflections": [
+   "dp"
+  ]
+ },
+ {
+  "headword": "frog",
+  "pos": "n",
+  "meaningZh": "n. 青蛙",
+  "inflections": [
+   "frogs",
+   "frogged",
+   "frogging"
+  ]
+ },
+ {
+  "headword": "from",
+  "pos": "prep",
+  "meaningZh": "prep. 从；来自；根据",
+  "inflections": []
+ },
+ {
+  "headword": "front",
+  "pos": "n",
+  "meaningZh": "n. 前面；开头；前线；阵线\nvt. 面对；朝向；对抗",
+  "inflections": [
+   "fronts",
+   "fronting",
+   "fronted"
+  ]
+ },
+ {
+  "headword": "frontier",
+  "pos": "n",
+  "meaningZh": "n. 边界；边境",
+  "inflections": [
+   "frontiers"
+  ]
+ },
+ {
+  "headword": "frost",
+  "pos": "n",
+  "meaningZh": "n. 霜；冰冻；冷漠\nvt. 覆着霜；冻结；结霜",
+  "inflections": [
+   "frosts",
+   "frosting",
+   "frosted"
+  ]
+ },
+ {
+  "headword": "fruit",
+  "pos": "n",
+  "meaningZh": "n. 水果；果类；结果",
+  "inflections": [
+   "fruits",
+   "fruiting",
+   "fruited"
+  ]
+ },
+ {
+  "headword": "fry",
+  "pos": "n",
+  "meaningZh": "n. 油炸食物；鱼苗\nv. 油炸；煎",
+  "inflections": [
+   "fries",
+   "frying",
+   "fried"
+  ]
+ },
+ {
+  "headword": "fuel",
+  "pos": "n",
+  "meaningZh": "n. 燃料；木炭\nvt. 加燃料；供燃料",
+  "inflections": [
+   "fuels",
+   "fuelled",
+   "fuelling"
+  ]
+ },
+ {
+  "headword": "fulfil",
+  "pos": "vt",
+  "meaningZh": "vt. 实践；履行；实行；完成",
+  "inflections": [
+   "fulfilled",
+   "fulfilling",
+   "fulfils"
+  ]
+ },
+ {
+  "headword": "full",
+  "pos": "n",
+  "meaningZh": "n. 全部；完整\na. 充满的；完全的；丰富的；完美的",
+  "inflections": [
+   "fuller",
+   "fullest"
+  ]
+ },
+ {
+  "headword": "fun",
+  "pos": "n",
+  "meaningZh": "n. 乐趣；玩笑；娱乐\nvi. 开玩笑",
+  "inflections": []
+ },
+ {
+  "headword": "function",
+  "pos": "n",
+  "meaningZh": "n. 官能；职务；功能；函数\nvi. 活动；运行；行使职责",
+  "inflections": [
+   "functions",
+   "functioning",
+   "functioned"
+  ]
+ },
+ {
+  "headword": "fund",
+  "pos": "n",
+  "meaningZh": "n. 基金；资金；存款；财源\nvt. 提供资金；积累",
+  "inflections": [
+   "funds",
+   "funded",
+   "funding"
+  ]
+ },
+ {
+  "headword": "fundamental",
+  "pos": "n",
+  "meaningZh": "n. 基本原理；原则；基波\na. 基本的；重要的；原音的",
+  "inflections": [
+   "fundamentals"
+  ]
+ },
+ {
+  "headword": "funny",
+  "pos": "a",
+  "meaningZh": "a. 好笑的；有趣的；滑稽的\nn. 滑稽人物",
+  "inflections": [
+   "funniest",
+   "funnier",
+   "funnies"
+  ]
+ },
+ {
+  "headword": "furniture",
+  "pos": "n",
+  "meaningZh": "n. 家具；帆具",
+  "inflections": []
+ },
+ {
+  "headword": "further",
+  "pos": "a",
+  "meaningZh": "a. 更远的；此外的；更多的\nvt. 促进；增进；助长",
+  "inflections": [
+   "far",
+   "r",
+   "furthering",
+   "furthered",
+   "furthers"
+  ]
+ },
+ {
+  "headword": "furthermore",
+  "pos": "adv",
+  "meaningZh": "adv. 此外；而且",
+  "inflections": []
+ },
+ {
+  "headword": "future",
+  "pos": "n",
+  "meaningZh": "n. 未来；将来\na. 将来的；未来的",
+  "inflections": [
+   "futures"
+  ]
+ },
+ {
+  "headword": "gain",
+  "pos": "n",
+  "meaningZh": "n. 增益；获得；利润；收获\nvt. 得到；增进；赚到",
+  "inflections": [
+   "gained",
+   "gains",
+   "gaining"
+  ]
+ },
+ {
+  "headword": "gallery",
+  "pos": "n",
+  "meaningZh": "n. 走廊；最高楼座；画廊；收集",
+  "inflections": [
+   "galleries"
+  ]
+ },
+ {
+  "headword": "game",
+  "pos": "n",
+  "meaningZh": "n. 比赛；玩耍；比分；得胜\nvi. 赌博",
+  "inflections": [
+   "games",
+   "gaming",
+   "gamed"
+  ]
+ },
+ {
+  "headword": "gap",
+  "pos": "n",
+  "meaningZh": "n. 缝隙；缺口；间断；间距\nvt. 打开缺口；造成缝隙",
+  "inflections": [
+   "gaps",
+   "gapping",
+   "gapped"
+  ]
+ },
+ {
+  "headword": "garbage",
+  "pos": "n",
+  "meaningZh": "n. 垃圾；废物",
+  "inflections": []
+ },
+ {
+  "headword": "garden",
+  "pos": "n",
+  "meaningZh": "n. 花园；果园；菜园\nvi. 栽培花木",
+  "inflections": [
+   "gardens",
+   "gardening",
+   "gardened"
+  ]
+ },
+ {
+  "headword": "garlic",
+  "pos": "n",
+  "meaningZh": "n. 大蒜",
+  "inflections": []
+ },
+ {
+  "headword": "gas",
+  "pos": "n",
+  "meaningZh": "n. 气体；汽油；瓦斯",
+  "inflections": [
+   "gases",
+   "gassing",
+   "gassed",
+   "gasses"
+  ]
+ },
+ {
+  "headword": "gate",
+  "pos": "n",
+  "meaningZh": "n. 门；牌楼；大门；通道\nvt. 装门于",
+  "inflections": [
+   "gates",
+   "gated",
+   "gating"
+  ]
+ },
+ {
+  "headword": "gather",
+  "pos": "n",
+  "meaningZh": "n. 集合；聚集\nvi. 聚集；集合；渐增",
+  "inflections": [
+   "gathered",
+   "gathering",
+   "gathers"
+  ]
+ },
+ {
+  "headword": "gender",
+  "pos": "n",
+  "meaningZh": "n. 性\nvt. 产生",
+  "inflections": [
+   "genders",
+   "gendered"
+  ]
+ },
+ {
+  "headword": "gene",
+  "pos": "n",
+  "meaningZh": "n. 基因",
+  "inflections": [
+   "genes"
+  ]
+ },
+ {
+  "headword": "general",
+  "pos": "n",
+  "meaningZh": "n. 一般；将军；大体\na. 全面的；大体的；总的；一般的",
+  "inflections": [
+   "generals"
+  ]
+ },
+ {
+  "headword": "generate",
+  "pos": "vt",
+  "meaningZh": "vt. 产生；发生；导致",
+  "inflections": [
+   "generated",
+   "generates",
+   "generating"
+  ]
+ },
+ {
+  "headword": "generation",
+  "pos": "n",
+  "meaningZh": "n. 一代；一世；产生",
+  "inflections": [
+   "generations"
+  ]
+ },
+ {
+  "headword": "generous",
+  "pos": "a",
+  "meaningZh": "a. 慷慨的；有雅量的；大量的；丰富的",
+  "inflections": []
+ },
+ {
+  "headword": "genius",
+  "pos": "n",
+  "meaningZh": "n. 天才；天赋；精神；神魔",
+  "inflections": [
+   "geniuses"
+  ]
+ },
+ {
+  "headword": "gentle",
+  "pos": "a",
+  "meaningZh": "a. 温和的；文雅的",
+  "inflections": [
+   "gentled",
+   "gentling",
+   "gentles"
+  ]
+ },
+ {
+  "headword": "gentleman",
+  "pos": "n",
+  "meaningZh": "n. 绅士；先生",
+  "inflections": [
+   "gentlemen"
+  ]
+ },
+ {
+  "headword": "genuine",
+  "pos": "a",
+  "meaningZh": "a. 真正的；真实的；诚恳的",
+  "inflections": []
+ },
+ {
+  "headword": "geography",
+  "pos": "n",
+  "meaningZh": "n. 地理学；地理",
+  "inflections": [
+   "geographies"
+  ]
+ },
+ {
+  "headword": "geometry",
+  "pos": "n",
+  "meaningZh": "n. 几何学",
+  "inflections": [
+   "geometries"
+  ]
+ },
+ {
+  "headword": "gesture",
+  "pos": "n",
+  "meaningZh": "n. 手势；姿态\nvi. 作手势；作姿态",
+  "inflections": [
+   "gestures",
+   "gestured",
+   "gesturing"
+  ]
+ },
+ {
+  "headword": "get",
+  "pos": "vt",
+  "meaningZh": "vt. 得到；获得；变成；使得\nvi. 到达；成为；变得",
+  "inflections": [
+   "got",
+   "getting",
+   "gets"
+  ]
+ },
+ {
+  "headword": "giant",
+  "pos": "n",
+  "meaningZh": "n. 巨人；大力士；巨大怪物\na. 庞大的；巨大的",
+  "inflections": [
+   "giants"
+  ]
+ },
+ {
+  "headword": "gift",
+  "pos": "n",
+  "meaningZh": "n. 礼物；赠予；天才\nvt. 赋予",
+  "inflections": [
+   "gifts",
+   "gifted",
+   "gifting"
+  ]
+ },
+ {
+  "headword": "gifted",
+  "pos": "a",
+  "meaningZh": "a. 有天才的",
+  "inflections": [
+   "gift",
+   "pd"
+  ]
+ },
+ {
+  "headword": "giraffe",
+  "pos": "n",
+  "meaningZh": "n. 长颈鹿；鹿豹座",
+  "inflections": [
+   "giraffes"
+  ]
+ },
+ {
+  "headword": "girl",
+  "pos": "n",
+  "meaningZh": "n. 女孩；少女；女佣",
+  "inflections": [
+   "girls"
+  ]
+ },
+ {
+  "headword": "give",
+  "pos": "n",
+  "meaningZh": "n. 弹性；适应性\nvt. 给；授予；供给；产生",
+  "inflections": [
+   "given",
+   "gave",
+   "giving",
+   "gives"
+  ]
+ },
+ {
+  "headword": "glad",
+  "pos": "a",
+  "meaningZh": "a. 高兴的；喜欢的；情愿的",
+  "inflections": [
+   "gladder"
+  ]
+ },
+ {
+  "headword": "glance",
+  "pos": "n",
+  "meaningZh": "n. 一瞥；闪光；掠过；辉矿类\nvi. 扫视；闪光；掠过；提到",
+  "inflections": [
+   "glanced",
+   "glancing",
+   "glances"
+  ]
+ },
+ {
+  "headword": "glass",
+  "pos": "n",
+  "meaningZh": "n. 玻璃；玻璃杯；透镜\nvt. 装玻璃于；反射；反映",
+  "inflections": [
+   "glasses",
+   "glassing",
+   "glassed"
+  ]
+ },
+ {
+  "headword": "global",
+  "pos": "a",
+  "meaningZh": "a. 通用的；全球的；球形的；综合的",
+  "inflections": []
+ },
+ {
+  "headword": "globe",
+  "pos": "n",
+  "meaningZh": "n. 球；球状物；地球仪；天体\nv. (使)成球状",
+  "inflections": [
+   "globes",
+   "globed"
+  ]
+ },
+ {
+  "headword": "glove",
+  "pos": "n",
+  "meaningZh": "n. 手套\nvt. 给...戴手套",
+  "inflections": [
+   "gloves",
+   "gloving"
+  ]
+ },
+ {
+  "headword": "glue",
+  "pos": "n",
+  "meaningZh": "n. 胶；粘性物\nvt. 粘合；胶合",
+  "inflections": [
+   "glued",
+   "glues",
+   "gluing"
+  ]
+ },
+ {
+  "headword": "go",
+  "pos": "vi",
+  "meaningZh": "vi. 去；走；达到；运转\nvt. 以...打赌；对付；忍受；出产",
+  "inflections": [
+   "going",
+   "went",
+   "gone",
+   "goes"
+  ]
+ },
+ {
+  "headword": "goal",
+  "pos": "n",
+  "meaningZh": "n. 目标；终点；得分；球门\nvi. 攻门；射门得分",
+  "inflections": [
+   "goals"
+  ]
+ },
+ {
+  "headword": "goat",
+  "pos": "n",
+  "meaningZh": "n. 山羊；替罪羊；色鬼",
+  "inflections": [
+   "goats",
+   "d"
+  ]
+ },
+ {
+  "headword": "god",
+  "pos": "n",
+  "meaningZh": "n. 上帝；神像；偶像\nvt. 使神化",
+  "inflections": [
+   "gods"
+  ]
+ },
+ {
+  "headword": "gold",
+  "pos": "n",
+  "meaningZh": "n. 黄金；钱财；金块；金色\na. 金的；似金的；金色的；金制的",
+  "inflections": [
+   "golds",
+   "golding"
+  ]
+ },
+ {
+  "headword": "golf",
+  "pos": "n",
+  "meaningZh": "n. 高尔夫球\nvi. 打高尔夫球",
+  "inflections": [
+   "golfs",
+   "golfing",
+   "golfed"
+  ]
+ },
+ {
+  "headword": "good",
+  "pos": "n",
+  "meaningZh": "n. 善行；好处；利益\na. 好的；优良的；上等的；愉快的",
+  "inflections": [
+   "best",
+   "better"
+  ]
+ },
+ {
+  "headword": "goodbye",
+  "pos": "interj",
+  "meaningZh": "interj. 再见",
+  "inflections": [
+   "goodbyes"
+  ]
+ },
+ {
+  "headword": "goods",
+  "pos": "n",
+  "meaningZh": "n. 货物",
+  "inflections": [
+   "s"
+  ]
+ },
+ {
+  "headword": "government",
+  "pos": "n",
+  "meaningZh": "n. 政府；内阁",
+  "inflections": [
+   "governments"
+  ]
+ },
+ {
+  "headword": "grab",
+  "pos": "n",
+  "meaningZh": "n. 抓握；掠夺；强占；东方沿岸帆船\nvi. 抓取；抢去",
+  "inflections": [
+   "grabbed",
+   "grabbing",
+   "grabs"
+  ]
+ },
+ {
+  "headword": "graceful",
+  "pos": "a",
+  "meaningZh": "a. 优美的",
+  "inflections": []
+ },
+ {
+  "headword": "grade",
+  "pos": "n",
+  "meaningZh": "n. 等级；年级；阶段；成绩\nvt. 分等；分级；评分",
+  "inflections": [
+   "grades",
+   "graded",
+   "grading"
+  ]
+ },
+ {
+  "headword": "gradually",
+  "pos": "adv",
+  "meaningZh": "adv. 逐渐地",
+  "inflections": []
+ },
+ {
+  "headword": "graduate",
+  "pos": "n",
+  "meaningZh": "n. 毕业生；量杯\na. 已得学位的；研究生的；毕业的",
+  "inflections": [
+   "graduates",
+   "graduated",
+   "graduating"
+  ]
+ },
+ {
+  "headword": "grain",
+  "pos": "n",
+  "meaningZh": "n. 谷粒；颗粒；谷类；纹理\nv. (使)成谷粒",
+  "inflections": [
+   "grains",
+   "grained",
+   "graining"
+  ]
+ },
+ {
+  "headword": "grammar",
+  "pos": "n",
+  "meaningZh": "n. 语法学；入门书",
+  "inflections": [
+   "grammars"
+  ]
+ },
+ {
+  "headword": "gramme",
+  "pos": "n",
+  "meaningZh": "n. 克",
+  "inflections": [
+   "grammes"
+  ]
+ },
+ {
+  "headword": "grand",
+  "pos": "a",
+  "meaningZh": "a. 庄重的；壮观的；显赫的；重大的",
+  "inflections": [
+   "grander",
+   "grandest",
+   "grands"
+  ]
+ },
+ {
+  "headword": "granddaughter",
+  "pos": "n",
+  "meaningZh": "n. 孙女；外孙女",
+  "inflections": [
+   "granddaughters"
+  ]
+ },
+ {
+  "headword": "grandfather",
+  "pos": "n",
+  "meaningZh": "n. 祖父；始祖",
+  "inflections": [
+   "grandfathers"
+  ]
+ },
+ {
+  "headword": "grandmother",
+  "pos": "n",
+  "meaningZh": "n. 祖母；女祖先",
+  "inflections": [
+   "grandmothers"
+  ]
+ },
+ {
+  "headword": "grandparent",
+  "pos": "n",
+  "meaningZh": "n. 祖父母",
+  "inflections": [
+   "grandparents"
+  ]
+ },
+ {
+  "headword": "grandson",
+  "pos": "n",
+  "meaningZh": "n. 孙子；外孙",
+  "inflections": [
+   "grandsons"
+  ]
+ },
+ {
+  "headword": "grape",
+  "pos": "n",
+  "meaningZh": "n. 葡萄；葡萄树",
+  "inflections": [
+   "grapes"
+  ]
+ },
+ {
+  "headword": "grasp",
+  "pos": "n",
+  "meaningZh": "n. 把握；抓紧；理解；抓\nvt. 抓住；紧握；领会",
+  "inflections": [
+   "grasped",
+   "grasping",
+   "grasps"
+  ]
+ },
+ {
+  "headword": "grass",
+  "pos": "n",
+  "meaningZh": "n. 草；草原；牧场",
+  "inflections": [
+   "grasses",
+   "grassed",
+   "grassing"
+  ]
+ },
+ {
+  "headword": "grateful",
+  "pos": "a",
+  "meaningZh": "a. 感谢的；感激的；令人快意的；受欢迎的",
+  "inflections": []
+ },
+ {
+  "headword": "gratitude",
+  "pos": "n",
+  "meaningZh": "n. 感激之情",
+  "inflections": []
+ },
+ {
+  "headword": "gravity",
+  "pos": "n",
+  "meaningZh": "n. 地心引力；重力",
+  "inflections": [
+   "gravities"
+  ]
+ },
+ {
+  "headword": "great",
+  "pos": "a",
+  "meaningZh": "a. 大的；非常的；主要的；重大的\nadv. 顺利地；得意地",
+  "inflections": [
+   "greater",
+   "greatest",
+   "greats"
+  ]
+ },
+ {
+  "headword": "greedy",
+  "pos": "a",
+  "meaningZh": "a. 贪婪的；贪得的；贪吃的",
+  "inflections": [
+   "greedier",
+   "greediest"
+  ]
+ },
+ {
+  "headword": "green",
+  "pos": "n",
+  "meaningZh": "n. 绿色；绿色颜料\na. 绿色的；未成熟的；新鲜的；青春的",
+  "inflections": [
+   "greens",
+   "greener",
+   "greenest"
+  ]
+ },
+ {
+  "headword": "greenhouse",
+  "pos": "n",
+  "meaningZh": "n. 温室",
+  "inflections": [
+   "greenhouses"
+  ]
+ },
+ {
+  "headword": "greet",
+  "pos": "vt",
+  "meaningZh": "vt. 问候；致敬；欢迎；映入眼帘",
+  "inflections": [
+   "greeted",
+   "greeting",
+   "greets"
+  ]
+ },
+ {
+  "headword": "grey",
+  "pos": "n",
+  "meaningZh": "n. 灰色\na. 灰色的；阴沉的",
+  "inflections": [
+   "greys",
+   "greying",
+   "greyed"
+  ]
+ },
+ {
+  "headword": "grocery",
+  "pos": "n",
+  "meaningZh": "n. 食品杂货店；食品杂货业",
+  "inflections": [
+   "groceries"
+  ]
+ },
+ {
+  "headword": "ground",
+  "pos": "n",
+  "meaningZh": "n. 土地；战场；场地；地面\na. 土地的；地面上的",
+  "inflections": [
+   "grounds",
+   "grounded",
+   "grind",
+   "dp",
+   "grinding",
+   "grinds"
+  ]
+ },
+ {
+  "headword": "group",
+  "pos": "n",
+  "meaningZh": "n. 团体；组；团；群\nv. 聚合；成群",
+  "inflections": [
+   "groups",
+   "grouped",
+   "grouping"
+  ]
+ },
+ {
+  "headword": "grow",
+  "pos": "vt",
+  "meaningZh": "vt. 种植；使长满\nvi. 生长；变成；发展",
+  "inflections": [
+   "grew",
+   "grown",
+   "growing",
+   "grows"
+  ]
+ },
+ {
+  "headword": "guarantee",
+  "pos": "n",
+  "meaningZh": "n. 担保；抵押品；保证书\nvt. 保证；担保",
+  "inflections": [
+   "guaranteed",
+   "guarantees",
+   "guaranteeing"
+  ]
+ },
+ {
+  "headword": "guard",
+  "pos": "n",
+  "meaningZh": "n. 守卫者；警戒；护卫队；防护装置\nvt. 保卫；看守；当心",
+  "inflections": [
+   "guards",
+   "guarded",
+   "guarding"
+  ]
+ },
+ {
+  "headword": "guess",
+  "pos": "n",
+  "meaningZh": "n. 猜测；臆测\nv. 猜测；臆测",
+  "inflections": [
+   "guessed",
+   "guessing",
+   "guesses"
+  ]
+ },
+ {
+  "headword": "guest",
+  "pos": "n",
+  "meaningZh": "n. 客人；来宾；旅客",
+  "inflections": [
+   "guests",
+   "guesting"
+  ]
+ },
+ {
+  "headword": "guidance",
+  "pos": "n",
+  "meaningZh": "n. 指导；领导",
+  "inflections": []
+ },
+ {
+  "headword": "guide",
+  "pos": "n",
+  "meaningZh": "n. 引导者；导游；指南；路标\nvt. 指导；支配；管理；带领",
+  "inflections": [
+   "guides",
+   "guided",
+   "guiding"
+  ]
+ },
+ {
+  "headword": "guideline",
+  "pos": "n",
+  "meaningZh": "n. 指导路线；方针；指标",
+  "inflections": [
+   "guidelines"
+  ]
+ },
+ {
+  "headword": "guilty",
+  "pos": "a",
+  "meaningZh": "a. 犯罪的；有过失的；自觉有错的；心虚的",
+  "inflections": []
+ },
+ {
+  "headword": "guitar",
+  "pos": "n",
+  "meaningZh": "n. 吉他",
+  "inflections": [
+   "guitars"
+  ]
+ },
+ {
+  "headword": "gun",
+  "pos": "n",
+  "meaningZh": "n. 枪",
+  "inflections": [
+   "guns",
+   "gunned",
+   "gunning"
+  ]
+ },
+ {
+  "headword": "guy",
+  "pos": "n",
+  "meaningZh": "n. 家伙；支索\nvt. 用支索撑住；取笑；嘲弄",
+  "inflections": [
+   "guys",
+   "guying",
+   "guyed"
+  ]
+ },
+ {
+  "headword": "gym",
+  "pos": "n",
+  "meaningZh": "n. +体育馆；体育训练；体育课；体操",
+  "inflections": [
+   "gyms"
+  ]
+ },
+ {
+  "headword": "gymnastics",
+  "pos": "n",
+  "meaningZh": "n. 体操；体育",
+  "inflections": []
+ },
+ {
+  "headword": "habit",
+  "pos": "n",
+  "meaningZh": "n. 习惯；嗜好；习性\nvt. 使穿衣",
+  "inflections": [
+   "habits",
+   "habiting",
+   "habited"
+  ]
+ },
+ {
+  "headword": "habitat",
+  "pos": "n",
+  "meaningZh": "n. 栖息地；居留地；自生地；聚集处",
+  "inflections": [
+   "habitats"
+  ]
+ },
+ {
+  "headword": "hair",
+  "pos": "n",
+  "meaningZh": "n. 头发；毛发；些微",
+  "inflections": [
+   "hairs"
+  ]
+ },
+ {
+  "headword": "half",
+  "pos": "n",
+  "meaningZh": "n. 一半；半场；不完全\na. 一半的；不完全的；部分的；半场的",
+  "inflections": [
+   "halves"
+  ]
+ },
+ {
+  "headword": "hall",
+  "pos": "n",
+  "meaningZh": "n. 门厅；走廊；会堂",
+  "inflections": [
+   "halls",
+   "halling"
+  ]
+ },
+ {
+  "headword": "ham",
+  "pos": "n",
+  "meaningZh": "n. 火腿；后腿；笨拙演员\na. 过火的；做作的",
+  "inflections": [
+   "hams",
+   "hamming",
+   "hammed"
+  ]
+ },
+ {
+  "headword": "hamburger",
+  "pos": "n",
+  "meaningZh": "n. 汉堡(德国港口)；肉饼；汉堡包；纯精牛肉",
+  "inflections": [
+   "hamburgers"
+  ]
+ },
+ {
+  "headword": "hand",
+  "pos": "n",
+  "meaningZh": "n. 手；爪；指针；掌握\nvt. 交给；支持；搀扶",
+  "inflections": [
+   "hands",
+   "handed",
+   "handing"
+  ]
+ },
+ {
+  "headword": "handbag",
+  "pos": "n",
+  "meaningZh": "n. 手提包",
+  "inflections": [
+   "handbags",
+   "handbagged"
+  ]
+ }
+]
