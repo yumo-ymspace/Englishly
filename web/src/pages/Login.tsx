@@ -4,9 +4,9 @@ import { useAuth } from '../auth-context'
 import { Spinner } from '../components/Loading'
 
 const MESSAGES: Record<string, string> = {
-  invalid_credentials: 'Wrong username or password.',
-  username_taken: 'That username is already taken.',
-  invalid_body: 'Username: 3-32 letters, digits, _ . - only. Password: at least 6 characters.',
+  invalid_credentials: '用户名或密码错误。',
+  username_taken: '该用户名已被占用。',
+  invalid_body: '用户名：3–32 个字母、数字或 _ . -；密码至少 6 个字符。',
 }
 
 export default function Login(): ReactElement {
@@ -28,7 +28,7 @@ export default function Login(): ReactElement {
       setUser(r.user)
     } catch (err) {
       const code = err instanceof ApiError ? err.code : 'network'
-      setError(err instanceof ApiError && err.status === 429 ? 'Too many attempts. Wait a minute.' : (MESSAGES[code] ?? 'Something went wrong. Is the server running?'))
+      setError(err instanceof ApiError && err.status === 429 ? '尝试次数过多，请等一分钟再试。' : (MESSAGES[code] ?? '出了点问题，请确认服务器是否在运行。'))
     } finally {
       setBusy(false)
     }
@@ -37,35 +37,35 @@ export default function Login(): ReactElement {
   return (
     <div className="login">
       <h1>Englishly</h1>
-      <p className="muted">Learn the senior high school vocabulary, one short session a day.</p>
+      <p className="muted">每天一小节，轻松掌握高中英语词汇。</p>
       <form className="card" onSubmit={submit}>
         <div className="field">
-          <label htmlFor="u">Username</label>
+          <label htmlFor="u">用户名</label>
           <input id="u" type="text" autoComplete="username" value={username} onChange={(e) => setUsername(e.target.value)} required />
         </div>
         <div className="field">
-          <label htmlFor="p">Password</label>
+          <label htmlFor="p">密码</label>
           <input id="p" type="password" autoComplete={mode === 'login' ? 'current-password' : 'new-password'} value={password} onChange={(e) => setPassword(e.target.value)} required />
         </div>
         {mode === 'register' && (
           <div className="field">
-            <label htmlFor="d">Display name (optional)</label>
+            <label htmlFor="d">显示名称（可选）</label>
             <input id="d" type="text" value={displayName} onChange={(e) => setDisplayName(e.target.value)} maxLength={40} />
           </div>
         )}
         {error && <p className="error">{error}</p>}
         <button className="primary big" type="submit" disabled={busy} aria-busy={busy}>
           {busy
-            ? <Spinner size={16} label={mode === 'login' ? 'Logging in…' : 'Creating account…'} />
-            : mode === 'login' ? 'Log in' : 'Create account'}
+            ? <Spinner size={16} label={mode === 'login' ? '登录中…' : '注册中…'} />
+            : mode === 'login' ? '登录' : '注册'}
         </button>
         <p className="small muted" style={{ marginTop: '1rem' }}>
-          {mode === 'login' ? 'No account? ' : 'Have an account? '}
+          {mode === 'login' ? '还没有账号？' : '已有账号？'}
           <button type="button" className="link" onClick={() => { setMode(mode === 'login' ? 'register' : 'login'); setError('') }}>
-            {mode === 'login' ? 'Register' : 'Log in'}
+            {mode === 'login' ? '注册' : '登录'}
           </button>
         </p>
-        {mode === 'register' && <p className="small muted">There is no email recovery. If you forget your password, ask the administrator to reset it.</p>}
+        {mode === 'register' && <p className="small muted">系统不支持邮箱找回密码。如果忘记密码，请联系管理员重置。</p>}
       </form>
     </div>
   )

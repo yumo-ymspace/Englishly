@@ -19,11 +19,11 @@ export default function Settings(): ReactElement {
     setError('')
     const n = Number(limit)
     if (!Number.isInteger(n) || n < 0 || n > 100) {
-      setError('Daily new words must be a whole number from 0 to 100.')
+      setError('每日新词数必须是 0 到 100 之间的整数。')
       return
     }
     if (password && password.length < 6) {
-      setError('Password must be at least 6 characters.')
+      setError('密码至少需要 6 个字符。')
       return
     }
     setBusy(true)
@@ -34,9 +34,9 @@ export default function Settings(): ReactElement {
       })
       setUser(r.user)
       setPassword('')
-      setMsg('Saved.')
+      setMsg('已保存。')
     } catch (err) {
-      setError(err instanceof ApiError ? 'Could not save those settings.' : 'Network error.')
+      setError(err instanceof ApiError ? '无法保存这些设置。' : '网络错误。')
     } finally {
       setBusy(false)
     }
@@ -49,29 +49,29 @@ export default function Settings(): ReactElement {
 
   return (
     <div>
-      <h1>Settings</h1>
+      <h1>设置</h1>
       <form className="card stack" onSubmit={save} style={{ maxWidth: 420 }}>
         <div className="field">
-          <label htmlFor="limit">New words per day</label>
+          <label htmlFor="limit">每日新词数</label>
           <input id="limit" type="number" min={0} max={100} value={limit} onChange={(e) => setLimit(e.target.value)} />
-          <p className="small muted">10 per day takes about 310 days for all 3,100 words; 20 per day about 155. Set 0 to pause new words.</p>
+          <p className="small muted">每天 10 个约需 310 天学完 3,100 个单词；每天 20 个约需 155 天。设为 0 可暂停新词。</p>
         </div>
         <div className="field">
-          <label htmlFor="dn">Display name</label>
+          <label htmlFor="dn">显示名称</label>
           <input id="dn" type="text" maxLength={40} value={displayName} onChange={(e) => setDisplayName(e.target.value)} />
         </div>
         <div className="field">
-          <label htmlFor="pw">New password (leave blank to keep)</label>
+          <label htmlFor="pw">新密码（留空则不修改）</label>
           <input id="pw" type="password" autoComplete="new-password" value={password} onChange={(e) => setPassword(e.target.value)} />
         </div>
         {error && <p className="error">{error}</p>}
         {msg && <p style={{ color: 'var(--good)' }}>{msg}</p>}
         <div className="row">
           <button className="primary" type="submit" disabled={busy} aria-busy={busy}>
-            {busy ? <Spinner size={14} label="Saving…" /> : 'Save'}
+            {busy ? <Spinner size={14} label="保存中…" /> : '保存'}
           </button>
           <button type="button" onClick={() => void signOut()} disabled={signingOut} aria-busy={signingOut}>
-            {signingOut ? <Spinner size={14} label="Logging out…" /> : 'Log out'}
+            {signingOut ? <Spinner size={14} label="退出中…" /> : '退出登录'}
           </button>
         </div>
       </form>

@@ -1,15 +1,15 @@
 import { useEffect, useState, type ReactElement } from 'react'
 import { Link } from 'react-router-dom'
-import { api, tierLabel, type WordList } from '../api'
+import { api, stateLabel, tierLabel, type WordList } from '../api'
 import { LoadingBar, WordsSkeleton } from '../components/Loading'
 
 const FILTERS = [
-  { id: '', label: 'All' },
-  { id: 'new', label: 'New' },
-  { id: 'learning', label: 'Learning' },
-  { id: 'learnt', label: 'Learnt' },
-  { id: 'relearning', label: 'Relearning' },
-  { id: 'leech', label: 'Leeches' },
+  { id: '', label: '全部' },
+  { id: 'new', label: '新词' },
+  { id: 'learning', label: '学习中' },
+  { id: 'learnt', label: '已掌握' },
+  { id: 'relearning', label: '重新学习' },
+  { id: 'leech', label: '易错词' },
 ]
 
 const PAGE = 100
@@ -46,7 +46,7 @@ export default function Words(): ReactElement {
         setError('')
       })
       .catch(() => {
-        if (!cancelled) setError('Could not load words.')
+        if (!cancelled) setError('无法加载单词。')
       })
       .finally(() => {
         if (!cancelled) setFetching(false)
@@ -68,8 +68,8 @@ export default function Words(): ReactElement {
 
   return (
     <div>
-      <h1>Words</h1>
-      <input type="search" placeholder="Search English or Chinese" value={q} onChange={(e) => setQ(e.target.value)} />
+      <h1>单词</h1>
+      <input type="search" placeholder="搜索英文或中文" value={q} onChange={(e) => setQ(e.target.value)} />
       <div className="tabs">
         {FILTERS.map((f) => (
           <button key={f.id} className={`tab ${filter === f.id ? 'on' : ''}`} onClick={() => changeFilter(f.id)}>{f.label}</button>
@@ -78,30 +78,30 @@ export default function Words(): ReactElement {
       {error && <p className="error">{error}</p>}
       {!data ? (!error && <WordsSkeleton />) : (
         <>
-          {fetching && <LoadingBar label="Updating words" />}
+          {fetching && <LoadingBar label="正在更新单词" />}
           <div className={`card ${fetching ? 'loading-dim' : ''}`} aria-busy={fetching}>
-            <p className="muted small">{data.total} words</p>
+            <p className="muted small">共 {data.total} 个单词</p>
             <table>
-              <thead><tr><th>Word</th><th>Meaning</th><th>Level</th><th>State</th><th>Next due</th></tr></thead>
+              <thead><tr><th>单词</th><th>释义</th><th>级别</th><th>状态</th><th>下次复习</th></tr></thead>
               <tbody>
                 {data.words.length === 0 && (
-                  <tr><td colSpan={5} className="muted">No words match your filters.</td></tr>
+                  <tr><td colSpan={5} className="muted">没有符合筛选条件的单词。</td></tr>
                 )}
                 {data.words.map((w) => (
                   <tr key={w.id}>
-                    <td><Link to={`/words/${w.id}`}>{w.headword}</Link>{w.isLeech && <span className="badge warn">leech</span>}</td>
+                    <td><Link to={`/words/${w.id}`}>{w.headword}</Link>{w.isLeech && <span className="badge warn">易错</span>}</td>
                     <td className="meaning">{w.meaningZh.split('\n')[0]}</td>
                     <td className="muted small">{tierLabel(w.tier)}</td>
-                    <td>{w.learntAt && w.state === 'review' ? 'learnt' : w.state}</td>
-                    <td className="muted small">{w.dueAt && w.state !== 'new' ? new Date(w.dueAt).toLocaleDateString() : '–'}</td>
+                    <td>{w.learntAt && w.state === 'review' ? '已掌握' : stateLabel(w.state)}</td>
+                    <td className="muted small">{w.dueAt && w.state !== 'new' ? new Date(w.dueAt).toLocaleDateString('zh-CN') : '–'}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
             <div className="row spread" style={{ marginTop: '0.75rem' }}>
-              <button disabled={offset === 0} onClick={() => changePage(offset - PAGE)}>Previous</button>
+              <button disabled={offset === 0} onClick={() => changePage(offset - PAGE)}>上一页</button>
               <span className="muted small">{data.total === 0 ? 0 : offset + 1}–{Math.min(offset + PAGE, data.total)}</span>
-              <button disabled={offset + PAGE >= data.total} onClick={() => changePage(offset + PAGE)}>Next</button>
+              <button disabled={offset + PAGE >= data.total} onClick={() => changePage(offset + PAGE)}>下一页</button>
             </div>
           </div>
         </>

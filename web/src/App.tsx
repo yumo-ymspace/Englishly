@@ -21,10 +21,10 @@ function Shell(): ReactElement {
     <div className="app">
       <nav className="nav">
         <span className="brand">Englishly</span>
-        <NavLink to="/" end>Home</NavLink>
-        <NavLink to="/words">Words</NavLink>
-        <NavLink to="/stats">Stats</NavLink>
-        <NavLink to="/settings">Settings</NavLink>
+        <NavLink to="/" end>首页</NavLink>
+        <NavLink to="/words">单词</NavLink>
+        <NavLink to="/stats">统计</NavLink>
+        <NavLink to="/settings">设置</NavLink>
       </nav>
       <main className="main">
         <Routes>

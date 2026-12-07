@@ -15,7 +15,7 @@ export default function Placement(): ReactElement {
     let cancelled = false
     api<PlacementWordsResponse>('/placement/words')
       .then((r) => { if (!cancelled) setWords(r.words) })
-      .catch(() => { if (!cancelled) setError('Could not load words.') })
+      .catch(() => { if (!cancelled) setError('无法加载单词。') })
     return () => { cancelled = true }
   }, [])
 
@@ -35,7 +35,7 @@ export default function Placement(): ReactElement {
       await api('/placement', { method: 'POST', body: { knownWordIds: [...known] } })
       nav('/')
     } catch {
-      setError('Could not save.')
+      setError('无法保存。')
     } finally {
       setBusy(false)
     }
@@ -45,10 +45,10 @@ export default function Placement(): ReactElement {
 
   return (
     <div>
-      <h1>Placement check</h1>
+      <h1>水平测试</h1>
       <p className="muted">
-        Tick the words you already know well. They are marked as learnt and will come back for review in a few weeks.
-        Untick or skip any you are unsure about; they will be taught normally.
+        勾选你已经熟练掌握的单词。它们会被标记为已掌握，并在几周后重新出现供复习。
+        不确定的单词请不要勾选或直接跳过，它们会按正常流程学习。
       </p>
       <div className="placement-list">
         {words.map((w) => (
@@ -61,9 +61,9 @@ export default function Placement(): ReactElement {
       {error && <p className="error">{error}</p>}
       <div className="row" style={{ marginTop: '1rem' }}>
         <button className="primary" onClick={() => void submit()} disabled={busy} aria-busy={busy}>
-          {busy ? <Spinner size={16} label="Saving…" /> : `Save (${known.size} known)`}
+          {busy ? <Spinner size={16} label="保存中…" /> : `保存（已选 ${known.size} 个）`}
         </button>
-        <Link to="/">Skip</Link>
+        <Link to="/">跳过</Link>
       </div>
     </div>
   )

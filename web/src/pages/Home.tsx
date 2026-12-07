@@ -14,7 +14,7 @@ export default function Home(): ReactElement {
   useEffect(() => {
     Promise.all([api<Queue>('/queue'), api<Summary>('/stats/summary'), api<Forecast>('/stats/forecast')])
       .then(([q, s, f]) => { setQueue(q); setSummary(s); setForecast(f) })
-      .catch(() => setError('Could not load. Is the server running?'))
+      .catch(() => setError('加载失败，请确认服务器是否在运行。'))
   }, [])
 
   if (error) return <p className="error">{error}</p>
@@ -25,40 +25,40 @@ export default function Home(): ReactElement {
 
   return (
     <div>
-      <h1>Hello, {user?.displayName || user?.username}</h1>
+      <h1>你好，{user?.displayName || user?.username}</h1>
 
       <div className="card">
         {total > 0 ? (
           <div className="row spread">
             <div>
-              <h2>{queue.dueCount} to review · {queue.newCount} new</h2>
-              <p className="muted small">Today's new words: {queue.newToday} of {queue.newLimit} already started.</p>
+              <h2>待复习 {queue.dueCount} 个 · 新词 {queue.newCount} 个</h2>
+              <p className="muted small">今日新词：已开始 {queue.newToday} / {queue.newLimit} 个。</p>
             </div>
-            <Link className="btn primary big" to="/study">Start</Link>
+            <Link className="btn primary big" to="/study">开始学习</Link>
           </div>
         ) : (
           <div>
-            <h2>All done for now</h2>
-            <p className="muted">Nothing is due. Come back later, or raise your daily new words in Settings.</p>
+            <h2>暂时学完了</h2>
+            <p className="muted">目前没有待复习的单词。可以稍后再来，或到设置里调高每日新词数量。</p>
           </div>
         )}
         {noProgress && (
           <p className="small" style={{ marginTop: '0.75rem' }}>
-            Already know many basic words? <Link to="/placement">Take the placement check</Link> to skip them.
+已经认识很多基础单词？<Link to="/placement">做一次水平测试</Link>，把它们标记为已掌握。
           </p>
         )}
       </div>
 
       <div className="grid" style={{ marginBottom: '1rem' }}>
-        <div className="stat"><div className="value">{summary.learnt}<span className="muted small"> / {summary.totalWords}</span></div><div className="label">Words learnt</div></div>
-        <div className="stat"><div className="value">{summary.streak}</div><div className="label">Day streak</div></div>
-        <div className="stat"><div className="value">{summary.retention == null ? '–' : `${Math.round(summary.retention * 100)}%`}</div><div className="label">Retention</div></div>
-        <div className="stat"><div className="value">{summary.projectedFinish ? new Date(summary.projectedFinish).toLocaleDateString() : '–'}</div><div className="label">Projected finish</div></div>
+        <div className="stat"><div className="value">{summary.learnt}<span className="muted small"> / {summary.totalWords}</span></div><div className="label">已学单词</div></div>
+        <div className="stat"><div className="value">{summary.streak}</div><div className="label">连续学习天数</div></div>
+        <div className="stat"><div className="value">{summary.retention == null ? '–' : `${Math.round(summary.retention * 100)}%`}</div><div className="label">记忆保持率</div></div>
+        <div className="stat"><div className="value">{summary.projectedFinish ? new Date(summary.projectedFinish).toLocaleDateString('zh-CN') : '–'}</div><div className="label">预计完成</div></div>
       </div>
 
       {forecast && (
         <div className="card">
-          <h2>Next 7 days</h2>
+          <h2>未来 7 天</h2>
           <div className="row" style={{ gap: '1.25rem' }}>
             {forecast.days.map((d) => (
               <div key={d.day} style={{ textAlign: 'center' }}>

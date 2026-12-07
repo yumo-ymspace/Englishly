@@ -44,7 +44,7 @@ export function Spinner({ size = 16, label, className = '' }: SpinnerProps): Rea
   )
 }
 
-export function LoadingBar({ label = 'Loading' }: { label?: string }): ReactElement {
+export function LoadingBar({ label = '加载中' }: { label?: string }): ReactElement {
   return (
     <div className="loading-bar" role="progressbar" aria-label={label}>
       <span />
@@ -57,14 +57,14 @@ export function BootScreen(): ReactElement {
     <div className="boot-screen" role="status" aria-live="polite">
       <span className="brand boot-brand">Englishly</span>
       <Spinner size={22} />
-      <span className="muted small">Loading your session…</span>
+      <span className="muted small">正在加载登录状态…</span>
     </div>
   )
 }
 
 export function HomeSkeleton(): ReactElement {
   return (
-    <div role="status" aria-live="polite" aria-label="Loading your dashboard">
+    <div role="status" aria-live="polite" aria-label="正在加载首页">
       <Skeleton width={230} height="1.7rem" className="skeleton-gap" />
       <div className="card">
         <div className="row spread">
@@ -97,16 +97,16 @@ export function HomeSkeleton(): ReactElement {
 
 export function WordsSkeleton(): ReactElement {
   return (
-    <div className="card" role="status" aria-live="polite" aria-label="Loading words">
+    <div className="card" role="status" aria-live="polite" aria-label="正在加载单词">
       <Skeleton width={70} height="0.85rem" className="skeleton-gap" />
       <table>
         <thead>
           <tr>
-            <th>Word</th>
-            <th>Meaning</th>
-            <th>Level</th>
-            <th>State</th>
-            <th>Next due</th>
+            <th>单词</th>
+            <th>释义</th>
+            <th>级别</th>
+            <th>状态</th>
+            <th>下次复习</th>
           </tr>
         </thead>
         <tbody>
@@ -127,7 +127,7 @@ export function WordsSkeleton(): ReactElement {
 
 export function StatsSkeleton(): ReactElement {
   return (
-    <div role="status" aria-live="polite" aria-label="Loading stats">
+    <div role="status" aria-live="polite" aria-label="正在加载统计">
       <Skeleton width={90} height="1.7rem" className="skeleton-gap" />
       <div className="grid skeleton-gap">
         {[0, 1, 2, 3, 4, 5].map((i) => (
@@ -149,7 +149,7 @@ export function StatsSkeleton(): ReactElement {
 
 export function StudySkeleton(): ReactElement {
   return (
-    <div role="status" aria-live="polite" aria-label="Loading today's words">
+    <div role="status" aria-live="polite" aria-label="正在加载今日单词">
       <div className="row spread" style={{ marginBottom: '0.5rem' }}>
         <Skeleton width={64} height="0.85rem" />
         <Skeleton width={80} height="0.85rem" />
@@ -172,7 +172,7 @@ export function StudySkeleton(): ReactElement {
 
 export function WordDetailSkeleton(): ReactElement {
   return (
-    <div role="status" aria-live="polite" aria-label="Loading word details">
+    <div role="status" aria-live="polite" aria-label="正在加载单词详情">
       <Skeleton width={70} height="0.9rem" className="skeleton-gap" />
       <div className="card">
         <Skeleton width={180} height="1.8rem" className="skeleton-gap-sm" />
@@ -197,7 +197,7 @@ export function WordDetailSkeleton(): ReactElement {
 
 export function PlacementSkeleton(): ReactElement {
   return (
-    <div role="status" aria-live="polite" aria-label="Loading placement words">
+    <div role="status" aria-live="polite" aria-label="正在加载测试单词">
       <Skeleton width={190} height="1.7rem" className="skeleton-gap" />
       <SkeletonText lines={2} className="skeleton-gap" />
       <div className="placement-list">

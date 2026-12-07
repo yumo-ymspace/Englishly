@@ -205,8 +205,30 @@ export interface PlacementWordsResponse {
   words: PoolWord[]
 }
 
-const TIER_LABEL = ['Core', 'Required *', 'Selective **'] as const
+const TIER_LABEL = ['核心', '必修 *', '选择性必修 **'] as const
 
 export function tierLabel(tier: number): string {
   return TIER_LABEL[tier] ?? TIER_LABEL[0]
+}
+
+const STATE_LABEL: Record<WordState, string> = {
+  new: '新词',
+  learning: '学习中',
+  review: '复习中',
+  relearning: '重新学习',
+}
+
+export function stateLabel(state: WordState): string {
+  return STATE_LABEL[state]
+}
+
+const QUESTION_TYPE_LABEL: Record<QuestionType, string> = {
+  mcq: '选择题',
+  typing: '拼写',
+  cloze: '填空',
+  listen: '听力',
+}
+
+export function questionTypeLabel(type: QuestionType): string {
+  return QUESTION_TYPE_LABEL[type]
 }

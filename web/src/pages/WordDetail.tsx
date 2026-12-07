@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactElement } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { api, tierLabel, type WordDetailResponse } from '../api'
+import { api, questionTypeLabel, stateLabel, tierLabel, type WordDetailResponse } from '../api'
 import { WordDetailSkeleton } from '../components/Loading'
 import { canSpeak, speak } from '../lib/speech'
 
@@ -17,7 +17,7 @@ function WordDetailView({ id }: { id: string | undefined }): ReactElement {
     let cancelled = false
     api<WordDetailResponse>(`/words/${id}`)
       .then((r) => { if (!cancelled) setD(r) })
-      .catch(() => { if (!cancelled) setError('Could not load this word.') })
+      .catch(() => { if (!cancelled) setError('无法加载这个单词。') })
     return () => { cancelled = true }
   }, [id])
 
@@ -27,10 +27,10 @@ function WordDetailView({ id }: { id: string | undefined }): ReactElement {
 
   return (
     <div>
-      <p><Link to="/words">← Words</Link></p>
+      <p><Link to="/words">← 单词</Link></p>
       <div className="card">
         <h1>
-          {word.headword} {canSpeak() && <button className="link" onClick={() => speak(word.headword)} aria-label="Pronounce">🔊</button>}
+          {word.headword} {canSpeak() && <button className="link" onClick={() => speak(word.headword)} aria-label="朗读">🔊</button>}
         </h1>
         <p className="muted">{word.ipa} {word.pos ? `· ${word.pos}.` : ''} · {tierLabel(word.tier)}</p>
         <p className="meaning">{word.meaningZh}</p>
@@ -38,26 +38,26 @@ function WordDetailView({ id }: { id: string | undefined }): ReactElement {
       </div>
 
       <div className="grid" style={{ marginBottom: '1rem' }}>
-        <div className="stat"><div className="value">{p?.state ?? 'new'}</div><div className="label">State</div></div>
-        <div className="stat"><div className="value">{p?.dueAt && p.state !== 'new' ? new Date(p.dueAt).toLocaleDateString() : '–'}</div><div className="label">Next due</div></div>
-        <div className="stat"><div className="value">{p?.attemptsToLearn ?? '–'}</div><div className="label">Attempts to learn</div></div>
-        <div className="stat"><div className="value">{d.daysToLearn ?? '–'}</div><div className="label">Days to learn</div></div>
-        <div className="stat"><div className="value">{p?.lapses ?? 0}</div><div className="label">Lapses</div></div>
-        <div className="stat"><div className="value">{d.avgResponseMs == null ? '–' : `${(d.avgResponseMs / 1000).toFixed(1)}s`}</div><div className="label">Avg response</div></div>
+        <div className="stat"><div className="value">{p ? stateLabel(p.state) : '新词'}</div><div className="label">状态</div></div>
+        <div className="stat"><div className="value">{p?.dueAt && p.state !== 'new' ? new Date(p.dueAt).toLocaleDateString('zh-CN') : '–'}</div><div className="label">下次复习</div></div>
+        <div className="stat"><div className="value">{p?.attemptsToLearn ?? '–'}</div><div className="label">学会所需尝试</div></div>
+        <div className="stat"><div className="value">{d.daysToLearn ?? '–'}</div><div className="label">学会用时（天）</div></div>
+        <div className="stat"><div className="value">{p?.lapses ?? 0}</div><div className="label">遗忘次数</div></div>
+        <div className="stat"><div className="value">{d.avgResponseMs == null ? '–' : `${(d.avgResponseMs / 1000).toFixed(1)} 秒`}</div><div className="label">平均反应时间</div></div>
       </div>
 
       <div className="card">
-        <h2>Review history</h2>
-        {d.history.length === 0 ? <p className="muted">No reviews yet.</p> : (
+        <h2>复习记录</h2>
+        {d.history.length === 0 ? <p className="muted">还没有复习记录。</p> : (
           <table>
-            <thead><tr><th>When</th><th>Type</th><th>Result</th><th>Time</th></tr></thead>
+            <thead><tr><th>时间</th><th>题型</th><th>结果</th><th>用时</th></tr></thead>
             <tbody>
               {d.history.map((h, i) => (
                 <tr key={`${h.reviewedAt}-${i}`}>
-                  <td>{new Date(h.reviewedAt).toLocaleString()}</td>
-                  <td>{h.questionType}</td>
-                  <td style={{ color: h.correct ? 'var(--good)' : 'var(--bad)' }}>{h.correct ? 'correct' : 'wrong'}</td>
-                  <td>{h.responseMs == null ? '–' : `${(h.responseMs / 1000).toFixed(1)}s`}</td>
+                  <td>{new Date(h.reviewedAt).toLocaleString('zh-CN')}</td>
+                  <td>{questionTypeLabel(h.questionType)}</td>
+                  <td style={{ color: h.correct ? 'var(--good)' : 'var(--bad)' }}>{h.correct ? '正确' : '错误'}</td>
+                  <td>{h.responseMs == null ? '–' : `${(h.responseMs / 1000).toFixed(1)} 秒`}</td>
                 </tr>
               ))}
             </tbody>

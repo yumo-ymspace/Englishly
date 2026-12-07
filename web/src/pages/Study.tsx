@@ -87,7 +87,7 @@ export default function Study(): ReactElement {
         setTyped('')
         setError('')
       })
-      .catch(() => !cancelled && setError('Could not load today\'s words. Is the server running?'))
+      .catch(() => !cancelled && setError('无法加载今日单词，请确认服务器是否在运行。'))
     return () => { cancelled = true }
   }, [round])
 
@@ -147,7 +147,7 @@ export default function Study(): ReactElement {
         setOutcome((o) => (o ? { ...o, learnt: true } : o))
       }
     } catch {
-      setError('Could not save your last answer. Check the server connection.')
+      setError('无法保存刚才的答案，请检查服务器连接。')
     } finally {
       setSaving((n) => Math.max(0, n - 1))
     }
@@ -165,7 +165,7 @@ export default function Study(): ReactElement {
     return (
       <div className="card" style={{ textAlign: 'center' }}>
         <p className="error">{error}</p>
-        <button className="primary" onClick={reload}>Try again</button>
+        <button className="primary" onClick={reload}>重试</button>
       </div>
     )
   }
@@ -175,17 +175,17 @@ export default function Study(): ReactElement {
     const accuracy = attempts.right + attempts.wrong ? Math.round((attempts.right / (attempts.right + attempts.wrong)) * 100) : null
     return (
       <div className="card" style={{ textAlign: 'center' }}>
-        <h1>{total === 0 ? 'Nothing to study right now' : 'Session complete'}</h1>
+        <h1>{total === 0 ? '现在没有需要学习的单词' : '本轮学习完成'}</h1>
         {total > 0 && (
           <p className="muted">
-            {total} words · {attempts.right} right, {attempts.wrong} wrong{accuracy != null ? ` · ${accuracy}% accuracy` : ''}
+            共 {total} 个单词 · 答对 {attempts.right} 个，答错 {attempts.wrong} 个{accuracy != null ? ` · 正确率 ${accuracy}%` : ''}
           </p>
         )}
-        {learntNow.length > 0 && <p>Newly learnt: <strong>{learntNow.join(', ')}</strong></p>}
+        {learntNow.length > 0 && <p>新掌握：<strong>{learntNow.join('、')}</strong></p>}
         {error && <p className="error">{error}</p>}
         <div className="row" style={{ justifyContent: 'center', marginTop: '1rem' }}>
-          {total > 0 && <button className="primary" onClick={reload}>Another round</button>}
-          <Link className="btn" to="/">Home</Link>
+          {total > 0 && <button className="primary" onClick={reload}>再来一轮</button>}
+          <Link className="btn" to="/">首页</Link>
         </div>
       </div>
     )
@@ -198,7 +198,7 @@ export default function Study(): ReactElement {
     <div>
       <div className="row spread" style={{ marginBottom: '0.5rem' }}>
         <span className="muted small">{doneCount} / {total}</span>
-        <Link to="/" className="small">End session</Link>
+        <Link to="/" className="small">结束学习</Link>
       </div>
       <div className="progress"><div style={{ width: `${total ? (doneCount / total) * 100 : 0}%` }} /></div>
 
@@ -207,19 +207,19 @@ export default function Study(): ReactElement {
           <>
             <div className="prompt">{w.headword}</div>
             <div className="sub">{w.ipa ?? ''} {w.pos ? `· ${w.pos}.` : ''}</div>
-            {current.missed && <p className="small muted">You missed this one. Try again.</p>}
+            {current.missed && <p className="small muted">这个词刚才答错了，再试一次。</p>}
           </>
         )}
         {question.type === 'listen' && (
           <>
-            <div className="prompt">🔊 Listen</div>
-            <button onClick={() => speak(w.headword)}>Play again</button>
+            <div className="prompt">🔊 听发音</div>
+            <button onClick={() => speak(w.headword)}>再听一次</button>
           </>
         )}
         {question.type === 'typing' && (
           <>
             <div className="prompt" style={{ fontSize: '1.5rem' }}>{meaning}</div>
-            <div className="sub">{w.pos ? `${w.pos}. ` : ''}Type the English word</div>
+            <div className="sub">{w.pos ? `${w.pos}. ` : ''}输入英文单词</div>
           </>
         )}
         {question.type === 'cloze' && question.cloze && (
@@ -258,9 +258,9 @@ export default function Study(): ReactElement {
               autoComplete="off"
               autoCapitalize="off"
               spellCheck={false}
-              placeholder="Your answer"
+              placeholder="输入答案"
             />
-            <button className="primary" type="submit" disabled={!!outcome || !typed.trim()}>Check</button>
+            <button className="primary" type="submit" disabled={!!outcome || !typed.trim()}>检查</button>
           </form>
         )}
 
@@ -269,20 +269,20 @@ export default function Study(): ReactElement {
             <div>
               <span className="headword">{w.headword}</span>
               {w.ipa && <span className="muted"> {w.ipa}</span>}
-              {canSpeak() && <button className="link" style={{ marginLeft: '0.5rem' }} onClick={() => speak(w.headword)} aria-label="Pronounce">🔊</button>}
-              {w.isLeech && <span className="badge warn">tricky word</span>}
-              {outcome.learnt && <span className="badge">learnt!</span>}
+              {canSpeak() && <button className="link" style={{ marginLeft: '0.5rem' }} onClick={() => speak(w.headword)} aria-label="朗读">🔊</button>}
+              {w.isLeech && <span className="badge warn">易错词</span>}
+              {outcome.learnt && <span className="badge">已掌握！</span>}
             </div>
             {outcome.correct
-              ? <p className="small" style={{ color: 'var(--good)' }}>{outcome.typo ? 'Correct, but check the spelling.' : 'Correct'}</p>
-              : <p className="small" style={{ color: 'var(--bad)' }}>Not quite.</p>}
+              ? <p className="small" style={{ color: 'var(--good)' }}>{outcome.typo ? '正确，但请注意拼写。' : '正确'}</p>
+              : <p className="small" style={{ color: 'var(--bad)' }}>不太对。</p>}
             <p className="meaning">{w.meaningZh}</p>
             {w.exampleEn && <p className="small">{w.exampleEn}<br /><span className="muted">{w.exampleZh}</span></p>}
-            {w.isLeech && w.exampleEn && <p className="small muted">This word keeps slipping. Say the example sentence out loud once.</p>}
+            {w.isLeech && w.exampleEn && <p className="small muted">这个词总是记不住。把例句大声读一遍。</p>}
             <div className="row" style={{ marginTop: '0.5rem' }}>
-              <button className="primary" autoFocus onClick={next}>Next</button>
+              <button className="primary" autoFocus onClick={next}>下一个</button>
               <span className="muted small">
-                {saving > 0 ? <Spinner size={12} label="Saving…" /> : 'or press Enter'}
+                {saving > 0 ? <Spinner size={12} label="保存中…" /> : '或按回车键'}
               </span>
             </div>
           </div>
