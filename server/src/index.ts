@@ -12,7 +12,13 @@ import { statsRoutes } from './routes/stats.js';
 import { wordRoutes } from './routes/words.js';
 
 export async function buildApp(options: { serveWeb?: boolean } = {}) {
-  const app = Fastify({ logger: { level: process.env.LOG_LEVEL ?? 'info' } });
+  const app = Fastify({
+    logger: { level: process.env.LOG_LEVEL ?? 'info' },
+    // Behind Vercel's proxy (and Vite's dev proxy) the real client IP and
+    // protocol arrive in forwarded headers. Without this, the auth rate
+    // limit buckets every visitor together and cookies miss the Secure flag.
+    trustProxy: true,
+  });
   await app.register(cookie, { secret: process.env.SESSION_SECRET });
   await app.register(rateLimit, { global: false });
 
@@ -46,8 +52,14 @@ export async function buildApp(options: { serveWeb?: boolean } = {}) {
   return app;
 }
 
-if (process.argv[1] && /index\.[tj]s$/.test(process.argv[1])) {
+const isMainModule =
+  process.argv[1] !== undefined && /(^|[\\/])index\.[tj]s$/.test(process.argv[1]);
+// Vercel's Fastify builder launches this file as the server entrypoint rather
+// than executing it as the main module, so listen there as well. Local runs
+// keep binding to loopback only; importing buildApp elsewhere starts nothing.
+if (isMainModule || process.env.VERCEL) {
   const app = await buildApp({ serveWeb: process.argv.includes('--serve-web') });
   const port = Number(process.env.PORT ?? 3001);
-  await app.listen({ port, host: '127.0.0.1' });
+  const host = process.env.VERCEL ? '0.0.0.0' : '127.0.0.1';
+  await app.listen({ port, host });
 }

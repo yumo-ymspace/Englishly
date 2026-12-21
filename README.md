@@ -68,6 +68,25 @@ This builds the website, then starts one Fastify process that serves both the we
 
 The combined app still requires Node.js and `server/.env`; it is not a standalone executable. The database remains remote.
 
+### Deploy on Vercel
+
+The `vercel.json` at the repository root defines one Vercel project with two services: `web` (the Vite app, public at `/`) and `server` (the Fastify API, reached at `/api/...`). Fastify already mounts its routes under the `/api` prefix and the web app calls same-origin `/api` paths, so no routing changes were needed in the code. There are no service bindings: the browser calls the public `/api` rewrite, and the server only talks to Postgres and the optional judge APIs, both configured by environment variables.
+
+Before the first deploy, set these variables in the Vercel project settings (the same names as `server/.env`):
+
+- `DATABASE_URL` — a Postgres connection string reachable from Vercel. Use your provider's pooled endpoint if it offers one; each serverless instance opens its own small pool.
+- `SESSION_SECRET` — a long random string.
+- Optionally `JEV_API_KEY` / `LLM_*` for the grading judge, `TEACHER_USERNAMES`, and `LOG_LEVEL`. `PORT` is not used on Vercel.
+
+Migrations and seeding are not run by Vercel builds. Run them against the deployed database from `server/` whenever the schema or word list changes, as in Setup above:
+
+```
+npm run db:migrate
+npm run db:seed
+```
+
+Locally, `npx vercel dev` from the repository root runs both services behind one URL, mirroring production. The `npm run dev` flow above is unchanged for day-to-day development.
+
 ## Word list pipeline (`/data`)
 
 ```
