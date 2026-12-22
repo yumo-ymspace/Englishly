@@ -1,7 +1,6 @@
 import 'dotenv/config';
 import cookie from '@fastify/cookie';
 import rateLimit from '@fastify/rate-limit';
-import fastifyStatic from '@fastify/static';
 import Fastify from 'fastify';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -39,6 +38,10 @@ export async function buildApp(options: { serveWeb?: boolean } = {}) {
     if (!existsSync(`${webRoot}index.html`)) {
       throw new Error('The website is not built. Run "npm run build" from the repository root.');
     }
+    // Loaded lazily: @fastify/static requires the ESM-only content-disposition,
+    // which crashes Vercel's CJS loader (ERR_REQUIRE_ESM), and the deployed
+    // API never serves static files.
+    const { default: fastifyStatic } = await import('@fastify/static');
     await app.register(fastifyStatic, { root: webRoot });
     app.setNotFoundHandler((req, reply) => {
       const isApi = req.url === '/api' || req.url.startsWith('/api/');
