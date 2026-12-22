@@ -25,6 +25,11 @@ export function getDb() {
     // the deployment, e.g. a firewall silently dropping packets. Must stay
     // well under the function's duration limit (10s by default on Hobby).
     connectionTimeoutMillis: 5_000,
+    // pg's default idle timeout (10s) drops the connection while the learner is
+    // reading a question, so the next page pays a fresh TLS+auth handshake
+    // (~1s against a remote database). Keep warm connections longer; pools are
+    // per function instance and die with it anyway.
+    idleTimeoutMillis: 60_000,
   });
   instance = createDb(pool);
   return instance;

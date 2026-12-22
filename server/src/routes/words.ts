@@ -33,31 +33,32 @@ export async function wordRoutes(app: FastifyInstance) {
     const join = and(eq(progress.wordId, words.id), eq(progress.userId, req.userId));
 
     const db = getDb();
-    const rows = await db
-      .select({
-        id: words.id,
-        headword: words.headword,
-        pos: words.pos,
-        meaningZh: words.meaningZh,
-        tier: words.tier,
-        state: sql<string>`coalesce(${progress.state}::text, 'new')`,
-        dueAt: progress.dueAt,
-        lapses: progress.lapses,
-        isLeech: sql<boolean>`coalesce(${progress.isLeech}, false)`,
-        learntAt: progress.learntAt,
-      })
-      .from(words)
-      .leftJoin(progress, join)
-      .where(where)
-      .orderBy(asc(words.headword))
-      .limit(limit)
-      .offset(offset);
-
-    const [{ total }] = await db
-      .select({ total: sql<number>`count(*)::int` })
-      .from(words)
-      .leftJoin(progress, join)
-      .where(where);
+    const [rows, [{ total }]] = await Promise.all([
+      db
+        .select({
+          id: words.id,
+          headword: words.headword,
+          pos: words.pos,
+          meaningZh: words.meaningZh,
+          tier: words.tier,
+          state: sql<string>`coalesce(${progress.state}::text, 'new')`,
+          dueAt: progress.dueAt,
+          lapses: progress.lapses,
+          isLeech: sql<boolean>`coalesce(${progress.isLeech}, false)`,
+          learntAt: progress.learntAt,
+        })
+        .from(words)
+        .leftJoin(progress, join)
+        .where(where)
+        .orderBy(asc(words.headword))
+        .limit(limit)
+        .offset(offset),
+      db
+        .select({ total: sql<number>`count(*)::int` })
+        .from(words)
+        .leftJoin(progress, join)
+        .where(where),
+    ]);
 
     return { total, words: rows };
   });
@@ -66,24 +67,26 @@ export async function wordRoutes(app: FastifyInstance) {
     const id = Number((req.params as { id: string }).id);
     if (!Number.isInteger(id)) return reply.code(400).send({ error: 'invalid_id' });
     const db = getDb();
-    const [word] = await db.select().from(words).where(eq(words.id, id));
+    const [[word], [p], history] = await Promise.all([
+      db.select().from(words).where(eq(words.id, id)),
+      db
+        .select()
+        .from(progress)
+        .where(and(eq(progress.userId, req.userId), eq(progress.wordId, id))),
+      db
+        .select({
+          reviewedAt: reviews.reviewedAt,
+          questionType: reviews.questionType,
+          correct: reviews.correct,
+          responseMs: reviews.responseMs,
+          stateBefore: reviews.stateBefore,
+        })
+        .from(reviews)
+        .where(and(eq(reviews.userId, req.userId), eq(reviews.wordId, id)))
+        .orderBy(desc(reviews.reviewedAt))
+        .limit(100),
+    ]);
     if (!word) return reply.code(404).send({ error: 'not_found' });
-    const [p] = await db
-      .select()
-      .from(progress)
-      .where(and(eq(progress.userId, req.userId), eq(progress.wordId, id)));
-    const history = await db
-      .select({
-        reviewedAt: reviews.reviewedAt,
-        questionType: reviews.questionType,
-        correct: reviews.correct,
-        responseMs: reviews.responseMs,
-        stateBefore: reviews.stateBefore,
-      })
-      .from(reviews)
-      .where(and(eq(reviews.userId, req.userId), eq(reviews.wordId, id)))
-      .orderBy(desc(reviews.reviewedAt))
-      .limit(100);
 
     const timed = history.filter((h) => h.responseMs != null);
     const avgResponseMs = timed.length

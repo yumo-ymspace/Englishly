@@ -44,23 +44,32 @@ export async function studyRoutes(app: FastifyInstance) {
   app.get('/queue', async (req) => {
     const db = getDb();
     const now = new Date();
-    const [user] = await db.select().from(users).where(eq(users.id, req.userId));
-
-    const due = await db
-      .select({ word: words, progress })
-      .from(progress)
-      .innerJoin(words, eq(words.id, progress.wordId))
-      .where(and(eq(progress.userId, req.userId), ne(progress.state, 'new'), lte(progress.dueAt, now)))
-      // Reviews come back in a fresh order every session rather than always
-      // oldest-due-first, which walks the same words in the same sequence.
-      .orderBy(sql`random()`)
-      .limit(300);
-
     const startOfToday = sql`(date_trunc('day', now() at time zone 'Asia/Shanghai') at time zone 'Asia/Shanghai')`;
-    const [{ n: newToday }] = await db
-      .select({ n: sql<number>`count(*)::int` })
-      .from(progress)
-      .where(and(eq(progress.userId, req.userId), sql`${progress.firstSeenAt} >= ${startOfToday}`));
+
+    // These reads are independent, and each one costs a database round trip, so
+    // they run together instead of adding their latencies up one after another.
+    // Only the fresh-word pick depends on the count of today's new words.
+    const [[user], due, [{ n: newToday }], pool] = await Promise.all([
+      db.select().from(users).where(eq(users.id, req.userId)),
+      db
+        .select({ word: words, progress })
+        .from(progress)
+        .innerJoin(words, eq(words.id, progress.wordId))
+        .where(and(eq(progress.userId, req.userId), ne(progress.state, 'new'), lte(progress.dueAt, now)))
+        // Reviews come back in a fresh order every session rather than always
+        // oldest-due-first, which walks the same words in the same sequence.
+        .orderBy(sql`random()`)
+        .limit(300),
+      db
+        .select({ n: sql<number>`count(*)::int` })
+        .from(progress)
+        .where(and(eq(progress.userId, req.userId), sql`${progress.firstSeenAt} >= ${startOfToday}`)),
+      db
+        .select({ id: words.id, headword: words.headword, pos: words.pos, meaningZh: words.meaningZh })
+        .from(words)
+        .orderBy(sql`random()`)
+        .limit(300),
+    ]);
 
     const remaining = Math.max(0, user.dailyNewLimit - newToday);
     const fresh = remaining === 0
@@ -74,12 +83,6 @@ export async function studyRoutes(app: FastifyInstance) {
           // on a given day is random instead of the next ten in list order.
           .orderBy(asc(words.tier), sql`random()`)
           .limit(remaining);
-
-    const pool = await db
-      .select({ id: words.id, headword: words.headword, pos: words.pos, meaningZh: words.meaningZh })
-      .from(words)
-      .orderBy(sql`random()`)
-      .limit(300);
 
     return {
       dueCount: due.length,
@@ -112,9 +115,10 @@ export async function studyRoutes(app: FastifyInstance) {
       const expectedForm = questionType === 'cloze' && word.exampleEn
         ? clozeAnswer(word.exampleEn, [word.headword, ...splitList(word.altForms), ...splitList(word.inflections)])
         : null;
+      const [siblings, accepted] = await Promise.all([getSiblings(word), teacherRules(wordId)]);
       graded = await gradeAnswer(word, body.data.answer, {
-        siblings: await getSiblings(word),
-        accepted: await teacherRules(wordId),
+        siblings,
+        accepted,
         hintUsed,
         expectedForm,
         excludeTarget,

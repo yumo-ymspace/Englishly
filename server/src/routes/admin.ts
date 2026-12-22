@@ -37,38 +37,39 @@ export async function adminRoutes(app: FastifyInstance) {
         ? eq(judgeCalls.verdict, 'unverified')
         : eq(judgeCalls.status, 'pending');
 
-    const calls = await db
-      .select({
-        id: judgeCalls.id,
-        answerText: judgeCalls.answerText,
-        exercise: judgeCalls.exercise,
-        verdict: judgeCalls.verdict,
-        confidence: judgeCalls.confidence,
-        source: judgeCalls.source,
-        status: judgeCalls.status,
-        decided: judgeCalls.decided,
-        createdAt: judgeCalls.createdAt,
-        wordId: words.id,
-        headword: words.headword,
-        pos: words.pos,
-        meaningZh: words.meaningZh,
-        exampleEn: words.exampleEn,
-      })
-      .from(judgeCalls)
-      .innerJoin(words, eq(words.id, judgeCalls.wordId))
-      .where(where)
-      .orderBy(desc(judgeCalls.createdAt))
-      .limit(limit);
-
-    const [counts] = await db
-      .select({
-        pending: sql<number>`count(*) filter (where ${judgeCalls.status} = 'pending')::int`,
-        confirmed: sql<number>`count(*) filter (where ${judgeCalls.status} = 'confirmed')::int`,
-        corrected: sql<number>`count(*) filter (where ${judgeCalls.status} = 'corrected')::int`,
-        unverified: sql<number>`count(*) filter (where ${judgeCalls.verdict} = 'unverified')::int`,
-        total: sql<number>`count(*)::int`,
-      })
-      .from(judgeCalls);
+    const [calls, [counts]] = await Promise.all([
+      db
+        .select({
+          id: judgeCalls.id,
+          answerText: judgeCalls.answerText,
+          exercise: judgeCalls.exercise,
+          verdict: judgeCalls.verdict,
+          confidence: judgeCalls.confidence,
+          source: judgeCalls.source,
+          status: judgeCalls.status,
+          decided: judgeCalls.decided,
+          createdAt: judgeCalls.createdAt,
+          wordId: words.id,
+          headword: words.headword,
+          pos: words.pos,
+          meaningZh: words.meaningZh,
+          exampleEn: words.exampleEn,
+        })
+        .from(judgeCalls)
+        .innerJoin(words, eq(words.id, judgeCalls.wordId))
+        .where(where)
+        .orderBy(desc(judgeCalls.createdAt))
+        .limit(limit),
+      db
+        .select({
+          pending: sql<number>`count(*) filter (where ${judgeCalls.status} = 'pending')::int`,
+          confirmed: sql<number>`count(*) filter (where ${judgeCalls.status} = 'confirmed')::int`,
+          corrected: sql<number>`count(*) filter (where ${judgeCalls.status} = 'corrected')::int`,
+          unverified: sql<number>`count(*) filter (where ${judgeCalls.verdict} = 'unverified')::int`,
+          total: sql<number>`count(*)::int`,
+        })
+        .from(judgeCalls),
+    ]);
 
     return { calls, counts };
   });

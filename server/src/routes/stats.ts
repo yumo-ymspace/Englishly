@@ -28,31 +28,32 @@ export async function statsRoutes(app: FastifyInstance) {
     const uid = req.userId;
     const now = new Date();
 
-    const [{ total }] = await db.select({ total: sql<number>`count(*)::int` }).from(words);
-    const [p] = await db
-      .select({
-        learnt: sql<number>`count(*) filter (where ${progress.learntAt} is not null)::int`,
-        started: sql<number>`count(*)::int`,
-        leeches: sql<number>`count(*) filter (where ${progress.isLeech})::int`,
-        dueNow: sql<number>`count(*) filter (where ${progress.state} <> 'new' and ${progress.dueAt} <= now())::int`,
-        avgAttempts: sql<number | null>`avg(${progress.attemptsToLearn})::float`,
-        learntLast14: sql<number>`count(*) filter (where ${progress.learntAt} > now() - interval '14 days' and ${progress.attemptsToLearn} is not null)::int`,
-      })
-      .from(progress)
-      .where(eq(progress.userId, uid));
-
-    const [r] = await db
-      .select({
-        total: sql<number>`count(*)::int`,
-        correct: sql<number>`count(*) filter (where ${reviews.correct})::int`,
-      })
-      .from(reviews)
-      .where(eq(reviews.userId, uid));
-
-    const dayRows = await db
-      .selectDistinct({ day: reviewDay })
-      .from(reviews)
-      .where(eq(reviews.userId, uid));
+    // Independent aggregates: run together rather than one round trip after another.
+    const [[{ total }], [p], [r], dayRows] = await Promise.all([
+      db.select({ total: sql<number>`count(*)::int` }).from(words),
+      db
+        .select({
+          learnt: sql<number>`count(*) filter (where ${progress.learntAt} is not null)::int`,
+          started: sql<number>`count(*)::int`,
+          leeches: sql<number>`count(*) filter (where ${progress.isLeech})::int`,
+          dueNow: sql<number>`count(*) filter (where ${progress.state} <> 'new' and ${progress.dueAt} <= now())::int`,
+          avgAttempts: sql<number | null>`avg(${progress.attemptsToLearn})::float`,
+          learntLast14: sql<number>`count(*) filter (where ${progress.learntAt} > now() - interval '14 days' and ${progress.attemptsToLearn} is not null)::int`,
+        })
+        .from(progress)
+        .where(eq(progress.userId, uid)),
+      db
+        .select({
+          total: sql<number>`count(*)::int`,
+          correct: sql<number>`count(*) filter (where ${reviews.correct})::int`,
+        })
+        .from(reviews)
+        .where(eq(reviews.userId, uid)),
+      db
+        .selectDistinct({ day: reviewDay })
+        .from(reviews)
+        .where(eq(reviews.userId, uid)),
+    ]);
     const streak = computeStreak(dayRows.map((x) => x.day), dayKey(now));
 
     const remaining = Math.max(0, total - p.learnt);
@@ -79,24 +80,25 @@ export async function statsRoutes(app: FastifyInstance) {
   app.get('/stats/daily', async (req) => {
     const db = getDb();
     const uid = req.userId;
-    const rows = await db
-      .select({
-        day: reviewDay,
-        reviews: sql<number>`count(*)::int`,
-        correct: sql<number>`count(*) filter (where ${reviews.correct})::int`,
-        minutes: sql<number>`coalesce(sum(least(${reviews.responseMs}, 60000)), 0) / 60000.0`,
-      })
-      .from(reviews)
-      .where(and(eq(reviews.userId, uid), sql`${reviews.reviewedAt} > now() - interval '120 days'`))
-      .groupBy(reviewDay)
-      .orderBy(reviewDay);
-
     const learntDay = sql<string>`to_char(${progress.learntAt} at time zone 'Asia/Shanghai', 'YYYY-MM-DD')`;
-    const learntRows = await db
-      .select({ day: learntDay, n: sql<number>`count(*)::int` })
-      .from(progress)
-      .where(and(eq(progress.userId, uid), sql`${progress.attemptsToLearn} is not null`))
-      .groupBy(learntDay);
+    const [rows, learntRows] = await Promise.all([
+      db
+        .select({
+          day: reviewDay,
+          reviews: sql<number>`count(*)::int`,
+          correct: sql<number>`count(*) filter (where ${reviews.correct})::int`,
+          minutes: sql<number>`coalesce(sum(least(${reviews.responseMs}, 60000)), 0) / 60000.0`,
+        })
+        .from(reviews)
+        .where(and(eq(reviews.userId, uid), sql`${reviews.reviewedAt} > now() - interval '120 days'`))
+        .groupBy(reviewDay)
+        .orderBy(reviewDay),
+      db
+        .select({ day: learntDay, n: sql<number>`count(*)::int` })
+        .from(progress)
+        .where(and(eq(progress.userId, uid), sql`${progress.attemptsToLearn} is not null`))
+        .groupBy(learntDay),
+    ]);
     const learntMap = new Map(learntRows.map((x) => [x.day, x.n]));
 
     return {

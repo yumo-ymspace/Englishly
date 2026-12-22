@@ -12,22 +12,27 @@ export default function Home(): ReactElement {
   const [error, setError] = useState('')
 
   useEffect(() => {
-    Promise.all([api<Queue>('/queue'), api<Summary>('/stats/summary'), api<Forecast>('/stats/forecast')])
-      .then(([q, s, f]) => { setQueue(q); setSummary(s); setForecast(f) })
-      .catch(() => setError('加载失败，请确认服务器是否在运行。'))
+    let cancelled = false
+    const fail = (): void => { if (!cancelled) setError('加载失败，请确认服务器是否在运行。') }
+    // Each section paints as its own request lands instead of waiting for the slowest one.
+    api<Queue>('/queue').then((q) => { if (!cancelled) setQueue(q) }).catch(fail)
+    api<Summary>('/stats/summary').then((s) => { if (!cancelled) setSummary(s) }).catch(fail)
+    api<Forecast>('/stats/forecast').then((f) => { if (!cancelled) setForecast(f) }).catch(fail)
+    return () => { cancelled = true }
   }, [])
 
   if (error) return <p className="error">{error}</p>
-  if (!queue || !summary) return <HomeSkeleton />
+  if (!queue && !summary) return <HomeSkeleton />
 
-  const total = queue.dueCount + queue.newCount
-  const noProgress = summary.started === 0
+  const total = queue ? queue.dueCount + queue.newCount : 0
+  const noProgress = summary ? summary.started === 0 : false
   const forecastMax = Math.max(1, ...(forecast?.days ?? []).map((d) => d.due))
 
   return (
     <div>
       <h1>你好，{user?.displayName || user?.username}</h1>
 
+      {queue && (
       <div className="card">
         {total > 0 ? (
           <div className="row spread">
@@ -49,13 +54,16 @@ export default function Home(): ReactElement {
           </p>
         )}
       </div>
+      )}
 
+      {summary && (
       <div className="grid" style={{ marginBottom: '1rem' }}>
         <div className="stat"><div className="value">{summary.learnt}<span className="muted small"> / {summary.totalWords}</span></div><div className="label">已学单词</div></div>
         <div className="stat"><div className="value">{summary.streak}</div><div className="label">连续学习天数</div></div>
         <div className="stat"><div className="value">{summary.retention == null ? '–' : `${Math.round(summary.retention * 100)}%`}</div><div className="label">记忆保持率</div></div>
         <div className="stat"><div className="value">{summary.projectedFinish ? new Date(summary.projectedFinish).toLocaleDateString('zh-CN') : '–'}</div><div className="label">预计完成</div></div>
       </div>
+      )}
 
       {forecast && (
         <div className="card">
