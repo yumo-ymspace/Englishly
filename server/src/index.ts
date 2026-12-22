@@ -66,12 +66,21 @@ export async function buildApp(options: { serveWeb?: boolean } = {}) {
 
 // Listen unconditionally, matching Vercel's Fastify entrypoint pattern: its
 // builder imports this file and bridges listen() to incoming requests, and
-// the runtime does not guarantee the VERCEL env var or a main-module argv —
-// gating listen() on either can leave the function serving nothing at all
-// (requests hang until the 60s invocation cap). Nothing imports this module
-// except direct execution, so starting on import is safe here.
+// the runtime does not guarantee the VERCEL env var or a main-module argv.
+// Nothing imports this module except direct execution, so import = start.
+console.log('[boot] building app');
 const app = await buildApp({ serveWeb: process.argv.includes('--serve-web') });
 export default app;
 const port = Number(process.env.PORT ?? 3001);
-const host = process.env.VERCEL ? '0.0.0.0' : '127.0.0.1';
-await app.listen({ port, host });
+// Bind loopback only for direct local runs; when a loader imports this file
+// (Vercel), bind all interfaces like Vercel's Fastify docs example.
+const isLocalMain = /(^|[\\/])src[\\/]index\.ts$/.test(process.argv[1] ?? '');
+const host = isLocalMain ? '127.0.0.1' : '0.0.0.0';
+// Intentionally not awaited (as in Vercel's Fastify docs): if the runtime
+// intercepts listen() to capture the server, its promise may never resolve,
+// and awaiting it here would suspend module evaluation indefinitely — no
+// request dispatch, no listening log, 60s invocation timeout.
+console.log(`[boot] app built, listening on ${host}:${port}`);
+void app.listen({ port, host }).catch((err) => {
+  console.error('[boot] listen failed', err);
+});
