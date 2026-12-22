@@ -81,73 +81,76 @@ export default function Settings(): ReactElement {
   return (
     <div>
       <h1>设置</h1>
-      <form className="card stack" onSubmit={save} style={{ maxWidth: 420 }}>
-        <div className="field">
-          <label htmlFor="limit">每日新词数</label>
-          <input id="limit" type="number" min={0} max={100} value={limit} onChange={(e) => setLimit(e.target.value)} />
-          <p className="small muted">每天 10 个约需 310 天学完 3,100 个单词；每天 20 个约需 155 天。设为 0 可暂停新词。</p>
-        </div>
-        <div className="field">
-          <label htmlFor="dn">显示名称</label>
-          <input id="dn" type="text" maxLength={40} value={displayName} onChange={(e) => setDisplayName(e.target.value)} />
-        </div>
-        <div className="field">
-          <label htmlFor="pw">新密码（留空则不修改）</label>
-          <input id="pw" type="password" autoComplete="new-password" value={password} onChange={(e) => setPassword(e.target.value)} />
-        </div>
-        {error && <p className="error">{error}</p>}
-        {msg && <p style={{ color: 'var(--good)' }}>{msg}</p>}
-        <div className="row">
-          <button className="primary" type="submit" disabled={busy} aria-busy={busy}>
-            {busy ? <Spinner size={14} label="保存中…" /> : '保存'}
-          </button>
-          <button type="button" onClick={() => void signOut()} disabled={signingOut} aria-busy={signingOut}>
-            {signingOut ? <Spinner size={14} label="退出中…" /> : '退出登录'}
-          </button>
-        </div>
-      </form>
-
-      {canSpeak() && (
-        <div className="card stack" style={{ maxWidth: 420 }}>
-          <h2>发音</h2>
+      <div className="settings-grid">
+        <form className="card stack" onSubmit={save}>
+          <h2>学习与账户</h2>
           <div className="field">
-            <label htmlFor="voice">朗读声音</label>
-            <select
-              id="voice"
-              value={speech.voiceURI ?? ''}
-              onChange={(e) => updateSpeech({ ...speech, voiceURI: e.target.value || null })}
-            >
-              <option value="">自动选择（推荐）</option>
-              {voices.map((voice) => (
-                <option key={voice.voiceURI} value={voice.voiceURI}>
-                  {voice.name} ({voice.lang})
-                </option>
-              ))}
-            </select>
-            <p className="small muted">
-              {voices.length > 0
-                ? `找到 ${voices.length} 个英语声音。带 Natural 或 Neural 的通常最自然。`
-                : '正在读取系统里的语音包…'}
-            </p>
+            <label htmlFor="limit">每日新词数</label>
+            <input id="limit" type="number" min={0} max={100} value={limit} onChange={(e) => setLimit(e.target.value)} />
+            <p className="small muted">每天 10 个约需 310 天学完 3,100 个单词；每天 20 个约需 155 天。设为 0 可暂停新词。</p>
           </div>
           <div className="field">
-            <label htmlFor="rate">语速：{speech.rate.toFixed(2)}×</label>
-            <input
-              id="rate"
-              type="range"
-              min={MIN_RATE}
-              max={MAX_RATE}
-              step={0.05}
-              value={speech.rate}
-              onChange={(e) => updateSpeech({ ...speech, rate: Number(e.target.value) })}
-            />
+            <label htmlFor="dn">显示名称</label>
+            <input id="dn" type="text" maxLength={40} value={displayName} onChange={(e) => setDisplayName(e.target.value)} />
           </div>
+          <div className="field">
+            <label htmlFor="pw">新密码（留空则不修改）</label>
+            <input id="pw" type="password" autoComplete="new-password" value={password} onChange={(e) => setPassword(e.target.value)} />
+          </div>
+          {error && <p className="error">{error}</p>}
+          {msg && <p className="notice small">{msg}</p>}
           <div className="row">
-            <button type="button" onClick={preview} aria-label="试听当前发音">🔊 试听</button>
-            <span className="muted small">当前：{pickVoice(voices, speech.voiceURI)?.name ?? '系统默认'}</span>
+            <button className="primary" type="submit" disabled={busy} aria-busy={busy}>
+              {busy ? <Spinner size={14} label="保存中…" /> : '保存'}
+            </button>
+            <button type="button" onClick={() => void signOut()} disabled={signingOut} aria-busy={signingOut}>
+              {signingOut ? <Spinner size={14} label="退出中…" /> : '退出登录'}
+            </button>
           </div>
-        </div>
-      )}
+        </form>
+
+        {canSpeak() && (
+          <div className="card stack">
+            <h2>发音</h2>
+            <div className="field">
+              <label htmlFor="voice">朗读声音</label>
+              <select
+                id="voice"
+                value={speech.voiceURI ?? ''}
+                onChange={(e) => updateSpeech({ ...speech, voiceURI: e.target.value || null })}
+              >
+                <option value="">自动选择（推荐）</option>
+                {voices.map((voice) => (
+                  <option key={voice.voiceURI} value={voice.voiceURI}>
+                    {voice.name} ({voice.lang})
+                  </option>
+                ))}
+              </select>
+              <p className="small muted">
+                {voices.length > 0
+                  ? `找到 ${voices.length} 个英语声音。带 Natural 或 Neural 的通常最自然。`
+                  : '正在读取系统里的语音包…'}
+              </p>
+            </div>
+            <div className="field">
+              <label htmlFor="rate">语速：{speech.rate.toFixed(2)}×</label>
+              <input
+                id="rate"
+                type="range"
+                min={MIN_RATE}
+                max={MAX_RATE}
+                step={0.05}
+                value={speech.rate}
+                onChange={(e) => updateSpeech({ ...speech, rate: Number(e.target.value) })}
+              />
+            </div>
+            <div className="row">
+              <button type="button" onClick={preview} aria-label="试听当前发音">🔊 试听</button>
+              <span className="muted small">当前：{pickVoice(voices, speech.voiceURI)?.name ?? '系统默认'}</span>
+            </div>
+          </div>
+        )}
+      </div>
     </div>
   )
 }

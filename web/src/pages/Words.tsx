@@ -69,7 +69,13 @@ export default function Words(): ReactElement {
   return (
     <div>
       <h1>单词</h1>
-      <input type="search" placeholder="搜索英文或中文" value={q} onChange={(e) => setQ(e.target.value)} />
+      <div className="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
+        <input type="search" placeholder="搜索英文或中文" aria-label="搜索英文或中文" value={q} onChange={(e) => setQ(e.target.value)} />
+      </div>
       <div className="tabs">
         {FILTERS.map((f) => (
           <button key={f.id} className={`tab ${filter === f.id ? 'on' : ''}`} onClick={() => changeFilter(f.id)}>{f.label}</button>
@@ -87,15 +93,19 @@ export default function Words(): ReactElement {
                 {data.words.length === 0 && (
                   <tr><td colSpan={5} className="muted">没有符合筛选条件的单词。</td></tr>
                 )}
-                {data.words.map((w) => (
-                  <tr key={w.id}>
-                    <td><Link to={`/words/${w.id}`}>{w.headword}</Link>{w.isLeech && <span className="badge warn">易错</span>}</td>
-                    <td className="meaning">{w.meaningZh.split('\n')[0]}</td>
-                    <td className="muted small">{tierLabel(w.tier)}</td>
-                    <td>{w.learntAt && w.state === 'review' ? '已掌握' : stateLabel(w.state)}</td>
-                    <td className="muted small">{w.dueAt && w.state !== 'new' ? new Date(w.dueAt).toLocaleDateString('zh-CN') : '–'}</td>
-                  </tr>
-                ))}
+                {data.words.map((w) => {
+                  const mastered = Boolean(w.learntAt && w.state === 'review')
+                  const state = mastered ? 'learnt' : w.state
+                  return (
+                    <tr key={w.id}>
+                      <td><Link to={`/words/${w.id}`}>{w.headword}</Link>{w.isLeech && <span className="badge warn">易错</span>}</td>
+                      <td className="meaning">{w.meaningZh.split('\n')[0]}</td>
+                      <td className="muted small">{tierLabel(w.tier)}</td>
+                      <td><span className={`state-pill ${state}`}>{mastered ? '已掌握' : stateLabel(w.state)}</span></td>
+                      <td className="muted small">{w.dueAt && w.state !== 'new' ? new Date(w.dueAt).toLocaleDateString('zh-CN') : '–'}</td>
+                    </tr>
+                  )
+                })}
               </tbody>
             </table>
             <div className="row spread" style={{ marginTop: '0.75rem' }}>

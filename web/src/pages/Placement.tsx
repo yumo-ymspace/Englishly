@@ -46,7 +46,7 @@ export default function Placement(): ReactElement {
   return (
     <div>
       <h1>水平测试</h1>
-      <p className="muted">
+      <p className="page-lead">
         勾选你已经熟练掌握的单词。它们会被标记为已掌握，并在几周后重新出现供复习。
         不确定的单词请不要勾选或直接跳过，它们会按正常流程学习。
       </p>

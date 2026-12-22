@@ -36,9 +36,12 @@ export default function Login(): ReactElement {
 
   return (
     <div className="login">
-      <h1><span className="brand-mark" aria-hidden="true">E</span>Englishly</h1>
-      <p className="muted">每天一小节，轻松掌握高中英语词汇。</p>
-      <form className="card" onSubmit={submit}>
+      <div className="login-hero">
+        <span className="brand-mark login-logo" aria-hidden="true">E</span>
+        <h1>Englishly</h1>
+        <p className="login-lead">每天一小节，轻松掌握高中英语词汇。</p>
+      </div>
+      <form className="card login-card" onSubmit={submit}>
         <div className="field">
           <label htmlFor="u">用户名</label>
           <input id="u" type="text" autoComplete="username" value={username} onChange={(e) => setUsername(e.target.value)} required />
@@ -67,6 +70,7 @@ export default function Login(): ReactElement {
         </p>
         {mode === 'register' && <p className="small muted">系统不支持邮箱找回密码。如果忘记密码，请联系管理员重置。</p>}
       </form>
+      <p className="login-foot">FSRS 记忆曲线 · 高中课标词汇</p>
     </div>
   )
 }

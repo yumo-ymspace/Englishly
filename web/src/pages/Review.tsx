@@ -108,7 +108,7 @@ export default function Review(): ReactElement {
   return (
     <div>
       <h1>审核判定</h1>
-      <p className="muted small" style={{ marginBottom: '0.75rem' }}>
+      <p className="page-lead small">
         规则判不了的答案会交给模型。你在这里的每一次确认或改判都会变成一条规则，同一个答案以后不再询问模型。
       </p>
 
@@ -136,10 +136,10 @@ export default function Review(): ReactElement {
       </div>
 
       {error && <p className="error">{error}</p>}
-      {notice && <p className="small" style={{ color: 'var(--good)' }}>{notice}</p>}
+      {notice && <p className="notice small">{notice}</p>}
 
       {calls.length === 0 && !error && (
-        <div className="card" style={{ textAlign: 'center' }}>
+        <div className="card empty-card">
           <p className="muted">
             {filter === 'pending' ? '没有待处理的判定。' : '这里还没有记录。'}
           </p>

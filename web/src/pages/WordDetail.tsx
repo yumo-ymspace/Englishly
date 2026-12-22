@@ -27,14 +27,19 @@ function WordDetailView({ id }: { id: string | undefined }): ReactElement {
 
   return (
     <div>
-      <p><Link to="/words">← 单词</Link></p>
-      <div className="card">
-        <h1>
+      <p className="back-link"><Link to="/words">← 单词</Link></p>
+      <div className="card word-hero">
+        <h1 className="word-title">
           {word.headword} {canSpeak() && <button className="link speak-btn" onClick={() => speak(word.headword)} aria-label="朗读">🔊</button>}
         </h1>
-        <p className="muted">{word.ipa} {word.pos ? `· ${word.pos}.` : ''} · {tierLabel(word.tier)}</p>
-        <p className="meaning">{word.meaningZh}</p>
-        {word.exampleEn && <p>{word.exampleEn}<br /><span className="muted">{word.exampleZh}</span></p>}
+        <p className="muted word-meta">{word.ipa} {word.pos ? `· ${word.pos}.` : ''} · {tierLabel(word.tier)}</p>
+        <p className="meaning word-meaning">{word.meaningZh}</p>
+        {word.exampleEn && (
+          <div className="word-example">
+            <p>{word.exampleEn}</p>
+            <p className="muted">{word.exampleZh}</p>
+          </div>
+        )}
       </div>
 
       <div className="grid grid-6" style={{ marginBottom: '1rem' }}>

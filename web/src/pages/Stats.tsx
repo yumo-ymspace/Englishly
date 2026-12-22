@@ -19,14 +19,23 @@ function dayList(n: number): string[] {
 }
 
 const TOOLTIP_STYLE: CSSProperties = {
-  borderRadius: 3,
-  border: '1px solid #e7e9ef',
-  boxShadow: '0 4px 16px rgba(16, 24, 40, 0.08)',
+  borderRadius: 12,
+  border: '1px solid #e7e2f5',
+  background: 'rgba(255, 255, 255, 0.96)',
+  boxShadow: '0 10px 28px rgba(53, 38, 112, 0.12)',
   fontSize: 12,
-  padding: '6px 10px',
+  padding: '8px 12px',
 }
-const TOOLTIP_LABEL: CSSProperties = { color: '#667085', marginBottom: 2 }
-const TOOLTIP_ITEM: CSSProperties = { color: '#101828' }
+const TOOLTIP_LABEL: CSSProperties = { color: '#716c8f', marginBottom: 2, fontWeight: 500 }
+const TOOLTIP_ITEM: CSSProperties = { color: '#242046' }
+
+const CHART = {
+  grid: '#ebe6f7',
+  axis: '#7b7598',
+  violet: '#6553e1',
+  amber: '#c98732',
+} as const
+const AXIS_TICK = { fill: CHART.axis, fontSize: 11 } as const
 
 export default function Stats(): ReactElement {
   const [summary, setSummary] = useState<Summary | null>(null)
@@ -72,7 +81,10 @@ export default function Stats(): ReactElement {
 
   return (
     <div>
-      <h1>统计</h1>
+      <div className="page-title">
+        <h1>统计</h1>
+        <p className="page-lead">看看你的学习节奏、记忆保持率和接下来几天的复习安排。</p>
+      </div>
       <div className="grid grid-6" style={{ marginBottom: '1rem' }}>
         <div className="stat"><div className="value">{summary.learnt}<span className="muted small"> / {summary.totalWords}</span></div><div className="label">已学单词</div></div>
         <div className="stat"><div className="value">{summary.avgAttemptsToLearn == null ? '–' : summary.avgAttemptsToLearn.toFixed(1)}</div><div className="label">平均学会尝试次数</div></div>
@@ -101,13 +113,23 @@ export default function Stats(): ReactElement {
         <h2>每日复习与新学单词（30 天）</h2>
         <div style={{ height: 220 }}>
           <ResponsiveContainer>
-            <BarChart data={last30}>
-              <CartesianGrid strokeDasharray="3 3" vertical={false} />
-              <XAxis dataKey="day" fontSize={11} interval={4} />
-              <YAxis fontSize={11} allowDecimals={false} />
-              <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={TOOLTIP_LABEL} itemStyle={TOOLTIP_ITEM} />
-              <Bar dataKey="reviews" fill="#7ea3f7" name="复习" radius={[3, 3, 0, 0]} />
-              <Bar dataKey="newLearnt" fill="#12a150" name="新学" radius={[3, 3, 0, 0]} />
+            <BarChart data={last30} margin={{ top: 6, right: 4, left: -16, bottom: 0 }}>
+              <defs>
+                <linearGradient id="reviewsGradient" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stopColor="#8a7af3" />
+                  <stop offset="100%" stopColor="#d3caff" />
+                </linearGradient>
+                <linearGradient id="newGradient" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stopColor="#44b795" />
+                  <stop offset="100%" stopColor="#b9efdf" />
+                </linearGradient>
+              </defs>
+              <CartesianGrid stroke={CHART.grid} strokeDasharray="3 3" vertical={false} />
+              <XAxis dataKey="day" tick={AXIS_TICK} tickLine={false} axisLine={false} interval={4} />
+              <YAxis tick={AXIS_TICK} tickLine={false} axisLine={false} allowDecimals={false} />
+              <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={TOOLTIP_LABEL} itemStyle={TOOLTIP_ITEM} cursor={{ fill: 'rgba(101, 83, 225, 0.05)' }} />
+              <Bar dataKey="reviews" fill="url(#reviewsGradient)" name="复习" radius={[6, 6, 0, 0]} animationDuration={600} />
+              <Bar dataKey="newLearnt" fill="url(#newGradient)" name="新学" radius={[6, 6, 0, 0]} animationDuration={600} />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -117,14 +139,14 @@ export default function Stats(): ReactElement {
         <h2>正确率与学习时长（30 天）</h2>
         <div style={{ height: 200 }}>
           <ResponsiveContainer>
-            <LineChart data={last30}>
-              <CartesianGrid strokeDasharray="3 3" vertical={false} />
-              <XAxis dataKey="day" fontSize={11} interval={4} />
-              <YAxis yAxisId="a" fontSize={11} domain={[0, 100]} unit="%" />
-              <YAxis yAxisId="m" fontSize={11} orientation="right" unit="分" />
-              <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={TOOLTIP_LABEL} itemStyle={TOOLTIP_ITEM} />
-              <Line yAxisId="a" dataKey="accuracy" stroke="#2f6fed" name="正确率" connectNulls dot={false} />
-              <Line yAxisId="m" dataKey="minutes" stroke="#b45309" name="分钟" dot={false} />
+            <LineChart data={last30} margin={{ top: 6, right: 4, left: -16, bottom: 0 }}>
+              <CartesianGrid stroke={CHART.grid} strokeDasharray="3 3" vertical={false} />
+              <XAxis dataKey="day" tick={AXIS_TICK} tickLine={false} axisLine={false} interval={4} />
+              <YAxis yAxisId="a" tick={AXIS_TICK} tickLine={false} axisLine={false} domain={[0, 100]} unit="%" />
+              <YAxis yAxisId="m" orientation="right" tick={AXIS_TICK} tickLine={false} axisLine={false} unit="分" />
+              <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={TOOLTIP_LABEL} itemStyle={TOOLTIP_ITEM} cursor={{ stroke: '#d9d1f0', strokeWidth: 1 }} />
+              <Line yAxisId="a" dataKey="accuracy" stroke={CHART.violet} strokeWidth={2.5} name="正确率" connectNulls dot={false} animationDuration={600} />
+              <Line yAxisId="m" dataKey="minutes" stroke={CHART.amber} strokeWidth={2.5} name="分钟" dot={false} animationDuration={600} />
             </LineChart>
           </ResponsiveContainer>
         </div>
@@ -134,11 +156,18 @@ export default function Stats(): ReactElement {
         <h2>未来 7 天待复习</h2>
         <div style={{ height: 180 }}>
           <ResponsiveContainer>
-            <BarChart data={forecast.map((f) => ({ day: f.day.slice(5), due: f.due }))}>
-              <XAxis dataKey="day" fontSize={11} />
-              <YAxis fontSize={11} allowDecimals={false} />
-              <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={TOOLTIP_LABEL} itemStyle={TOOLTIP_ITEM} />
-              <Bar dataKey="due" fill="#2f6fed" name="待复习" radius={[3, 3, 0, 0]} />
+            <BarChart data={forecast.map((f) => ({ day: f.day.slice(5), due: f.due }))} margin={{ top: 6, right: 4, left: -16, bottom: 0 }}>
+              <defs>
+                <linearGradient id="dueGradient" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stopColor="#7e8ff5" />
+                  <stop offset="100%" stopColor="#d3caff" />
+                </linearGradient>
+              </defs>
+              <CartesianGrid stroke={CHART.grid} strokeDasharray="3 3" vertical={false} />
+              <XAxis dataKey="day" tick={AXIS_TICK} tickLine={false} axisLine={false} />
+              <YAxis tick={AXIS_TICK} tickLine={false} axisLine={false} allowDecimals={false} />
+              <Tooltip contentStyle={TOOLTIP_STYLE} labelStyle={TOOLTIP_LABEL} itemStyle={TOOLTIP_ITEM} cursor={{ fill: 'rgba(101, 83, 225, 0.05)' }} />
+              <Bar dataKey="due" fill="url(#dueGradient)" name="待复习" radius={[6, 6, 0, 0]} animationDuration={600} />
             </BarChart>
           </ResponsiveContainer>
         </div>

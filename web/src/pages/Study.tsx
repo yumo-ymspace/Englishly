@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactElement } from 'react'
 import { Link } from 'react-router-dom'
 import {
-  api, type PoolWord, type QuestionType, type Queue, type QueueWord, type ReviewRelation, type ReviewResult,
+  api, questionTypeLabel, type PoolWord, type QuestionType, type Queue, type QueueWord, type ReviewRelation, type ReviewResult,
 } from '../api'
 import { Spinner, StudySkeleton } from '../components/Loading'
 import { canSpeak, speak } from '../lib/speech'
@@ -261,8 +261,8 @@ export default function Study(): ReactElement {
 
   if (error && !items) {
     return (
-      <div className="card" style={{ textAlign: 'center' }}>
-        <p className="error">{error}</p>
+      <div className="card empty-card">
+        <p className="error" style={{ marginBottom: '1rem' }}>{error}</p>
         <button className="primary" onClick={reload}>重试</button>
       </div>
     )
@@ -270,19 +270,26 @@ export default function Study(): ReactElement {
   if (!items) return <StudySkeleton />
 
   if (!current || !question) {
+    const finished = total > 0
     const accuracy = attempts.right + attempts.wrong ? Math.round((attempts.right / (attempts.right + attempts.wrong)) * 100) : null
     return (
-      <div className="card" style={{ textAlign: 'center' }}>
-        <h1>{total === 0 ? '现在没有需要学习的单词' : '本轮学习完成'}</h1>
-        {total > 0 && (
-          <p className="muted">
+      <div className={`card ${finished ? 'completion-card' : 'empty-card'}`}>
+        {finished && (
+          <div className="confetti" aria-hidden="true">
+            {Array.from({ length: 12 }, (_, i) => <i key={i} />)}
+          </div>
+        )}
+        <div className={finished ? 'completion-badge' : 'empty-icon'} aria-hidden="true">✓</div>
+        <h1>{finished ? '本轮学习完成' : '现在没有需要学习的单词'}</h1>
+        {finished && (
+          <p className="completion-summary">
             共 {total} 个单词 · 答对 {attempts.right} 个，答错 {attempts.wrong} 个{accuracy != null ? ` · 正确率 ${accuracy}%` : ''}
           </p>
         )}
-        {learntNow.length > 0 && <p>新掌握：<strong>{learntNow.join('、')}</strong></p>}
+        {learntNow.length > 0 && <p className="completion-learnt">新掌握：<strong>{learntNow.join('、')}</strong></p>}
         {error && <p className="error">{error}</p>}
-        <div className="row" style={{ justifyContent: 'center', marginTop: '1rem' }}>
-          {total > 0 && <button className="primary" onClick={reload}>再来一轮</button>}
+        <div className="row">
+          {finished && <button className="primary" onClick={reload}>再来一轮</button>}
           <Link className="btn" to="/">首页</Link>
         </div>
       </div>
@@ -306,7 +313,8 @@ export default function Study(): ReactElement {
       </div>
       <div className="progress"><div style={{ transform: `scaleX(${total ? doneCount / total : 0})` }} /></div>
 
-      <div className="card question">
+      <div className="card question" key={current.key}>
+        <div className={`q-chip type-${question.type}`}>{questionTypeLabel(question.type)}</div>
         {question.type === 'mcq' && (
           <>
             <div className="prompt">{w.headword}</div>
@@ -327,7 +335,7 @@ export default function Study(): ReactElement {
         )}
         {question.type === 'typing' && (
           <>
-            <div className="prompt" style={{ fontSize: '1.5rem' }}>{meaning}</div>
+            <div className="prompt prompt-medium">{meaning}</div>
             <div className="sub">{w.pos ? `${w.pos}. ` : ''}输入英文单词</div>
           </>
         )}
@@ -339,7 +347,7 @@ export default function Study(): ReactElement {
         )}
         {question.type === 'synonym' && (
           <>
-            <div className="prompt" style={{ fontSize: '1.5rem' }}>{meaning}</div>
+            <div className="prompt prompt-medium">{meaning}</div>
             <div className="sub">
               用另一个英文单词或短语表达这个意思，<strong>不要用 {w.headword}</strong>。
             </div>

@@ -7,11 +7,12 @@ interface SkeletonProps {
   height?: Size
   radius?: Size
   className?: string
+  style?: CSSProperties
 }
 
-export function Skeleton({ width = '100%', height = '1rem', radius = 3, className = '' }: SkeletonProps): ReactElement {
-  const style: CSSProperties = { width, height, borderRadius: radius }
-  return <span className={`skeleton ${className}`.trim()} style={style} aria-hidden="true" />
+export function Skeleton({ width = '100%', height = '1rem', radius = '10px', className = '', style }: SkeletonProps): ReactElement {
+  const styles: CSSProperties = { width, height, borderRadius: radius, ...style }
+  return <span className={`skeleton ${className}`.trim()} style={styles} aria-hidden="true" />
 }
 
 interface SkeletonTextProps {
@@ -55,8 +56,12 @@ export function LoadingBar({ label = '加载中' }: { label?: string }): ReactEl
 export function BootScreen(): ReactElement {
   return (
     <div className="boot-screen" role="status" aria-live="polite">
-      <span className="brand boot-brand"><span className="brand-mark" aria-hidden="true">E</span>Englishly</span>
-      <Spinner size={22} />
+      <div className="boot-logo" aria-hidden="true">
+        <span className="boot-orbit" />
+        <span className="brand-mark boot-brand-mark">E</span>
+      </div>
+      <span className="boot-word">Englishly</span>
+      <span className="boot-dots" aria-hidden="true"><i /><i /><i /></span>
       <span className="muted small">正在加载登录状态…</span>
     </div>
   )
@@ -65,29 +70,37 @@ export function BootScreen(): ReactElement {
 export function HomeSkeleton(): ReactElement {
   return (
     <div role="status" aria-live="polite" aria-label="正在加载首页">
-      <Skeleton width={230} height="1.7rem" className="skeleton-gap" />
-      <div className="card">
-        <div className="row spread">
+      <div className="skeleton-stack skeleton-gap" style={{ gap: '0.45rem' }}>
+        <Skeleton width={200} height="1.9rem" />
+        <Skeleton width={150} height="0.85rem" />
+      </div>
+      <div className="card hero-card">
+        <div className="hero-layout">
           <div className="skeleton-stack">
-            <Skeleton width={250} height="1.2rem" />
-            <Skeleton width={185} height="0.85rem" />
+            <Skeleton width={84} height="0.75rem" />
+            <Skeleton width={170} height="3rem" />
+            <div className="row" style={{ gap: '0.45rem' }}>
+              <Skeleton width={104} height={30} radius={999} />
+              <Skeleton width={82} height={30} radius={999} />
+            </div>
+            <Skeleton width={176} height="0.85rem" />
           </div>
-          <Skeleton width={96} height={46} />
+          <Skeleton width={128} height={46} radius={999} />
         </div>
       </div>
       <div className="grid skeleton-gap">
         {[0, 1, 2, 3].map((i) => (
           <div className="stat" key={i}>
-            <Skeleton width="45%" height="1.6rem" className="skeleton-gap-sm" />
+            <Skeleton width="48%" height="1.6rem" className="skeleton-gap-sm" />
             <Skeleton width="70%" height="0.85rem" />
           </div>
         ))}
       </div>
       <div className="card">
-        <Skeleton width={120} height="1.2rem" className="skeleton-gap-sm" />
-        <div className="row" style={{ gap: '1.25rem', marginTop: '0.75rem' }}>
-          {[0, 1, 2, 3, 4, 5, 6].map((i) => (
-            <Skeleton key={i} width={32} height={44} />
+        <Skeleton width={110} height="1.2rem" className="skeleton-gap-sm" />
+        <div className="forecast" style={{ marginTop: '0.85rem' }}>
+          {[62, 88, 46, 100, 74, 82, 54].map((h, i) => (
+            <Skeleton key={i} height={h} radius={12} />
           ))}
         </div>
       </div>
@@ -140,7 +153,7 @@ export function StatsSkeleton(): ReactElement {
       {[0, 1, 2].map((i) => (
         <div className="card" key={i}>
           <Skeleton width={210} height="1.2rem" className="skeleton-gap-sm" />
-          <Skeleton height={i === 0 ? 120 : 180} />
+          <Skeleton height={i === 0 ? 120 : 180} radius={14} />
         </div>
       ))}
     </div>
@@ -154,15 +167,16 @@ export function StudySkeleton(): ReactElement {
         <Skeleton width={64} height="0.85rem" />
         <Skeleton width={80} height="0.85rem" />
       </div>
-      <Skeleton height={8} />
+      <Skeleton height={8} radius={999} />
       <div className="card question" style={{ marginTop: '1rem' }}>
         <div className="skeleton-center">
-          <Skeleton width={200} height="2.2rem" className="skeleton-gap-sm" />
+          <Skeleton width={64} height={22} radius={999} />
+          <Skeleton width={200} height="2.4rem" />
           <Skeleton width={140} height="0.9rem" />
         </div>
         <div className="options">
           {[0, 1, 2, 3].map((i) => (
-            <Skeleton key={i} height={48} />
+            <Skeleton key={i} height={50} radius={14} />
           ))}
         </div>
       </div>
@@ -174,8 +188,8 @@ export function WordDetailSkeleton(): ReactElement {
   return (
     <div role="status" aria-live="polite" aria-label="正在加载单词详情">
       <Skeleton width={70} height="0.9rem" className="skeleton-gap" />
-      <div className="card">
-        <Skeleton width={180} height="1.8rem" className="skeleton-gap-sm" />
+      <div className="card word-hero">
+        <Skeleton width={180} height="2rem" className="skeleton-gap-sm" />
         <Skeleton width={220} height="0.9rem" className="skeleton-gap-sm" />
         <SkeletonText lines={3} />
       </div>
@@ -200,9 +214,9 @@ export function ReviewSkeleton(): ReactElement {
     <div role="status" aria-live="polite" aria-label="正在加载审核队列">
       <Skeleton width={120} height="1.7rem" className="skeleton-gap" />
       <Skeleton width={320} height="0.9rem" className="skeleton-gap" />
-      <div className="row skeleton-gap" style={{ gap: '1.25rem' }}>
+      <div className="row skeleton-gap" style={{ gap: '0.6rem' }}>
         {[0, 1, 2, 3].map((i) => (
-          <Skeleton key={i} width={90} height="0.9rem" />
+          <Skeleton key={i} width={96} height={32} radius={999} />
         ))}
       </div>
       {[0, 1, 2].map((i) => (
@@ -215,7 +229,7 @@ export function ReviewSkeleton(): ReactElement {
           <Skeleton width="60%" height="0.85rem" className="skeleton-gap-sm" />
           <div className="row" style={{ gap: 6 }}>
             {[0, 1, 2, 3].map((j) => (
-              <Skeleton key={j} width={84} height={30} />
+              <Skeleton key={j} width={84} height={32} radius={10} />
             ))}
           </div>
         </div>
@@ -232,7 +246,7 @@ export function PlacementSkeleton(): ReactElement {
       <div className="placement-list">
         {Array.from({ length: 12 }, (_, i) => (
           <div className="placement-skeleton" key={i}>
-            <Skeleton width={16} height={16} />
+            <Skeleton width={16} height={16} radius={4} />
             <div className="skeleton-stack">
               <Skeleton width="55%" height="0.95rem" />
               <Skeleton width="80%" height="0.8rem" />
@@ -240,7 +254,7 @@ export function PlacementSkeleton(): ReactElement {
           </div>
         ))}
       </div>
-      <Skeleton width={150} height={44} className="skeleton-gap" />
+      <Skeleton width={160} height={46} radius={14} className="skeleton-gap" style={{ marginTop: '1rem' }} />
     </div>
   )
 }

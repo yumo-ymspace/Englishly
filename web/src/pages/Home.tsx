@@ -30,27 +30,36 @@ export default function Home(): ReactElement {
 
   return (
     <div>
-      <h1>你好，{user?.displayName || user?.username}</h1>
+      <div className="page-title">
+        <h1>你好，{user?.displayName || user?.username}</h1>
+        <p className="page-lead">今天也来积累一点英语吧。</p>
+      </div>
 
       {queue && (
-      <div className="card">
+      <div className={`card hero-card${total > 0 ? '' : ' hero-card-done'}`}>
         {total > 0 ? (
-          <div className="row spread">
-            <div>
-              <h2>待复习 {queue.dueCount} 个 · 新词 {queue.newCount} 个</h2>
+          <div className="hero-layout">
+            <div className="hero-copy">
+              <span className="eyebrow">今日学习</span>
+              <div className="hero-number">{total}<span className="hero-unit">个单词</span></div>
+              <div className="hero-meta">
+                <span className="meta-pill"><i className="dot dot-due" aria-hidden="true" />待复习 <b>{queue.dueCount}</b></span>
+                <span className="meta-pill"><i className="dot dot-new" aria-hidden="true" />新词 <b>{queue.newCount}</b></span>
+              </div>
               <p className="muted small">今日新词：已开始 {queue.newToday} / {queue.newLimit} 个。</p>
             </div>
-            <Link className="btn primary big" to="/study">开始学习</Link>
+            <Link className="btn primary big hero-cta" to="/study">开始学习</Link>
           </div>
         ) : (
-          <div>
+          <div className="hero-done">
+            <span className="eyebrow">今日完成</span>
             <h2>暂时学完了</h2>
             <p className="muted">目前没有待复习的单词。可以稍后再来，或到设置里调高每日新词数量。</p>
           </div>
         )}
         {noProgress && (
-          <p className="small" style={{ marginTop: '0.75rem' }}>
-已经认识很多基础单词？<Link to="/placement">做一次水平测试</Link>，把它们标记为已掌握。
+          <p className="small hero-note">
+            已经认识很多基础单词？<Link to="/placement">做一次水平测试</Link>，把它们标记为已掌握。
           </p>
         )}
       </div>
@@ -66,8 +75,11 @@ export default function Home(): ReactElement {
       )}
 
       {forecast && (
-        <div className="card">
-          <h2>未来 7 天</h2>
+        <div className="card forecast-card">
+          <div className="card-head">
+            <h2>未来 7 天</h2>
+            <span className="muted small">待复习数量</span>
+          </div>
           <div className="forecast">
             {forecast.days.map((d) => (
               <div className="forecast-day" key={d.day}>

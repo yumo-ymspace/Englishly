@@ -22,12 +22,16 @@ function Shell(): ReactElement {
   return (
     <div className="app">
       <nav className="nav">
-        <span className="brand"><span className="brand-mark" aria-hidden="true">E</span>Englishly</span>
-        <NavLink to="/" end>首页</NavLink>
-        <NavLink to="/words">单词</NavLink>
-        <NavLink to="/stats">统计</NavLink>
-        {user.isTeacher && <NavLink to="/review">审核</NavLink>}
-        <NavLink to="/settings">设置</NavLink>
+        <div className="nav-inner">
+          <span className="brand"><span className="brand-mark" aria-hidden="true">E</span>Englishly</span>
+          <div className="nav-links">
+            <NavLink to="/" end>首页</NavLink>
+            <NavLink to="/words">单词</NavLink>
+            <NavLink to="/stats">统计</NavLink>
+            {user.isTeacher && <NavLink to="/review">审核</NavLink>}
+            <NavLink to="/settings">设置</NavLink>
+          </div>
+        </div>
       </nav>
       <main className="main">
         <Routes>
