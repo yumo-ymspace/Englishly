@@ -70,7 +70,15 @@ export async function buildApp(options: { serveWeb?: boolean } = {}) {
 // Nothing imports this module except direct execution, so import = start.
 console.log('[boot] building app');
 const app = await buildApp({ serveWeb: process.argv.includes('--serve-web') });
-export default app;
+// Handler-model loaders unwrap the default export and call it directly with
+// (req, res); listen-capture loaders use the listen() call below. Support both.
+export default async function handler(
+  req: import('node:http').IncomingMessage,
+  res: import('node:http').ServerResponse,
+) {
+  await app.ready();
+  app.routing(req, res);
+}
 const port = Number(process.env.PORT ?? 3001);
 // Bind loopback only for direct local runs; when a loader imports this file
 // (Vercel), bind all interfaces like Vercel's Fastify docs example.
