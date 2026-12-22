@@ -1,8 +1,9 @@
-import type { ReactElement } from 'react'
+import { useEffect, type ReactElement } from 'react'
 import { BrowserRouter, NavLink, Navigate, Route, Routes } from 'react-router-dom'
 import { AuthProvider } from './auth'
 import { useAuth } from './auth-context'
 import { BootScreen } from './components/Loading'
+import { installSpeechUnlock } from './lib/speech'
 import Home from './pages/Home'
 import Login from './pages/Login'
 import Placement from './pages/Placement'
@@ -46,6 +47,10 @@ function Shell(): ReactElement {
 }
 
 export default function App(): ReactElement {
+  // Mobile speech engines only start talking after a first tap or key press;
+  // unlock once here so every speak button and autoplay behaves like desktop.
+  useEffect(() => installSpeechUnlock(), [])
+
   return (
     <BrowserRouter>
       <AuthProvider>

@@ -30,7 +30,7 @@ function WordDetailView({ id }: { id: string | undefined }): ReactElement {
       <p><Link to="/words">← 单词</Link></p>
       <div className="card">
         <h1>
-          {word.headword} {canSpeak() && <button className="link" onClick={() => speak(word.headword)} aria-label="朗读">🔊</button>}
+          {word.headword} {canSpeak() && <button className="link speak-btn" onClick={() => speak(word.headword)} aria-label="朗读">🔊</button>}
         </h1>
         <p className="muted">{word.ipa} {word.pos ? `· ${word.pos}.` : ''} · {tierLabel(word.tier)}</p>
         <p className="meaning">{word.meaningZh}</p>

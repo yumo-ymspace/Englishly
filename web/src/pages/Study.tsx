@@ -322,7 +322,7 @@ export default function Study(): ReactElement {
         {question.type === 'listen' && (
           <>
             <div className="prompt">🔊 听发音</div>
-            <button onClick={() => speak(w.headword)}>再听一次</button>
+            <button className="audio-hint" onClick={() => speak(w.headword)}>再听一次</button>
           </>
         )}
         {question.type === 'typing' && (
@@ -402,7 +402,7 @@ export default function Study(): ReactElement {
               <span className="headword">{w.headword}</span>
               {w.ipa && <span className="muted"> {w.ipa}</span>}
               {canSpeak() && (
-                <button className="link" style={{ marginLeft: '0.5rem' }} onClick={() => speak(w.headword)} aria-label={`朗读 ${w.headword}`}>🔊</button>
+                <button className="link speak-btn" style={{ marginLeft: '0.5rem' }} onClick={() => speak(w.headword)} aria-label={`朗读 ${w.headword}`}>🔊</button>
               )}
               {w.isLeech && <span className="badge warn">易错词</span>}
               {outcome.learnt && <span className="badge">已掌握！</span>}

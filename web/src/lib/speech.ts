@@ -18,6 +18,7 @@ export const MAX_RATE = 1.3
 const PREFERRED = [
   /natural/i, /neural/i, /premium/i, /enhanced/i, /siri/i, /google/i,
   /aria/i, /sonia/i, /libby/i, /samantha/i, /daniel/i, /kate/i,
+  /karen/i, /moira/i, /tessa/i, /veena/i, /fiona/i,
 ]
 const DISLIKED = [/desktop/i, /compact/i, /espeak/i]
 
@@ -51,22 +52,28 @@ export function sayAs(text: string): string {
     .join('')
 }
 
+// Some mobile engines report "en_US" where desktop ones report "en-US".
+function normalizeLang(lang: string): string {
+  return lang.toLowerCase().replace('_', '-')
+}
+
 function scoreVoice(voice: VoiceLike, saved: string | null): number {
   const name = voice.name
+  const lang = normalizeLang(voice.lang)
   let score = 0
   if (saved && voice.voiceURI === saved) score += 1000
   for (const pattern of PREFERRED) if (pattern.test(name)) score += 40
   for (const pattern of DISLIKED) if (pattern.test(name)) score -= 80
-  if (voice.lang === 'en-GB') score += 12
-  else if (voice.lang === 'en-US') score += 8
-  if (voice.lang.toLowerCase().startsWith('en')) score += 20
+  if (lang === 'en-gb') score += 12
+  else if (lang === 'en-us') score += 8
+  if (lang.startsWith('en')) score += 20
   return score
 }
 
 /** English voices, best first. Non-English voices are dropped. */
 export function rankVoices<T extends VoiceLike>(voices: T[], saved: string | null = null): T[] {
   return voices
-    .filter((voice) => voice.lang.toLowerCase().startsWith('en'))
+    .filter((voice) => normalizeLang(voice.lang).startsWith('en'))
     .map((voice) => ({ voice, score: scoreVoice(voice, saved) }))
     .sort((a, b) => b.score - a.score)
     .map((entry) => entry.voice)
@@ -102,6 +109,38 @@ export function writeSettings(settings: SpeechSettings): void {
 
 let cachedVoices: SpeechSynthesisVoice[] | null = null
 let pending: Promise<SpeechSynthesisVoice[]> | null = null
+let unlocked = false
+let speakSeq = 0
+let watchingVoices = false
+const voiceListeners = new Set<(voices: SpeechSynthesisVoice[]) => void>()
+
+function onVoicesChanged(): void {
+  const voices = window.speechSynthesis.getVoices()
+  if (voices.length === 0) return
+  cachedVoices = voices
+  for (const listener of voiceListeners) listener(voices)
+}
+
+/**
+ * Some engines (mobile Safari especially) only populate getVoices() after the
+ * first utterance, long after loadVoices() stopped polling, so keep listening
+ * and cache whatever arrives whenever it does.
+ */
+function watchVoices(): void {
+  if (!canSpeak() || watchingVoices) return
+  watchingVoices = true
+  window.speechSynthesis.addEventListener('voiceschanged', onVoicesChanged)
+}
+
+/** Fires whenever the engine reports a fresh voice list; returns an unsubscribe function. */
+export function subscribeVoices(
+  listener: (voices: SpeechSynthesisVoice[]) => void,
+): () => void {
+  if (!canSpeak()) return () => {}
+  watchVoices()
+  voiceListeners.add(listener)
+  return () => { voiceListeners.delete(listener) }
+}
 
 export function availableVoices(): SpeechSynthesisVoice[] {
   return cachedVoices ?? (canSpeak() ? window.speechSynthesis.getVoices() : [])
@@ -110,6 +149,7 @@ export function availableVoices(): SpeechSynthesisVoice[] {
 /** getVoices() is empty until the engine has loaded them, so wait for voiceschanged. */
 export function loadVoices(): Promise<SpeechSynthesisVoice[]> {
   if (!canSpeak()) return Promise.resolve([])
+  watchVoices()
   const synth = window.speechSynthesis
   const ready = synth.getVoices()
   if (ready.length > 0) {
@@ -127,6 +167,7 @@ export function loadVoices(): Promise<SpeechSynthesisVoice[]> {
       done = true
       if (timer) clearInterval(timer)
       synth.removeEventListener('voiceschanged', onChange)
+      pending = null
       if (voices.length > 0) cachedVoices = voices
       resolve(voices)
     }
@@ -145,29 +186,68 @@ export function loadVoices(): Promise<SpeechSynthesisVoice[]> {
 export function resetVoices(): void {
   cachedVoices = null
   pending = null
+  unlocked = false
+  speakSeq += 1
+  if (canSpeak() && watchingVoices) {
+    window.speechSynthesis.removeEventListener('voiceschanged', onVoicesChanged)
+    watchingVoices = false
+  }
 }
 
 export function voiceLabel(voice: VoiceLike): string {
   return `${voice.name} (${voice.lang})`
 }
 
-// Chrome drops an utterance queued immediately after cancel(), so give the engine a turn.
-function play(utterance: SpeechSynthesisUtterance): void {
+/**
+ * Mobile engines refuse speech that is not tied to a user gesture: a speak()
+ * from an effect or timer is silently dropped until something has been tapped
+ * or pressed, while desktop engines happily autoplay. Speaking one silent
+ * utterance from inside a gesture handler unlocks the engine for the rest of
+ * the page, after which the desktop behaviour (autoplay included) works as-is.
+ */
+export function unlockSpeech(): void {
+  if (!canSpeak() || unlocked) return
+  unlocked = true
+  watchVoices()
+  void loadVoices()
   const synth = window.speechSynthesis
-  if (synth.speaking || synth.pending) {
-    synth.cancel()
-    window.setTimeout(() => synth.speak(utterance), 0)
-  } else {
-    synth.speak(utterance)
+  // Mobile Safari can leave the engine paused after a hidden tab; resume() is a no-op elsewhere.
+  try { synth.resume() } catch { /* not paused - nothing to do */ }
+  if (synth.speaking || synth.pending) return
+  try {
+    const primer = new SpeechSynthesisUtterance('')
+    primer.volume = 0
+    synth.speak(primer)
+  } catch {
+    // Playback stays best-effort; a later tap still speaks synchronously via speak().
   }
 }
 
-export function speak(text: string): void {
-  if (!canSpeak()) return
-  const spoken = sayAs(text)
-  if (!spoken) return
-  const settings = readSettings()
-  const voice = pickVoice(availableVoices(), settings.voiceURI)
+/** Unlock on the first tap or press anywhere, and resume if a hidden tab paused the engine. */
+export function installSpeechUnlock(): () => void {
+  if (!canSpeak()) return () => {}
+  watchVoices()
+  void loadVoices()
+  const onGesture = (): void => unlockSpeech()
+  const onVisibility = (): void => {
+    if (document.visibilityState === 'visible') {
+      try { window.speechSynthesis.resume() } catch { /* not paused - nothing to do */ }
+    }
+  }
+  const gestures = ['pointerdown', 'touchend', 'click', 'keydown'] as const
+  for (const event of gestures) window.addEventListener(event, onGesture, { passive: true })
+  document.addEventListener('visibilitychange', onVisibility)
+  return () => {
+    for (const event of gestures) window.removeEventListener(event, onGesture)
+    document.removeEventListener('visibilitychange', onVisibility)
+  }
+}
+
+function buildUtterance(
+  spoken: string,
+  voice: SpeechSynthesisVoice | null,
+  rate: number,
+): SpeechSynthesisUtterance {
   const utterance = new SpeechSynthesisUtterance(spoken)
   if (voice) {
     utterance.voice = voice
@@ -175,13 +255,66 @@ export function speak(text: string): void {
   } else {
     utterance.lang = 'en-GB'
   }
-  utterance.rate = settings.rate
+  utterance.rate = rate
   utterance.pitch = 1
+  return utterance
+}
+
+// Chrome drops an utterance queued immediately after cancel(), so give the engine a turn.
+// Returns false only when speak() threw synchronously on the immediate path.
+function play(utterance: SpeechSynthesisUtterance, token: number): boolean {
+  const synth = window.speechSynthesis
+  try { synth.resume() } catch { /* not paused - nothing to do */ }
+  if (synth.speaking || synth.pending) {
+    synth.cancel()
+    window.setTimeout(() => {
+      if (token !== speakSeq) return
+      try { synth.resume() } catch { /* not paused - nothing to do */ }
+      try { synth.speak(utterance) } catch { /* a dropped replay is not worth surfacing */ }
+    }, 0)
+    return true
+  }
+  try {
+    synth.speak(utterance)
+    return true
+  } catch {
+    return false
+  }
+}
+
+export function speak(text: string): void {
+  if (!canSpeak()) return
+  const spoken = sayAs(text)
+  if (!spoken) return
+  const available = availableVoices()
+  if (available.length === 0) {
+    // Kick off loading without awaiting it: playback must stay synchronous inside
+    // gesture handlers for mobile engines to accept it, and the language fallback
+    // below covers speech until real voices arrive.
+    watchVoices()
+    void loadVoices()
+  }
+  const settings = readSettings()
+  const voice = pickVoice(available, settings.voiceURI)
+  const token = ++speakSeq
+  const utterance = buildUtterance(spoken, voice, settings.rate)
+  if (voice) {
+    utterance.onerror = (event) => {
+      // cancel()/stopSpeaking() abort the previous utterance on purpose.
+      if (event.error === 'interrupted' || event.error === 'canceled' || token !== speakSeq) return
+      // A voice saved on another device may not exist here (e.g. a desktop voice on a
+      // phone); retry once with the default English voice picked by language.
+      play(buildUtterance(spoken, null, settings.rate), token)
+    }
+  }
   // Autoplay can be refused before the first user gesture; that is not an error.
-  play(utterance)
+  if (!play(utterance, token) && voice) {
+    play(buildUtterance(spoken, null, settings.rate), token)
+  }
 }
 
 export function stopSpeaking(): void {
   if (!canSpeak()) return
+  speakSeq += 1 // forget any deferred replay still queued behind a cancel()
   window.speechSynthesis.cancel()
 }

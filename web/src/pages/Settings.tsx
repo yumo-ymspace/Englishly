@@ -3,7 +3,7 @@ import { api, ApiError, type UserResponse } from '../api'
 import { useAuth } from '../auth-context'
 import { Spinner } from '../components/Loading'
 import {
-  canSpeak, loadVoices, pickVoice, rankVoices, readSettings, speak, writeSettings,
+  canSpeak, loadVoices, pickVoice, rankVoices, readSettings, speak, subscribeVoices, writeSettings,
   MAX_RATE, MIN_RATE, type SpeechSettings,
 } from '../lib/speech'
 
@@ -24,10 +24,14 @@ export default function Settings(): ReactElement {
   useEffect(() => {
     if (!canSpeak()) return
     let cancelled = false
-    void loadVoices().then((list) => {
+    const apply = (list: SpeechSynthesisVoice[]): void => {
       if (!cancelled) setVoices(rankVoices(list, readSettings().voiceURI))
-    })
-    return () => { cancelled = true }
+    }
+    void loadVoices().then(apply)
+    // Mobile engines often report voices only after the first utterance, well
+    // past loadVoices()'s own wait, so refresh whenever a fresh list arrives.
+    const unsubscribe = subscribeVoices(apply)
+    return () => { cancelled = true; unsubscribe() }
   }, [])
 
   function updateSpeech(next: SpeechSettings): void {
