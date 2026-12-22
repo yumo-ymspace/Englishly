@@ -14,9 +14,17 @@ export function getDb() {
   if (instance) return instance;
   const url = process.env.DATABASE_URL;
   if (!url) {
-    throw new Error('DATABASE_URL is not set. Add it to server/.env');
+    throw new Error(
+      'DATABASE_URL is not set. Set it in server/.env locally, or in the Vercel project environment variables when deployed.',
+    );
   }
-  pool = new pg.Pool({ connectionString: url });
+  pool = new pg.Pool({
+    connectionString: url,
+    // Fail after 10s instead of hanging until the platform kills the function
+    // (an opaque HTML 500 for clients) when the database is unreachable from
+    // the deployment, e.g. a firewall silently dropping packets.
+    connectionTimeoutMillis: 10_000,
+  });
   instance = createDb(pool);
   return instance;
 }

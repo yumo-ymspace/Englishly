@@ -1,9 +1,11 @@
 import 'dotenv/config';
 import cookie from '@fastify/cookie';
 import rateLimit from '@fastify/rate-limit';
+import { sql } from 'drizzle-orm';
 import Fastify from 'fastify';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { getDb } from './db.js';
 import { adminRoutes } from './routes/admin.js';
 import { authRoutes } from './routes/auth.js';
 import { studyRoutes } from './routes/study.js';
@@ -23,7 +25,14 @@ export async function buildApp(options: { serveWeb?: boolean } = {}) {
 
   await app.register(
     async (api) => {
-      api.get('/health', async () => ({ ok: true }));
+      api.get('/health', async (_req, reply) => {
+        try {
+          await getDb().execute(sql`select 1`);
+          return { ok: true, db: true };
+        } catch {
+          return reply.code(503).send({ ok: false, db: false });
+        }
+      });
       await api.register(authRoutes);
       await api.register(studyRoutes);
       await api.register(wordRoutes);
