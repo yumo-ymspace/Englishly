@@ -20,10 +20,11 @@ export function getDb() {
   }
   pool = new pg.Pool({
     connectionString: url,
-    // Fail after 10s instead of hanging until the platform kills the function
+    // Fail after 5s instead of hanging until the platform kills the function
     // (an opaque HTML 500 for clients) when the database is unreachable from
-    // the deployment, e.g. a firewall silently dropping packets.
-    connectionTimeoutMillis: 10_000,
+    // the deployment, e.g. a firewall silently dropping packets. Must stay
+    // well under the function's duration limit (10s by default on Hobby).
+    connectionTimeoutMillis: 5_000,
   });
   instance = createDb(pool);
   return instance;

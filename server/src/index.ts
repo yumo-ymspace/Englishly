@@ -64,14 +64,14 @@ export async function buildApp(options: { serveWeb?: boolean } = {}) {
   return app;
 }
 
-const isMainModule =
-  process.argv[1] !== undefined && /(^|[\\/])index\.[tj]s$/.test(process.argv[1]);
-// Vercel's Fastify builder launches this file as the server entrypoint rather
-// than executing it as the main module, so listen there as well. Local runs
-// keep binding to loopback only; importing buildApp elsewhere starts nothing.
-if (isMainModule || process.env.VERCEL) {
-  const app = await buildApp({ serveWeb: process.argv.includes('--serve-web') });
-  const port = Number(process.env.PORT ?? 3001);
-  const host = process.env.VERCEL ? '0.0.0.0' : '127.0.0.1';
-  await app.listen({ port, host });
-}
+// Listen unconditionally, matching Vercel's Fastify entrypoint pattern: its
+// builder imports this file and bridges listen() to incoming requests, and
+// the runtime does not guarantee the VERCEL env var or a main-module argv —
+// gating listen() on either can leave the function serving nothing at all
+// (requests hang until the 60s invocation cap). Nothing imports this module
+// except direct execution, so starting on import is safe here.
+const app = await buildApp({ serveWeb: process.argv.includes('--serve-web') });
+export default app;
+const port = Number(process.env.PORT ?? 3001);
+const host = process.env.VERCEL ? '0.0.0.0' : '127.0.0.1';
+await app.listen({ port, host });
