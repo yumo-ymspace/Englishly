@@ -9,6 +9,7 @@ import { getDb } from './db.js';
 import { adminRoutes } from './routes/admin.js';
 import { authRoutes } from './routes/auth.js';
 import { studyRoutes } from './routes/study.js';
+import { ttsRoutes } from './routes/tts.js';
 import { statsRoutes } from './routes/stats.js';
 import { wordRoutes } from './routes/words.js';
 
@@ -36,6 +37,7 @@ export async function buildApp(options: { serveWeb?: boolean } = {}) {
       await api.register(authRoutes);
       await api.register(studyRoutes);
       await api.register(wordRoutes);
+      await api.register(ttsRoutes);
       await api.register(statsRoutes);
       await api.register(adminRoutes);
     },

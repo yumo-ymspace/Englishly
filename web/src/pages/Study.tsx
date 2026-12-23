@@ -4,7 +4,7 @@ import {
   api, questionTypeLabel, type PoolWord, type QuestionType, type Queue, type QueueWord, type ReviewRelation, type ReviewResult,
 } from '../api'
 import { Spinner, StudySkeleton } from '../components/Loading'
-import { canSpeak, speak } from '../lib/speech'
+import { hasSpeech, speak } from '../lib/speech'
 import { retryIndex } from '../lib/scheduling'
 import { mergeOutcome } from '../lib/outcome'
 import { buildRound } from '../lib/queue'
@@ -49,7 +49,7 @@ function buildQuestion(item: Item, pool: PoolWord[]): Question {
     missed,
     forceTyped,
     hasCloze: cloze !== null,
-    hasSpeech: canSpeak(),
+    hasSpeech: hasSpeech(),
     roll: Math.random(),
   })
   const options = type === 'mcq' || type === 'listen' ? buildOptions(word, pool) : []
@@ -319,7 +319,7 @@ export default function Study(): ReactElement {
           <>
             <div className="prompt">{w.headword}</div>
             <div className="sub">{w.ipa ?? ''} {w.pos ? `· ${w.pos}.` : ''}</div>
-            {canSpeak() && (
+            {hasSpeech() && (
               <button className="audio-hint" onClick={() => speak(w.headword)} aria-label={`朗读 ${w.headword}`}>
                 🔊 听发音
               </button>
@@ -354,7 +354,7 @@ export default function Study(): ReactElement {
           </>
         )}
 
-        {hintable && canSpeak() && !outcome && (
+        {hintable && hasSpeech() && !outcome && (
           <button
             className={`audio-hint${hintUsed ? ' used' : ''}`}
             onClick={revealAudio}
@@ -409,7 +409,7 @@ export default function Study(): ReactElement {
             <div>
               <span className="headword">{w.headword}</span>
               {w.ipa && <span className="muted"> {w.ipa}</span>}
-              {canSpeak() && (
+              {hasSpeech() && (
                 <button className="link speak-btn" style={{ marginLeft: '0.5rem' }} onClick={() => speak(w.headword)} aria-label={`朗读 ${w.headword}`}>🔊</button>
               )}
               {w.isLeech && <span className="badge warn">易错词</span>}

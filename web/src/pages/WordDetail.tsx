@@ -2,7 +2,7 @@ import { useEffect, useState, type ReactElement } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { api, questionTypeLabel, stateLabel, tierLabel, type WordDetailResponse } from '../api'
 import { WordDetailSkeleton } from '../components/Loading'
-import { canSpeak, speak } from '../lib/speech'
+import { hasSpeech, speak } from '../lib/speech'
 
 export default function WordDetail(): ReactElement {
   const { id } = useParams()
@@ -30,7 +30,7 @@ function WordDetailView({ id }: { id: string | undefined }): ReactElement {
       <p className="back-link"><Link to="/words">← 单词</Link></p>
       <div className="card word-hero">
         <h1 className="word-title">
-          {word.headword} {canSpeak() && <button className="link speak-btn" onClick={() => speak(word.headword)} aria-label="朗读">🔊</button>}
+          {word.headword} {hasSpeech() && <button className="link speak-btn" onClick={() => speak(word.headword)} aria-label="朗读">🔊</button>}
         </h1>
         <p className="muted word-meta">{word.ipa} {word.pos ? `· ${word.pos}.` : ''} · {tierLabel(word.tier)}</p>
         <p className="meaning word-meaning">{word.meaningZh}</p>

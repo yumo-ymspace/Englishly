@@ -19,13 +19,18 @@ export default function Settings(): ReactElement {
   const [busy, setBusy] = useState(false)
   const [signingOut, setSigningOut] = useState(false)
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([])
+  const [voicesChecked, setVoicesChecked] = useState(false)
   const [speech, setSpeech] = useState<SpeechSettings>(() => readSettings())
 
   useEffect(() => {
     if (!canSpeak()) return
     let cancelled = false
     const apply = (list: SpeechSynthesisVoice[]): void => {
-      if (!cancelled) setVoices(rankVoices(list, readSettings().voiceURI))
+      if (cancelled) return
+      setVoices(rankVoices(list, readSettings().voiceURI))
+      // loadVoices resolves (possibly empty) once it stops waiting, so an
+      // empty result here is a settled "no system English voice", not loading.
+      setVoicesChecked(true)
     }
     void loadVoices().then(apply)
     // Mobile engines often report voices only after the first utterance, well
@@ -109,28 +114,37 @@ export default function Settings(): ReactElement {
           </div>
         </form>
 
-        {canSpeak() && (
-          <div className="card stack">
+        <div className="card stack">
             <h2>发音</h2>
             <div className="field">
               <label htmlFor="voice">朗读声音</label>
-              <select
-                id="voice"
-                value={speech.voiceURI ?? ''}
-                onChange={(e) => updateSpeech({ ...speech, voiceURI: e.target.value || null })}
-              >
-                <option value="">自动选择（推荐）</option>
-                {voices.map((voice) => (
-                  <option key={voice.voiceURI} value={voice.voiceURI}>
-                    {voice.name} ({voice.lang})
-                  </option>
-                ))}
-              </select>
-              <p className="small muted">
-                {voices.length > 0
-                  ? `找到 ${voices.length} 个英语声音。带 Natural 或 Neural 的通常最自然。`
-                  : '正在读取系统里的语音包…'}
-              </p>
+              {canSpeak() ? (
+                <>
+                  <select
+                    id="voice"
+                    value={speech.voiceURI ?? ''}
+                    onChange={(e) => updateSpeech({ ...speech, voiceURI: e.target.value || null })}
+                  >
+                    <option value="">自动选择（推荐）</option>
+                    {voices.map((voice) => (
+                      <option key={voice.voiceURI} value={voice.voiceURI}>
+                        {voice.name} ({voice.lang})
+                      </option>
+                    ))}
+                  </select>
+                  <p className="small muted">
+                    {voices.length > 0
+                      ? `找到 ${voices.length} 个英语声音。自动选择优先使用本机声音；带 Natural 或 Neural 的通常最自然。`
+                      : voicesChecked
+                        ? '系统里没有可用的英语声音，朗读将使用服务器语音。'
+                        : '正在读取系统里的语音包…'}
+                  </p>
+                </>
+              ) : (
+                <p className="small muted">
+                  此浏览器不支持系统语音（如微信内置浏览器），朗读将使用服务器语音。
+                </p>
+              )}
             </div>
             <div className="field">
               <label htmlFor="rate">语速：{speech.rate.toFixed(2)}×</label>
@@ -146,10 +160,9 @@ export default function Settings(): ReactElement {
             </div>
             <div className="row">
               <button type="button" onClick={preview} aria-label="试听当前发音">🔊 试听</button>
-              <span className="muted small">当前：{pickVoice(voices, speech.voiceURI)?.name ?? '系统默认'}</span>
+              <span className="muted small">当前：{pickVoice(voices, speech.voiceURI)?.name ?? '服务器语音'}</span>
             </div>
-          </div>
-        )}
+        </div>
       </div>
     </div>
   )
